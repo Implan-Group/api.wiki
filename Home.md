@@ -1,3 +1,1 @@
-Welcome to the api wiki!
-
-Testing SPIKE
+Welcome to the API wiki!
