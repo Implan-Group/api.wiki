@@ -21,3 +21,5 @@ Some code examples for obtaining the authentication token are provided in the [A
 The expected response will be in this format:
 
 ![alt_text](/images/auth_response.png "auth response")
+
+[[_TOC_]]

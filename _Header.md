@@ -1,0 +1,1 @@
+﻿![IMPLAN Logo](images/IMPLAN_Type_Primary.png)
