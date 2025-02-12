@@ -1,5 +1,13 @@
 ﻿# {TITLE}
-{description}
+<p>
+{description - what this endpoint does}
+</p>
+<p>
+{description - why this endpoint is needed} 
+</p>
+<p>
+
+</p>
 
 ## Request(s)
 `METHOD {api_domain}api/v1/PATH/TO/ENDPOINT/{AggregationSchemeId}/PAGE?hashId={HashId}`
