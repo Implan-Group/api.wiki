@@ -1,6 +1,4 @@
-﻿https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts
-
-> [!NOTE]
+﻿> [!NOTE]
 > Useful information that users should know, even when skimming content.
 
 > [!TIP]
