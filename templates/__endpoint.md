@@ -1,24 +1,41 @@
-﻿# {TITLE}
+﻿# {Main Title}
 <p>
-{description - what this endpoint does}
+{{ 
+    Description  
+    How to use this endpoint
+}}
 </p>
 <p>
-{description - why this endpoint is needed} 
+{{ 
+    Description  
+    Why this endpoint is needed
+}}
 </p>
 <p>
-
+{{ 
+    Description  
+    Links to support articles  
+    Links to blog posts / webinars  
+    Links to Workflow(s)
+}}
 </p>
 
-## Request(s)
-`METHOD {api_domain}api/v1/PATH/TO/ENDPOINT/{AggregationSchemeId}/PAGE?hashId={HashId}`
-- `AggregationSchemeId` - The [[Aggregation Scheme|AggregationSchemes]]
-- `HashId` - The [[Hash Identifier|HashIds]]
 
-### Request Notes
-- {notes}
+## ⬆️ Request(s)
+> [!NOTE]  
+> Additional information that might be relevant to making the request(s)
 
-## Response
-There will be a `empty|json|csv|???` response from this endpoint (that contains:)
+#### `METHOD {api_domain}api/v1/PATH/TO/ENDPOINT/{AggregationSchemeId}/PAGE?hashId={HashId}`
+- [[AggregationSchemeId|AggregationSchemes]] - Aggregation Scheme Id
+- [[HashId|HashIds]] - Hash Id
+
+
+## ⬇️ Response
+> [!NOTE]  
+> Additional information that might be relevant to understanding the response
+- The expected response is `empty|json|csv|`
+
+### Example Response:
 ```json
 [
   {
@@ -33,6 +50,6 @@ There will be a `empty|json|csv|???` response from this endpoint (that contains:
   }
 ]
 ```
-
-### Response Notes
-- The final two columns will be named `Gross Operating Surplus` and `Other Taxes on Production Net of Subsidies` in the case of International, to more accurately reflect the data.
+|   CSV   | Header | Rows |
+|:-------:|:-------|:-----|
+| Example | Output | Here |
