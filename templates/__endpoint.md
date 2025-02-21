@@ -25,7 +25,7 @@
 > [!NOTE]  
 > Additional information that might be relevant to making the request(s)
 
-#### `METHOD {api_domain}api/v1/PATH/TO/ENDPOINT/{AggregationSchemeId}/PAGE?hashId={HashId}`
+### `METHOD {api_domain}api/v1/PATH/TO/ENDPOINT/{AggregationSchemeId}/PAGE?hashId={HashId}`
 - [[AggregationSchemeId|AggregationSchemes]] - Aggregation Scheme Id
 - [[HashId|HashIds]] - Hash Id
 
@@ -33,7 +33,7 @@
 ## ⬇️ Response
 > [!NOTE]  
 > Additional information that might be relevant to understanding the response
-- The expected response is `empty|json|csv|`
+- The expected response is `empty|json|csv|??`
 
 ### Example Response:
 ```json

@@ -1,1 +1,1 @@
-﻿© 2025 - [IMPLAN](https://www.implan.com/~~~~)
+﻿© 2025 - [IMPLAN](https://www.implan.com/)
