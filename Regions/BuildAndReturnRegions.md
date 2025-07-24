@@ -1,4 +1,4 @@
-﻿# Regions - Build and Return
+# Regions - Build and Return
 <p>
 This endpoint allows a user to submit a list of Regional Identifiers.
 Any regions in the list that have not yet been built will be, and then the full list of hydrated [[Region Cards|RegionCards]] will be returned.

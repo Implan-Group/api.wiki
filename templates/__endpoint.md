@@ -1,4 +1,4 @@
-﻿# {Main Title}
+# {Main Title}
 <p>
 {{ 
     Description  
