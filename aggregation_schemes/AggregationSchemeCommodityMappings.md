@@ -36,4 +36,5 @@ For a custom [[AggregationSchemes|Aggregation Scheme]], returns the mappings of 
         "commodityIdFrom": 1692,
         "commodityIdTo": 1692
     },
+]
 ```

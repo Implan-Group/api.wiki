@@ -33,7 +33,7 @@ A urid is a number, such as `1742924` and `1738375`
 - `string` - A `utf-8` encoded sequence of characters
 	- `"North Carolina"`, `"Example Project 25-24-07"`
 - `array` - A list of values of a specific type
-	- `array<int>` would be a list of `ints`, `array<str>` would be a list of `strs`
+	- `array[int]` would be a list of `ints`, `array[str]` would be a list of `strs`
 - `guid` - A [guid | uuid](https://en.wikipedia.org/wiki/Universally_unique_identifier)
 	- These should be represented in the `8-4-4-4-12` form of `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`, upper or lower case is fine.
 	- `b91b0025-7bb1-4046-a968-4c73190f23ea` <- Example
@@ -48,3 +48,11 @@ A urid is a number, such as `1742924` and `1738375`
 
 - Some Model Properties and Endpoint Parameters are optional, this will be indicated by their Type having a ❔emoji after it.
 	- `int❔` would be an optional int value
+
+---
+
+## REST Requests
+
+### Query Parameters
+- https://en.wikipedia.org/wiki/Query_string
+- These are always _optional_.

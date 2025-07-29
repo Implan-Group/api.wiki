@@ -1,0 +1,45 @@
+# Built Regions
+
+This endpoint returns a list of currently built models accessible to the user.
+
+| Parameter           | Type | Details                                                         |
+| ------------------- | ---- | --------------------------------------------------------------- |
+| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
+| datasetId           | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
+
+
+# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/built`
+
+---
+
+## Examples
+
+### `GET /api/v1/region/8/87/built`
+
+```json
+// ❗this is only a portion of example data
+[
+    {
+        "hashId": "wlx680ZLbk",
+        "urid": 1614296,
+        "userModelId": null,
+        "description": "32839 (FL)",
+        "modelId": 147266,
+        "modelBuildStatus": "Complete",
+        "employment": 24436.78608021096,
+        "output": 3711828857.980459,
+        "valueAdded": 2332250603.174562,
+        "aggregationSchemeId": 8,
+        "datasetId": 87,
+        "datasetDescription": "2021",
+        "fipsCode": null,
+        "provinceCode": null,
+        "m49Code": null,
+        "regionType": "Zipcode",
+        "hasAccessibleChildren": true,
+        "regionTypeDescription": "Zipcode",
+        "geoId": null,
+        "isMrioAllowed": true
+    },
+]
+```
