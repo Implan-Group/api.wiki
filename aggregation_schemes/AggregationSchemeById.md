@@ -2,9 +2,9 @@
 
 Returns the [[AggregationSchemes|Aggregation Scheme]] with the given `aggregationSchemeId`.
 
-| Parameter           | Type | Details                                                                     |
-| ------------------- | ---- | --------------------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] for the Scheme to return. |
+| Parameter           | Spec  | Type | Details                                                                     |
+| ------------------- | ----- | ---- | --------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] for the Scheme to return. |
 
 ---
 

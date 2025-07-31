@@ -4,11 +4,11 @@ This endpoint will allow a user to build multiple combined regions by providing 
 
 ---
 
-## `POST /api/v1/region/build/combined/{aggregationSchemeId}`
+# `POST /api/v1/region/build/combined/{aggregationSchemeId}`
 
-| Parameter           | Type | Details                                                                         |
-| ------------------- | ---- | ------------------------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the new Region will belong to |
+| Parameter           | Spec  | Type | Details                                                                         |
+| ------------------- | ----- | ---- | ------------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the new Region will belong to |
 
 A json body must be included with Requests to this Endpoint that defines the Region to Combine:
 
@@ -29,10 +29,6 @@ A json body must be included with Requests to this Endpoint that defines the Reg
 | description | str        | A description for the newly combined region.              |
 | hashids     | array[str] | A list of all the HashIds for all the Regions to combine. |
 | urids       | array[int] | A list of all the Urids for all the Regions to combine.   |
-
-### **Note:** either `hashids` or `urids` can to be specified, you may not specify both nor a mix.
-
----
 
 ## Example
 
@@ -78,11 +74,11 @@ A json body must be included with Requests to this Endpoint that defines the Reg
 
 ---
 
-## `POST /api/v1/region/build/batch/combined/{aggregationSchemeId}`
+# `POST /api/v1/region/build/batch/combined/{aggregationSchemeId}`
 
-| Parameter           | Type | Details                                                                         |
-| ------------------- | ---- | ------------------------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the new Region will belong to |
+| Parameter           | Spec  | Type | Details                                                                         |
+| ------------------- | ----- | ---- | ------------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the new Region will belong to |
 
 If you would to create more than one Combined Region at a time, use this batch version of the above endpoint. The json included in the Request specifies more than one region:
 
@@ -111,11 +107,11 @@ As with the first endpoint, HashIds _or_ Urids may be specified, but not both. T
 
 ---
 
-## `POST /api/v1/region/build/batch/combined/{aggregationSchemeId}/csv`
+# `POST /api/v1/region/build/batch/combined/{aggregationSchemeId}/csv`
 
-| Parameter           | Type | Details                                                                         |
-| ------------------- | ---- | ------------------------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the new Region will belong to |
+| Parameter           | Spec  | Type | Details                                                                         |
+| ------------------- | ----- | ---- | ------------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the new Region will belong to |
 
 A CSV body must be attached to this request that details how the Regions are to be combined. Please do not include a header row, just the data for the Regions to be combined:
 ```csv
@@ -125,7 +121,8 @@ description, urid_1, hashid_1, urid_2
 
 Each row is the definition for a combined region. The first column is the combined Region's description, the second and subsequent columns (as many as needed) should be filled in with the [[Glossary#HashId|Hash Ids]] and/or [[Glossary#URID|Urids]] that are to be combined in that region.
 
-### Example CSV:
+## Example:
+
 ```csv
 combined CSV int3,1685191,5Oad9nJPbZ
 combined CSV int4,1685676,W1aQJy8pbj

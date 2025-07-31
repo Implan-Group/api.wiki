@@ -1,19 +1,13 @@
-# Top Level Regions
+# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}`
 
 This endpoint returns all of the top-level (largest grouping geographically) Regions that are available for a given [[AggregationSchemes|Aggregation]] and [[Datasets|Data Set]].
 
+| Parameter           | Spec  | Type | Details                                                         |
+| ------------------- | ----- | ---- | --------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
+| datasetId           | route | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
 
----
-# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}`
-
-| Parameter           | Type | Details                                                         |
-| ------------------- | ---- | --------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
-| datasetId           | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
-
----
-
-## Example:
+## Example
 
 ### `GET /api/v1/region/1/119`
 

@@ -5,9 +5,9 @@
 
 Returns a list of all the [[AggregationSchemes]] that belong to an [[IndustrySets|Industry Set]], including customs.
 
-| Parameter     | Type | Details                                                                                                             |
-| ------------- | ---- | ------------------------------------------------------------------------------------------------------------------- |
-| industrySetId | int  | The [[IndustrySets\|Industry Set Id]] that the resulting [[AggregationSchemes\|Aggregation Scheme]] will belong to. |
+| Parameter     | Spec  | Type | Details                                                                                                             |
+| ------------- | ----- | ---- | ------------------------------------------------------------------------------------------------------------------- |
+| industrySetId | query | int  | The [[IndustrySets\|Industry Set Id]] that the resulting [[AggregationSchemes\|Aggregation Scheme]] will belong to. |
 
 ---
 

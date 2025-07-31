@@ -15,9 +15,9 @@ For a custom [[AggregationSchemes|Aggregation Scheme]], returns the mappings of 
 
 # `GET /api/v1/aggregationSchemes/{aggregationSchemeId}/commodity-mapping`
 
-| Parameter           | Type | Details                                                                      |
-| ------------------- | ---- | ---------------------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the industry maps are for. |
+| Parameter           | Spec  | Type | Details                                                                      |
+| ------------------- | ----- | ---- | ---------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the industry maps are for. |
 
 ---
 

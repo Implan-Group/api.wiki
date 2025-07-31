@@ -8,35 +8,12 @@ These endpoints all return a list of a user's customized and combined [[Regions]
 Returns a list of all of the current user's combined and customized Regions.
 There are two optional [[Glossary#Query Parameters|Query Params]] that may be used to further filter the Regions:
 
-| Parameter           | Type | Details                                                         |
-| ------------------- | ---- | --------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
-| datasetId           | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
+| Parameter           | Spec  | Type  | Details                                                         |
+| ------------------- | ----- | ----- | --------------------------------------------------------------- |
+| aggregationSchemeId | query | int❔ | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
+| datasetId           | query | int❔ | The [[Datasets\|Data Set Id]] to filter by.                     |
 
 _e.g. `GET /api/v1/region/user?aggregationScheme=1` or `GET /api/v1/region/user?datasetId=119&aggregationSchemeId=1`_
-
-
----
-# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/user`
-
-Returns a list of all customized and combined user Regions that belong to a specific Aggregation Scheme and Dataset.
-
-| Parameter           | Type | Details                                                         |
-| ------------------- | ---- | --------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
-| datasetId           | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
-
----
-
-# `GET /api/v1/region/user/{regionId}`
-
-Returns the Regional information about a specific user Region.
-
-| Parameter | Type       | Details                                                                                              |
-| --------- | ---------- | ---------------------------------------------------------------------------------------------------- |
-| regionId  | str or int | The [[Glossary#HashId\|HashId]] or the [[Glossary#URID\|URID]] of the user's Region. |
-
----
 
 ## Example:
 
@@ -69,3 +46,24 @@ Returns the Regional information about a specific user Region.
     },
 ]
 ```
+
+---
+
+# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/user`
+
+Returns a list of all customized and combined user Regions that belong to a specific [[AggregationSchemes|Aggregation Scheme]] and [[Datasets|Dataset]].
+
+| Parameter           | Spec  | Type | Details                                                         |
+| ------------------- | ----- | ---- | --------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
+| datasetId           | route | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
+
+---
+
+# `GET /api/v1/region/user/{regionId}`
+
+Returns the Regional information about a specific user Region.
+
+| Parameter | Spec  | Type | Details                                               |
+| --------- | ----- | ---- | ----------------------------------------------------- |
+| regionId  | route | str  | The [[Glossary#HashId\|HashId]] of the user's Region. |

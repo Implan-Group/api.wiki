@@ -26,7 +26,7 @@ Just like in the IMPLAN Cloud platform, not all Industry Codes must be defined a
 | code        | int  | The [[IndustryCodes\|Industry Code]] for this sector. |
 
 ---
-# POST /api/v1/aggregationSchemes/create-custom-industry-aggregation-scheme
+# `POST /api/v1/aggregationSchemes/create-custom-industry-aggregation-scheme`
 
 Returns a single `int`, the newly created Aggregation Scheme's Id.
 A custom Aggregation Scheme takes some time to build and process, see [[AggregationSchemeDetails]].

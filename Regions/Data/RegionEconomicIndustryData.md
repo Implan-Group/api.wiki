@@ -7,7 +7,7 @@ This endpoint returns region specific industry data to use as a starting place f
 | isCustomized         | bool  | Whether or not this is a [[RegionCustomization\|Customized Region]]. |
 | industryEconomicData | array | A list of all the Industries and their defined Economic Data.        |
 
-##### `industryEconomicData`
+## `industryEconomicData`
 
 | Property                  | Type  | Details |
 | ------------------------- | ----- | ------- |
@@ -22,20 +22,18 @@ This endpoint returns region specific industry data to use as a starting place f
 
 ---
 
-## `GET /api/v1/region/EconomicIndustryData/{aggregationSchemeId}`
+# `GET /api/v1/region/EconomicIndustryData/{aggregationSchemeId}`
 
-| Parameter           | Type  | Details                                                                                          |     |
-| ------------------- | ----- | ------------------------------------------------------------------------------------------------ | --- |
-| aggregationSchemeId | int   | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by.                                  |     |
-| hashId              | str❔ | An optional [[Glossary#Query Parameters\|Query Parameter]] to limit the data to a single Region. |     |
-| urid                | int❔ | An optional Query Parameter to limit the data to a single Region.                                |     |
-| userModelId         | int❔ | An optional Query Parameter to limit the data to a single Region.                                |     |
+| Parameter           | Spec  | Type  | Details                                                                                          |
+| ------------------- | ----- | ----- | ------------------------------------------------------------------------------------------------ |
+| aggregationSchemeId | route | int   | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by.                                  |
+| hashId              | query | str❔ | An optional [[Glossary#HashId\|HashId]] for the Region the customized industry will belong to.             |
+| urid                | query | int❔ | An optional [[Glossary#URID\|urid]] for the Region the customized industry will belong to.                 |
+| userModelId         | query | int❔ | An optional [[Glossary#UserModelId\|User Model Id]] for the Region the customized industry will belong to. |
 
-### Note: Only one of `hashId`, `urid`, _or_ `userModelId` may be specified.
+## Example:
 
-### Example:
-
-#### `GET /api/v1/region/EconomicIndustryData/1?hashId=yDxXX13pxJ`
+### `GET /api/v1/region/EconomicIndustryData/1?hashId=yDxXX13pxJ`
 
 ```json
 // ❗this is only a portion of example data
@@ -56,5 +54,45 @@ This endpoint returns region specific industry data to use as a starting place f
 }
 ```
 
-
 ---
+
+# `POST /api/v1/region/build/CustomizeIndustry/{aggregationSchemeId}`
+
+This endpoint initiates a new model build that incorporates user provided industry customizations. Only the industries being customized need to be provided in the request body customization array. All fields must be provided for each customization.
+
+| Parameter           | Spec  | Type | Details                                                         |
+| ------------------- | ----- | ---- | --------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
+
+| Property               | Type  | Details                                                                                                    |
+| ---------------------- | ----- | ---------------------------------------------------------------------------------------------------------- |
+| modelName              | str   | The name/description for the customized industry.                                                          |
+| hashId                 | str❔ | An optional [[Glossary#HashId\|HashId]] for the Region the customized industry will belong to.             |
+| urid                   | int❔ | An optional [[Glossary#URID\|urid]] for the Region the customized industry will belong to.                 |
+| userModelId            | int❔ | An optional [[Glossary#UserModelId\|User Model Id]] for the Region the customized industry will belong to. |
+| customizedIndustryData | array | An array of the `industry economic data.                                                                   |
+
+## Example:
+
+### `POST /api/v1/region/build/CustomizeIndustry/1`
+
+```json
+// ❗this is only a portion of example data
+{    
+    "modelName": "Customized Model Name",
+    "urid": 2177236,
+    "userModelId": null,
+    "hashId": null,
+    "customizedIndustryData": [
+        {
+            "output": 880065020.8526169,
+            "employeeCompensation": 1290736.0910256733,
+            "proprietorIncome": 242123266.86085218,
+            "otherPropertyTypeIncome": 190558603.13303137,
+            "taxOnProductionAndImports": 1927449.7258658477,
+            "employment": 900,
+            "industryId": 4638
+        }
+    ]
+}
+```

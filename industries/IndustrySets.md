@@ -2,7 +2,7 @@
 
 🔗[IMPLAN Industries](https://support.implan.com/hc/en-us/articles/360040840994-Picking-an-Industry)
 
-An Industry Set is a particular grouping of all the Industries in a [[RegionTypes#Country|Country]].
+An Industry Set is a particular grouping of all the Industries in a [[definitions/RegionTypes#Country|Country]].
 
 
 ## `IndustrySet` Model

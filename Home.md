@@ -32,32 +32,14 @@ There is also a maximum number of 2,500 events per any type of Request.
 
 ---
 
-## Requests
+## Placeholders
 
-All requests to `api.implan.com` must:
-- Use [HTTPS](https://en.wikipedia.org/wiki/HTTPS)
-- Must include a valid [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token)
-	- see [[Authorization]] for information on retrieving that token
-- Any included body must be valid json and include a `Content-Type` header of `application/json`
+When specifying endpoints, placeholder parameters will be indicated with braces. These must be replaced, braces and all, with valid values in order for the endpoints to work.
 
-### Placeholders
-
-In the endpoint URLs, placeholder parameters will be indicated as `camelCase` variables surrounded by brackets. These _must_ be replaced with valid values, brackets and all.
-
-`/api/v1/fake-endpoint/{aggregationSchemeId}` indicates that the `{aggregationSchemeId}` placeholder should be replaced with a valid [[Aggregation Schemes|aggregation scheme id]] such as `/api/v1/fake-endpoint/14`
-
----
-
-## Responses
-
-All responses will include a `Content-Type` header that describes their content.
-Most endpoints will return `application/json`, and examples have been provided for most endpoints. 
-
-> [!Note]
-> Please be aware that any json examples can be incomplete or have incorrect identifiers, they have been provided primarily for debugging purposes.
+_e.g._ `/api/v1/fake-endpoint/{aggregationSchemeId}` indicates that the `{aggregationSchemeId}` placeholder should be replaced with a valid [[Aggregation Schemes|aggregation scheme id]] such as `/api/v1/fake-endpoint/14`.
 
 ---
 
 ## Postman
 
-There is a [Postman](https://www.postman.com/) reference collection located [here](https://github.com/Implan-Group/api/blob/main/IMPLAN-API.postman_collection.json)
+There is a [Postman](https://www.postman.com/) reference collection located [here](https://github.com/Implan-Group/api/blob/main/IMPLAN-API.postman_collection.json).

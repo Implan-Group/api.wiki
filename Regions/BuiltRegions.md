@@ -1,18 +1,13 @@
-# Built Regions
+# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/built`
 
 This endpoint returns a list of currently built models accessible to the user.
 
-| Parameter           | Type | Details                                                         |
-| ------------------- | ---- | --------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
-| datasetId           | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
+| Parameter           | Spec  | Type | Details                                                         |
+| ------------------- | ----- | ---- | --------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
+| datasetId           | route | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
 
-
-# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/built`
-
----
-
-## Examples
+## Example
 
 ### `GET /api/v1/region/8/87/built`
 

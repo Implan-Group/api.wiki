@@ -7,10 +7,6 @@ As new data becomes available, IMPLAN will update the `default` Data Set that is
 > [!Info]
 > The proper term is `Dataset` or `dataset`, _not_ `DataSet` nor `dataSet`.
 
----
-
-## `Dataset` Model
-
 | Property    | Type | Details                                                     |
 | :---------- | :--- | :---------------------------------------------------------- |
 | id          | int  | The identifier of this particular Dataset                   |
@@ -20,6 +16,10 @@ As new data becomes available, IMPLAN will update the `default` Data Set that is
 ---
 
 ## `GET /api/v1/datasets`
+
+Get a list of all the available Datasets.
+
+### Example
 
 ```json
 [
@@ -41,9 +41,13 @@ As new data becomes available, IMPLAN will update the `default` Data Set that is
 
 ## `GET /api/v1/datasets/{aggregationSchemeId}`
 
-| Parameter           | Type | Details                   |                                                     |
-| :------------------ | :--- | :------------------------ | --------------------------------------------------- |
-| aggregationSchemeId | int  | The [[Aggregation Schemes\|Aggregation Scheme Id]] used to filter the DataSets |
+Gets a list of all the Datasets that can be used with a particular [[AggregationSchemes|Aggregation Scheme]].
+
+| Parameter           | Spec  | Type | Details                                                                         |
+|:------------------- |:----- |:---- | ------------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[Aggregation Schemes\|Aggregation Scheme Id]] used to filter the Datasets. |
+
+### Example
 
 ```json
 [
