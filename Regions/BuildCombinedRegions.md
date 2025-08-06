@@ -30,6 +30,8 @@ A json body must be included with Requests to this Endpoint that defines the Reg
 | hashids     | array[str] | A list of all the HashIds for all the Regions to combine. |
 | urids       | array[int] | A list of all the Urids for all the Regions to combine.   |
 
+---
+
 ## Example
 
 ### `POST /api/v1/region/build/batch/combined/1`

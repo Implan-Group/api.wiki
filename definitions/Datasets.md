@@ -17,7 +17,7 @@ As new data becomes available, IMPLAN will update the `default` Data Set that is
 
 ## `GET /api/v1/datasets`
 
-Get a list of all the available Datasets.
+Get a list of all the available Datasets for the current default Aggregation Scheme.
 
 ### Example
 

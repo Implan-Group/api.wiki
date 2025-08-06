@@ -15,6 +15,8 @@ This endpoint provides a `csv` of institution industry demand data for a given i
 > [!CAUTION]
 > This data is also available for Canadian and International Regions.
 
+---
+
 ## Example
 
 ### `GET /api/v1/regions/export/1/region-institution-industry-demand?hashId=9EbJv6yJb0`

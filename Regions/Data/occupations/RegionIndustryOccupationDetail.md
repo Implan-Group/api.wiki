@@ -12,34 +12,32 @@ This endpoint provides a `csv` of industry occupation details as found in IMPLAN
 
 | Property                   | Type       | Details                                                                                         |
 | -------------------------- | ---------- | ----------------------------------------------------------------------------------------------- |
-| occupationAggregationLevel | str        | One of `Total`, `Major`, `Minor`, `Broad`, or `Detail`.                                         |
+| occupationAggregationLevel | str or int | [[RegionOccupations#Occupation Aggregation Type / Level]]                                       |
 | occupationDataYear         | int        | The [[DataYears\|Data Year]] to be used.                                                        |
 | industryCode               | int        | The [[IndustryCodes\|Industry Code]] for the Industry.                                          |
 | occupationCodeFilter       | array[str] | A list of [Occupation Codes](https://www.bls.gov/oes/2023/may/oes_stru.htm) used for filtering. |
 
+---
+
 ## Example
+
+`GET /api/v1/regions/export/14/RegionIndustryOccupationDetail?hashId=9pbP1nM0VN`
+
 ```json
 {
-  "occupationDataYear": 2019,
+  "occupationDataYear": 2023,
   "occupationAggregationLevel": 3,
   "industryCode": 1,
   "occupationCodeFilter": ["11-1000", "37-2000", "51-1000"]
 }
 ```
 
-
-> [!NOTE]
-> Unlike many other endpoints, one of `hashId`, `urid`, or `userModelId` _must_ be specified for any of these endpoints. Failure to specify exactly one of those values will result in an error.
-
-> [!CAUTION]
-> This data is also available for Canadian and International Regions.
-
-## Example
-
-### `GET /api/v1/regions/export/14/RegionIndustryOccupationDetail?hashId=9pbP1nM0VN`
+#### Response
 
 ```csv
 # This is only a portion of example data
-Display Code,Display Description,Total Outlay,Intermediate Outlay,Institutional Outlay,Intermediate Imports,Value Added,Total Output,Intermediate Output,Final Demand
-1,Oilseed farming,11246990.0,3285233.0,48505.0,2662907.0,5250343.0,11246990.0,868642.0,10378347.0
+OCC Code,Occupation,Wage and Salary Employment,Wage and Salary Income,Supplements to Wages and Salaries,Employee Compensation,Hours Worked
+11-1000,Top Executives,0.0,17715.0,4517.0,22232.0,124.0
+37-2000,Building Cleaning and Pest Control Workers,0.0,147.0,37.0,185.0,4.0
+51-1000,Supervisors of Production Workers,0.0,618.0,157.0,776.0,15.0
 ```

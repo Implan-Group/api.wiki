@@ -7,6 +7,8 @@ This endpoint returns a list of currently built models accessible to the user.
 | aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] to filter by. |
 | datasetId           | route | int  | The [[Datasets\|Data Set Id]] to filter by.                     |
 
+---
+
 ## Example
 
 ### `GET /api/v1/region/8/87/built`

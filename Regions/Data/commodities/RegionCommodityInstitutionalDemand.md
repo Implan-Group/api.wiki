@@ -10,6 +10,8 @@ This endpoint provides a `csv` of institutional demand data for a given commodit
 | urid                | query | int❔ | The [[Glossary#URID\|Urid]] of the Region to filter by.               |
 | userModelId         | query | int❔ | The [[Glossary#UserModelId\|UserModelId]] of the Region to filter by. |
 
+---
+
 ## Example
 
 ### `GET /api/v1/regions/export/1/region-commodity-institutional-demand/3019?hashId=9EbJv6yJb0`

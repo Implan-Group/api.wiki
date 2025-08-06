@@ -15,6 +15,8 @@ This endpoint provides a `csv` of industry output/outlay data as found in IMPLAN
 > [!CAUTION]
 > This data is also available for Canadian and International Regions.
 
+---
+
 ## Example
 
 ### `GET /api/v1/regions/export/1/region-industry-output-outlay-summary?hashId=9EbJv6yJb0`

@@ -21,6 +21,8 @@ A json body must be included with this Request that specifies a list of [[Glossa
 
 The Response from this Endpoint is a list of the specified [[Regions]] that needed to be built. If any or all of the specified Regions have already been built, they will not be returned in the response.
 
+---
+
 ## Example
 
 ### `POST /api/v1/region/build/batch/1`

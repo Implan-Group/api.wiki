@@ -13,6 +13,8 @@ This endpoint provides a `csv` of summary multipliers of an effect type and indu
 > [!NOTE]
 > Unlike other endpoints, one of `hashId`, `urid`, or `userModelId` _must_ be specified, there is no default.
 
+---
+
 ## Example
 
 ### `GET /api/v1/regions/export/1/region-multipliers-summary?hashId=9EbJv6yJb0&effectType=Output`

@@ -9,6 +9,8 @@ This endpoint provides a `csv` of per-household total commodity demand as found 
 | urid                | query | int❔ | The [[Glossary#URID\|Urid]] of the Region to filter by.                        |
 | userModelId         | query | int❔ | The [[Glossary#UserModelId\|UserModelId]] of the Region to filter by.          |
 
+---
+
 ## Example
 
 ### `GET /api/v1/regions/export/1/RegionHouseholdCommodityDemand?hashId=9EbJv6yJb0`
