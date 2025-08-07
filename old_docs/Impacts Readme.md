@@ -1,17 +1,5 @@
 
 
-
-
-### Delete Project (DELETE)
-Use this endpoint to delete a project.
-#### Parameters
-Project Id (In URL)
-#### Response
-A status code of 200 if the project has been successfully deleted.
-#### Endpoint
-**DELETE {{api_domain}}api/v1/impact/project/{{projectGUID}}**
-
-
 ### Get Event Types (Get)
 This endpoint returns a list of valid event type options that can be used for the project.
 #### Parameters
