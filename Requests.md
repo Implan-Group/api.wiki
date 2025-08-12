@@ -5,6 +5,7 @@ All requests to `api.implan.com` must:
 - Must include a valid [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token)
 	- see [[Authentication]] for information on retrieving that token
 - If a `json` body is included with the request, the `Content-Type` header _must_ be `application/json`.
+- All request routes are **case-sensitive**
 
 
 Request parameters will be specified in a table:
@@ -41,6 +42,8 @@ The type of data that belongs to this Parameter.
 - `null`: Indicates the absence of a value
 	- `null` is not zero!
 	![0 vs Null](images/0vsNull.png)
+- `date`: The data is a date and/or time value encoded as a `str`.
+	- _e.g._ `"2025-08-12"` or `"2025-08-12T14:19:51"`
 - `array`: The data is an array or list of other values.
 	- These might be simple values, like an array of ints: `[1, 4, 7, 13]`
 	- Or they might be more complex structures that have their own definitions.

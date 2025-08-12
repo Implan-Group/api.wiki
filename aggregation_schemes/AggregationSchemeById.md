@@ -1,16 +1,20 @@
 # `GET /api/v1/aggregationschemes/{aggregationSchemeId}`
 
-Returns the [[AggregationSchemes|Aggregation Scheme]] with the given `aggregationSchemeId`.
+Retrieves an [[AggregationSchemes|Aggregation Scheme]] with its identifier.
 
-| Parameter           | Spec  | Type | Details                                                                     |
-| ------------------- | ----- | ---- | --------------------------------------------------------------------------- |
-| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] for the Scheme to return. |
+| Parameter           | Spec  | Type | Details                              |
+| ------------------- | ----- | ---- | ------------------------------------ |
+| aggregationSchemeId | route | int  | The Aggregation Scheme's identifier. |
 
 ---
 
 ## Example:
 
-### `GET /api/v1/aggregationschemes/1`
+#### Request
+
+- `GET /api/v1/aggregationschemes/1`
+
+#### Response
 
 ```json
 // ❗this is only example data
@@ -23,3 +27,4 @@ Returns the [[AggregationSchemes|Aggregation Scheme]] with the given `aggregatio
     "status": "Complete"
 }
 ```
+

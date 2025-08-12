@@ -44,3 +44,12 @@ A User Model Identifier (`UserModelId`)  refers to a Region created by a user (c
 
 ---
 
+# ???
+
+https://support.implan.com/hc/en-us/articles/360039290593-Switching-to-2023
+
+## Data Year
+
+## Dollar Year
+
+## Scaling Factor

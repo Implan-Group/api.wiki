@@ -1,0 +1,31 @@
+# Groups
+
+https://support.implan.com/hc/en-us/articles/360042981553-Groups
+
+| Property      | Type       | Details                                                                 |
+| ------------- | ---------- | ----------------------------------------------------------------------- |
+| id            | guid       | The group's identifier.                                                 |
+| projectId     | guid       | The project's identifier.                                               |
+| hashId        | str        | The [[Glossary#HashId]] for the group's [[Regions\|Region]].            |
+| urid          | int❔      | The [[Glossary#URID]] for the group's Region.                           |
+| userModelId   | int❔      | The [[Glossary#UserModelId]] for the group's Region.                    |
+| modelId       | int❔      | The [[Glossary#ModelId]] for the group's Region.                        |
+| title         | str        | A title/description for the group.                                      |
+| dollarYear    | int❔      | The [[Glossary#Dollar Year]] for the group.                             |
+| scalingFactor | float❔    | The [[Glossary#Scaling Factor]] for the group. (defaults to 1.0 = 100%) |
+| datasetId     | int❔      | The [[Datasets\|Dataset Id]] for the group.                             |
+| groupEvents   | array[str] | A list of [[Groups#Group Events]] associated with the group.  .         |
+
+> [!WARNING]
+> While specifying a Group to be added:
+> - Do not specify an `id`, it will automatically be generated.
+> - Include only _one_ of `HashId`, `Urid`, `UserModelId`, or `ModelId`.
+
+---
+
+## Group Events
+
+| Property      | Type    | Details                                                                 |
+| ------------- | ------- | ----------------------------------------------------------------------- |
+| eventId       | guid    | An existing [[Events]] identifier.                                      |
+| scalingFactor | float❔ | The [[Glossary#Scaling Factor]] for the group. (defaults to 1.0 = 100%) |

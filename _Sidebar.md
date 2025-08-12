@@ -11,6 +11,9 @@
 	- [[IndustryCodesByIndustrySet|by Industry Set]]
 	- [[IndustryCodesByAggregationScheme|by Aggregation Scheme]]
 
+- [[AggregationSchemes]]
+
+
 ### Regional Data
 - [[RegionMultipliers]]
 - [[RegionCommodities]]

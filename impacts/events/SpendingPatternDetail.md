@@ -1,16 +1,16 @@
 # Spending Pattern Detail
 
-| Property                | Type  | Details                                    |
-| ----------------------- | ----- | ------------------------------------------ |
-| coefficient             | float |                                            |
-| commodityCode           | int   | [[CommodityCodes]]                         |
-| effect                  | str   | One of `Direct`, `Indirect`, or `Induced`. |
-| id                      | int❔ |                                            |
-| isSamValue              | bool  |                                            |
-| localPurchasePercentage | float |                                            |
-| commodityDescription    | str   |                                            |
-| userSpendingPatternId   | int❔ |                                            |
-| isNew                   | bool  |                                            |
+| Property                | Type  | Details            |
+| ----------------------- | ----- | ------------------ |
+| coefficient             | float |                    |
+| commodityCode           | int   | [[CommodityCodes]] |
+| effect                  | str   | [[ImpactType]]     |
+| id                      | int❔ |                    |
+| isSamValue              | bool  |                    |
+| localPurchasePercentage | float |                    |
+| commodityDescription    | str   |                    |
+| userSpendingPatternId   | int❔ |                    |
+| isNew                   | bool  |                    |
 
 ---
 
