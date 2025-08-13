@@ -1,4 +1,4 @@
-﻿![IMPLAN Logo](images/IMPLAN_Type_Primary.png)
+![IMPLAN Logo](images/IMPLAN_Type_Primary.png)
 
 # IMPLAN
 - [IMPLAN.com](https://www.implan.com/)
