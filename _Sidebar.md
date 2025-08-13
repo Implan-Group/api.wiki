@@ -1,24 +1,10 @@
 ![IMPLAN Logo](IMPLAN_Logo.png)
 
 - [[Home]]
-- [[Glossary]]
-
 - [[Getting Started]]
+- [[Requests]]
+- [[Responses]]
 - [[Authentication]]
-
-- [[IndustrySets|Industry Sets]]
-- [[IndustryCodes|Industry Codes]]
-	- [[IndustryCodesByIndustrySet|by Industry Set]]
-	- [[IndustryCodesByAggregationScheme|by Aggregation Scheme]]
-
-- [[AggregationSchemes]]
-
-
-### Regional Data
-- [[RegionMultipliers]]
-- [[RegionCommodities]]
-- [[Glossary#]]
-
 
 ---
 # IMPLAN

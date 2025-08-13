@@ -1,4 +1,4 @@
-# API Documentation
+# IMPLAN Impact API
 
 IMPLAN provides a [REST](https://en.wikipedia.org/wiki/REST) API that includes most of the functionality of [Implan.com](https://app.implan.com/).
 These documents describe the format, function, and use of the API.
@@ -28,18 +28,12 @@ Some endpoints have rate limits to ensure smooth operation for all customers. Su
 | Instant Impact | 5 / second   |
 | Batch          | 6 / min      |
 
-There is also a maximum number of 2,500 events per any type of Request.
+There is also a maximum number of 2,500 [[Events]] per any type of Request.
 
 ---
 
-## Placeholders
+## Postman Collection
 
-When specifying endpoints, placeholder parameters will be indicated with braces. These must be replaced, braces and all, with valid values in order for the endpoints to work.
+Accompanying this Impact API Wiki is a [Postman](https://www.postman.com/) collection containing all the endpoints listed here.
 
-_e.g._ `/api/v1/fake-endpoint/{aggregationSchemeId}` indicates that the `{aggregationSchemeId}` placeholder should be replaced with a valid [[Aggregation Schemes|aggregation scheme id]] such as `/api/v1/fake-endpoint/14`.
-
----
-
-## Postman
-
-There is a [Postman](https://www.postman.com/) reference collection located [here](https://github.com/Implan-Group/api/blob/main/IMPLAN-API.postman_collection.json).
+It is available to download [HERE](https://github.com/Implan-Group/api/blob/main/IMPLAN-API.postman_collection.json).

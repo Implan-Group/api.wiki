@@ -13,22 +13,38 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tincidunt, quam
 
 ---
 
-## `METHOD /api/v1/path-to-endpoint/{param}`
+## 🖽 The XYZ Object
+
+| Property | Type | Details |
+| -------- | ---- | ------- |
+|          |      |         |
+
+---
+
+## 📋XYZ Options
+
+| Code | Name | Details |
+| ---- | ---- | ------- |
+|      |      |         |
+
+---
+
+# `METHOD /api/v1/path-to-endpoint/{param}`
 
 Further Details
-
-> [!NOTE]
-> Endpoint-specific Note/Caution/Warning
 
 | Parameter | Spec | Type | Details |
 | --------- | ---- | ---- | ------- |
 |           |      |      |         |
 
+> [!CAUTION]
+> Endpoint-specific Note/Caution/Warning
+
 ---
 
 ## 🧾Example
 
-#### Request
+#### 📤 Request
 
 > `GET /api/auth/4`
 > ```json
@@ -37,7 +53,7 @@ Further Details
 > }
 > ```
 
-#### Response
+#### 📥 Response
 
 > ```json
 > {

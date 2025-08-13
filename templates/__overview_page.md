@@ -26,3 +26,13 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tincidunt, quam
 | Code | Name | Details |
 | ---- | ---- | ------- |
 |      |      |         |
+
+---
+
+## Endpoints
+
+- [[ENDPOINT1]]
+- [[ENDPOINT1]]
+- [[ENDPOINT1]]
+- [[ENDPOINT1]]
+- [[ENDPOINT1]]
