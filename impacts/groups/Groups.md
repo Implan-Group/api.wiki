@@ -2,6 +2,7 @@
 
 https://support.implan.com/hc/en-us/articles/360042981553-Groups
 
+
 | Property      | Type       | Details                                                                 |
 | ------------- | ---------- | ----------------------------------------------------------------------- |
 | id            | guid       | The group's identifier.                                                 |

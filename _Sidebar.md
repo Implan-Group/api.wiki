@@ -17,7 +17,7 @@
 ### Regional Data
 - [[RegionMultipliers]]
 - [[RegionCommodities]]
-- 
+- [[Glossary#]]
 
 
 ---
