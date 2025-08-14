@@ -1,6 +1,10 @@
+# Industry Codes by Aggregation Scheme
+
+---
+
 # `GET /api/v1/IndustryCodes/{aggregationSchemeId}`
 
-Returns a list of all the [[IndustryCodes]] that belong to an [[AggregationSchemes|AggregationScheme]].
+Returns a list of all the Industry Codes that belong to an [[AggregationSchemes|AggregationScheme]].
 
 | Parameter           | Type | Details                                                                                             |
 | ------------------- | ---- | --------------------------------------------------------------------------------------------------- |
@@ -8,22 +12,25 @@ Returns a list of all the [[IndustryCodes]] that belong to an [[AggregationSchem
 
 ---
 
-## Example Request
+## 🧾Example
 
-### `GET /api/v1/IndustryCodes/14`
+#### 📤 Request
 
-```json
-[
-	// ❗this is only a portion of example data
-    {
-        "id": 5594,
-        "code": 1,
-        "description": "Oilseed farming"
-    },
-    {
-        "id": 5595,
-        "code": 2,
-        "description": "Grain farming"
-    },
-]
-```
+> `GET /api/v1/IndustryCodes/14`
+
+#### 📥 Response
+
+> ```json
+> [
+>     {
+>         "id": 5594,
+>         "code": 1,
+>         "description": "Oilseed farming"
+>     },
+>     {
+>         "id": 5595,
+>         "code": 2,
+>         "description": "Grain farming"
+>     },
+> ]
+> ```

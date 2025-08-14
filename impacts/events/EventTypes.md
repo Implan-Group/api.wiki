@@ -1,8 +1,10 @@
 # Event Types
 
-Depending on the country being used for the Project, different Event Types are available:
+Depending on the country being used for the Project, different Event Types are available.
 
-## US
+---
+
+## 📋United States Options
 
 - `IndustryOutput`
 - `IndustryEmployment`
@@ -18,7 +20,9 @@ Depending on the country being used for the Project, different Event Types are a
 - `CustomIndustryImpactAnalysis`
 - `IndustryContributionAnalysis`
 
-## Canadian
+---
+
+## 📋 Canadian Options
 
 - `IndustryOutput`
 - `IndustryEmployment`
@@ -35,7 +39,9 @@ Depending on the country being used for the Project, different Event Types are a
 - `CustomIndustryImpactAnalysis`
 - `IndustryContributionAnalysis`
 
-## International
+---
+
+## 📋 International Options
 
 - `IndustryOutput`
 - `IndustryEmployment`

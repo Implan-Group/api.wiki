@@ -1,7 +1,16 @@
 # Groups
 
-https://support.implan.com/hc/en-us/articles/360042981553-Groups
+#### 🔗Links
+- https://support.implan.com/hc/en-us/articles/360042981553-Groups
 
+> [!WARNING]
+> While specifying a Group to be added:
+> - Do not specify an `id`, it will automatically be generated.
+> - Include only _one_ of `HashId`, `Urid`, `UserModelId`, or `ModelId`.
+
+---
+
+## The Group Object
 
 | Property      | Type       | Details                                                                 |
 | ------------- | ---------- | ----------------------------------------------------------------------- |
@@ -17,14 +26,9 @@ https://support.implan.com/hc/en-us/articles/360042981553-Groups
 | datasetId     | int❔      | The [[Datasets\|Dataset Id]] for the group.                             |
 | groupEvents   | array[str] | A list of [[Groups#Group Events]] associated with the group.  .         |
 
-> [!WARNING]
-> While specifying a Group to be added:
-> - Do not specify an `id`, it will automatically be generated.
-> - Include only _one_ of `HashId`, `Urid`, `UserModelId`, or `ModelId`.
-
 ---
 
-## Group Events
+## The Group Event Object
 
 | Property      | Type    | Details                                                                 |
 | ------------- | ------- | ----------------------------------------------------------------------- |

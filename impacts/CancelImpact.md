@@ -1,7 +1,10 @@
+# Cancel Impact
+
+---
+
 # `PUT /api/v1/impact/cancel/{runId}`
 
 This endpoint cancels a running or completed Impact.
-
 When the impact is cancelled, the response will be `Analysis run cancelled.`
 
 | Parameter | Spec  | Type | Details                    |
@@ -10,10 +13,14 @@ When the impact is cancelled, the response will be `Analysis run cancelled.`
 
 ---
 
-## Example
+## 🧾Example
 
-### `PUT /api/v1/impact/cancel/17280`
+#### 📤 Request
 
-```json
-Analysis run cancelled.
-```
+> `PUT /api/v1/impact/cancel/17280`
+
+#### 📥 Response
+
+> ```json
+> Analysis run cancelled.
+> ```

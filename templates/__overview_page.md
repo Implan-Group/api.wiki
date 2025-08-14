@@ -29,7 +29,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tincidunt, quam
 
 ---
 
-## Endpoints
+## 🌐 Endpoints
 
 - [[ENDPOINT1]]
 - [[ENDPOINT1]]

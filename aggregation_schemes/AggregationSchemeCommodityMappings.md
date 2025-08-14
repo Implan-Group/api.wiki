@@ -1,6 +1,11 @@
-# Commodity Mappings
+# Aggregation Scheme - Commodity Mappings
 
 For a custom [[AggregationSchemes|Aggregation Scheme]], returns the mappings of customized commodities to their base IMPLAN commodity code.
+
+
+---
+
+## 🖽 The Commodity Mapping Object
 
 | Property           | Type | Details                                 |
 | :----------------- | :--- | :-------------------------------------- |
@@ -21,20 +26,23 @@ For a custom [[AggregationSchemes|Aggregation Scheme]], returns the mappings of 
 
 ---
 
-## Example:
+## 🧾Example
 
-### `GET /api/v1/aggregationSchemes/2127/commodity-mapping`
+#### 📤 Request
 
-```json
-[
-	// ❗this is only a portion of example data
-    {
-        "displayCode": "3002",
-        "displayDescription": "ones",
-        "codeFrom": 3001,
-        "codeTo": 3001,
-        "commodityIdFrom": 1692,
-        "commodityIdTo": 1692
-    },
-]
-```
+> `GET /api/v1/aggregationSchemes/2127/commodity-mapping`
+
+#### 📥 Response
+
+> ```json
+> [
+>     {
+>         "displayCode": "3002",
+>         "displayDescription": "ones",
+>         "codeFrom": 3001,
+>         "codeTo": 3001,
+>         "commodityIdFrom": 1692,
+>         "commodityIdTo": 1692
+>     },
+> ]
+> ```

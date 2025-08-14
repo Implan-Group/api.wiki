@@ -1,11 +1,27 @@
-# Industry Sets
+# Industries
 
-🔗[IMPLAN Industries](https://support.implan.com/hc/en-us/articles/360040840994-Picking-an-Industry)
+#### 🔗Links
+- https://support.implan.com/hc/en-us/articles/360040840994-Picking-an-Industry
+- https://support.implan.com/hc/en-us/articles/360034895094-Industry-Scheme
 
-An Industry Set is a particular grouping of all the Industries in a [[definitions/RegionTypes#Country|Country]].
+---
 
+## 🖽 The Industry Code Object
 
-## `IndustrySet` Model
+An Industry Code refers to a particular industry in an [[GetIndustrySets|Industry Set]].
+
+| Property    | Type | Details                                                                                            |
+| :---------- | :--- | :------------------------------------------------------------------------------------------------- |
+| id          | int  | An internal identifier used to separate different versions of the same Industry in different Sets. |
+| code        | int  | The `IndustryCode` itself.                                                                         |
+| description | str  | A description of the Industry this Code represents.                                                |
+
+---
+
+## 🖽 The Industry Set Object
+
+An Industry Set is a particular grouping of all the Industries in a [[RegionTypes#Country|Country]].
+
 | Property                   | Type  | Details                                                                                                                                   |
 | :------------------------- | :---- | :---------------------------------------------------------------------------------------------------------------------------------------- |
 | id                         | int   | The Industry Set's Identifier, often referred to as the `IndustrySetId`.                                                                  |
@@ -16,21 +32,10 @@ An Industry Set is a particular grouping of all the Industries in a [[definition
 | mapTypeId                  | int   |                                                                                                                                           |
 | isNaicsCompatible          | bool  | Whether or not this Industry Set is compatible with [NAICS](https://en.wikipedia.org/wiki/North_American_Industry_Classification_System). |
 
- ---
+---
 
-## `GET /api/v1/industry-sets`
+## 🌐 Endpoints
 
-```json
-[
-	// ❗this is only a portion of example data
-	{
-        "id": 12,
-        "description": "528 Industries",
-        "defaultAggregationSchemeId": 14,
-        "activeStatus": true,
-        "isDefault": true,
-        "mapTypeId": 1,
-        "isNaicsCompatible": true
-    }
-]
-```
+- [[GetIndustrySets]]
+- [[IndustryCodesByIndustrySet]]
+- [[IndustryCodesByAggregationScheme]]

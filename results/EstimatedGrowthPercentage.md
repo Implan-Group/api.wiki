@@ -1,8 +1,13 @@
+# Estimated Growth Percentage
+
+#### 🔗Links
+- https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Economic-Indicator-Results
+
+---
+
 # `GET /api/v1/impact/results/EstimatedGrowthPercentage/{runId}`
 
 This endpoint returns a `csv` report of the Estimated Growth Percentages for a Impact Analysis.
-
-https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Economic-Indicator-Results
 
 | Parameter | Spec  | Type              | Details                                                                |
 | --------- | ----- | ----------------- | ---------------------------------------------------------------------- |
@@ -16,13 +21,16 @@ https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Eco
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/impact/results/EstimatedGrowthPercentage/17289`
+#### 📤 Request
 
-```csv
-# This is only a portion of example data
-Display Code,Display Description,Industry Total Output,Impact Output,Estimated Growth Percentage
-10,All other crop farming,453067431.0,108366766844.0,23918.0
-414,Air transportation,758777110.0,42609263470.0,5615.0
-```
+> `GET /api/v1/impact/results/EstimatedGrowthPercentage/17289`
+
+#### 📥 Response
+
+> ```csv
+> Display Code,Display Description,Industry Total Output,Impact Output,Estimated Growth Percentage
+> 10,All other crop farming,453067431.0,108366766844.0,23918.0
+> 414,Air transportation,758777110.0,42609263470.0,5615.0
+> ```

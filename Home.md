@@ -3,18 +3,24 @@
 IMPLAN provides a [REST](https://en.wikipedia.org/wiki/REST) API that includes most of the functionality of [Implan.com](https://app.implan.com/).
 These documents describe the format, function, and use of the API.
 
-This document assumes a working knowledge of IMPLAN Cloud and its workflow; further information can be found on [support.implan.com].
+This document assumes a working knowledge of IMPLAN Cloud and its workflow.
+
+#### 🔗Links
+- https://support.implan.com
+- [Glossary](https://support.implan.com/hc/en-us/sections/16901820111003-Glossary) of economic terms.
 
 ---
 
-## Endpoint Details
+## API Endpoint Details
 
 The API is available at [https://api.implan.com/], all endpoints are listed in these documents as relative paths from this root.
-All requests and responses are expected to use UTF-8.
+
+- [[Requests]]
+- [[Responses]]
 
 ---
 
-## Rate Limits
+## ❗Rate Limits
 
 Submitting too many authorization requests in a short period time runs the risk of a temporary ban. Please follow the guidelines in [[Authorization]] to avoid triggering this.
 

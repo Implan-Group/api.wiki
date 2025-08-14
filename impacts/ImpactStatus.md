@@ -1,14 +1,8 @@
-# `GET /api/v1/impact/status/{runId}`
-
-This endpoint retrieves the current Status of an Impact Run.
-
-| Parameter | Spec  | Type | Details                    |
-| --------- | ----- | ---- | -------------------------- |
-| runId     | route | int  | The Impact Run Identifier. |
+# Impact Status
 
 ---
 
-## Impact Status
+## 📋Impact Status Options
 
 | Name              | Details                                                      |
 | ----------------- | ------------------------------------------------------------ |
@@ -21,10 +15,22 @@ This endpoint retrieves the current Status of an Impact Run.
 
 ---
 
-## Example
+# `GET /api/v1/impact/status/{runId}`
 
-### `GET /api/v1/impact/status/17280`
+This endpoint retrieves the current Status of an Impact Run.
 
-```
-UserCancelled
-```
+| Parameter | Spec  | Type | Details                    |
+| --------- | ----- | ---- | -------------------------- |
+| runId     | route | int  | The Impact Run Identifier. |
+
+---
+
+## 🧾Example
+
+#### 📤 Request
+
+> `GET /api/v1/impact/status/17280`
+
+#### 📥 Response
+
+> `UserCancelled`

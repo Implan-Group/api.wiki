@@ -1,17 +1,23 @@
+# Environmental Impact - Industry Summary
+
+#### 🔗Links
+- https://support.implan.com/hc/en-us/articles/34326361603867-Environmental-Results
+
+---
+
 # `GET /api/v1/impact/results/EnvironmentIndustrySummary/{runId}`
 
 This endpoint returns a `csv` report of the Environment Category Impact by Industry for a Impact Analysis.
-
-https://support.implan.com/hc/en-us/articles/34326361603867-Environmental-Results
 
 | Parameter | Spec  | Type | Details                                   |
 | --------- | ----- | ---- | ----------------------------------------- |
 | runId     | route | int  | The [[RunImpact\|Impact Run Identifier]]. |
 | body      | body  | json | A specification for the filters.          |
 
----
+> [!CAUTION]
+> There is a maximum limit of 5,000 rows returned in this csv. Please add additional filters in order to reduce the number of rows.
 
-## Filters
+### 📋Filters
 
 | Property                 | Type              | Details                                                        |
 | ------------------------ | ----------------- | -------------------------------------------------------------- |
@@ -29,22 +35,22 @@ https://support.implan.com/hc/en-us/articles/34326361603867-Environmental-Result
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/impact/results/EnvironmentIndustrySummary/17289`
+#### 📤 Request
 
-```json
-{
-  "dollarYear": 2019,
-  "environmentReleaseString": "2023",
-}
-```
+> `GET /api/v1/impact/results/EnvironmentIndustrySummary/17289`
 
+> ```json
+> {
+>   "dollarYear": 2019,
+>   "environmentReleaseString": "2023",
+> }
+> ```
 
-#### Response
+#### 📥 Response
 
-```csv
-# This is only a portion of example data
-Industry,Commercial Non-Hazardous Waste Excluding Construction Activities kg,Commercial Non-Hazardous Waste From Construction Activities kg,Commercial RCRA Defined Hazardous Waste kg,Criteria and Hazardous Air Emissions kg,Greenhouse Gases kg,Land Use m2*a,Mineral Extraction kg,Mineral Extraction MJ,Nitrogen and PHosphorous Releases from Agriculture kg,Pesticide Releases kg,Point Source Industrial Releases to Ground kg,Point Source Releases to Water kBq,Point Source Releases to Water kg,Water Withdrawals kg
-1 - Oilseed farming,109322.0,,74.0,829132.0,8122846.0,288717347.0,,,69452.0,14336.0,,,,3220162276.0
-```
+> ```csv
+> Industry,Commercial Non-Hazardous Waste Excluding Construction Activities kg,Commercial Non-Hazardous Waste From Construction Activities kg,Commercial RCRA Defined Hazardous Waste kg,Criteria and Hazardous Air Emissions kg,Greenhouse Gases kg,Land Use m2*a,Mineral Extraction kg,Mineral Extraction MJ,Nitrogen and PHosphorous Releases from Agriculture kg,Pesticide Releases kg,Point Source Industrial Releases to Ground kg,Point Source Releases to Water kBq,Point Source Releases to Water kg,Water Withdrawals kg
+> 1 - Oilseed farming,109322.0,,74.0,829132.0,8122846.0,288717347.0,,,69452.0,14336.0,,,,3220162276.0
+> ```

@@ -1,8 +1,13 @@
+# Impact - Occupation Core Competencies
+
+#### 🔗Links
+- https://support.implan.com/hc/en-us/articles/18590235069339-Occupation-Results
+
+---
+
 # `GET /api/v1/impact/results/ImpactOccupationCoreCompetencies/{runId}`
 
-This endpoint returns a `zip` of `csv` reports of the Occupation Core Competencies for a Impact Analysis.
-
-https://support.implan.com/hc/en-us/articles/18590235069339-Occupation-Results
+This endpoint returns a `zip` file containing `csv` reports of the Occupation Core Competencies for a Impact Analysis.
 
 | Parameter | Spec  | Type              | Details                                                                |
 | --------- | ----- | ----------------- | ---------------------------------------------------------------------- |
@@ -16,16 +21,18 @@ https://support.implan.com/hc/en-us/articles/18590235069339-Occupation-Results
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/impact/results/ImpactOccupationCoreCompetencies/17289`
+#### 📤 Request
 
-#### Response
+> `GET /api/v1/impact/results/ImpactOccupationCoreCompetencies/17289`
 
-A `zip` file containing 6 files:
-- Ability.csv
-- Education.csv
-- Knowledge.csv
-- OnJobTraining.csv
-- Skill.csv
-- WorkExperience.csv
+#### 📥 Response
+
+- A `zip` file containing 6 files
+	- Ability.csv
+	- Education.csv
+	- Knowledge.csv
+	- OnJobTraining.csv
+	- Skill.csv
+	- WorkExperience.csv

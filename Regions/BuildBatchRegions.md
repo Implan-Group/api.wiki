@@ -1,34 +1,36 @@
-# Build Batch Regions
+# Regions - Build Batch
 
-This endpoint will allow a user to batch build single regions by urid and aggregation scheme.  Specify the aggregation scheme id in the url, and the urid or list of urids separated by a comma in the body.
+This endpoint provides a way to build multiple [[Regions]] at once.
+
+> [!WARNING]
+> Only Regions that needed to be built will be returned from this endpoint; any existing Regions will not be returned.
 
 ---
 
 # `POST /api/v1/region/build/batch/{aggregationSchemeId}`
 
-| Parameter           | Spec  | Type | Details                                                                         |
-| ------------------- | ----- | ---- | ------------------------------------------------------------------------------- |
-| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the new Region will belong to |
-
-A json body must be included with this Request that specifies a list of [[Glossary#HashId|Hash Ids]] or [[Glossary#URID|URIDs]] that will be built:
-
-```json
-[
-    "yDxXX13pxJ",
-    "A2xqMqdLxq"
-]
-```
-
-The Response from this Endpoint is a list of the specified [[Regions]] that needed to be built. If any or all of the specified Regions have already been built, they will not be returned in the response.
+| Parameter           | Spec  | Type | Details                                                                                |
+| ------------------- | ----- | ---- | -------------------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme Id]] the new Region will belong to        |
+| body                | body  | str  | A list of [[Glossary#Regional Identifiers]] for all the Regions to build and retrieve. |
 
 ---
 
-## Example
+## 🧾Example
 
-### `POST /api/v1/region/build/batch/1`
-```json
-[
-    "yDxXX13pxJ",
-    "A2xqMqdLxq"
-]
-```
+#### 📤 Request
+
+> `POST /api/v1/region/build/batch/1`
+
+> ```json
+> [
+>     "yDxXX13pxJ",
+>     "A2xqMqdLxq"
+> ]
+> ```
+
+#### 📥 Response
+
+> ```json
+> []
+> ```

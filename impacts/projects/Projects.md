@@ -1,5 +1,12 @@
 # Projects
 
+#### 🔗Links
+- https://support.implan.com/hc/en-us/articles/360051149333-Quick-Start-Guide-2-Starting-a-Project-in-IMPLAN
+
+---
+
+## 🖽 The Project Object
+
 | Property            | Type  | Details                                                                                   |
 | ------------------- | ----- | ----------------------------------------------------------------------------------------- |
 | id                  | guid  | This is the Project's Id, used for adding Events, Groups, and other Project manipulation. |
@@ -12,16 +19,30 @@
 
 ---
 
-## Example
+## 🧾Example
 
-```json
-{
-    "id": "eb94fb7f-d74b-4b4d-b7e2-133face0e3ae",
-    "title": "Example Project",
-    "aggregationSchemeId": 14,
-    "householdSetId": 1,
-    "isMrio": false,
-    "folderId": null,
-    "lastImpactRunId": null
-}
-```
+> ```json
+> {
+>     "id": "eb94fb7f-d74b-4b4d-b7e2-133face0e3ae",
+>     "title": "Example Project",
+>     "aggregationSchemeId": 14,
+>     "householdSetId": 1,
+>     "isMrio": false,
+>     "folderId": null,
+>     "lastImpactRunId": null
+> }
+> ```
+
+---
+
+## 🌐 Endpoints
+
+- [[CreateProject]]
+- [[DeleteProject]]
+- [[DuplicateProject]]
+- [[GetProject]]
+- [[GetProjects]]
+- [[GetSharedProjects]]
+- [[ShareProject]]
+- [[TransferProject]]
+- [[UpdateProject]]

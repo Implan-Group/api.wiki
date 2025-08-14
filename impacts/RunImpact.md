@@ -1,3 +1,7 @@
+# Run Impact
+
+---
+
 # `POST /api/v1/impact/{projectId}`
 
 This endpoint starts an Impact Analysis for a [[Projects|Project]].
@@ -12,11 +16,12 @@ When the analysis is successfully started, the response will be an `int` `Impact
 
 ---
 
-## Example
+## 🧾Example
 
-### `POST /api/v1/impact/project/8e20454a-d7c1-4521-ad53-1624dcef974a`
+#### 📤 Request
 
-```json
-// example data
-17280
-```
+> `POST /api/v1/impact/project/8e20454a-d7c1-4521-ad53-1624dcef974a`
+
+#### 📥 Response
+
+> `17280`

@@ -1,6 +1,10 @@
-# Industry Mappings
+# Aggregation Scheme - Industry Mappings
 
 For a custom [[AggregationSchemes|Aggregation Scheme]], returns the mappings of customized industries to their base IMPLAN code.
+
+---
+
+## 🖽 The Industry Mapping Object
 
 | Property           | Type | Details                                 |
 | :----------------- | :--- | :-------------------------------------- |
@@ -21,19 +25,23 @@ For a custom [[AggregationSchemes|Aggregation Scheme]], returns the mappings of 
 
 ---
 
-## Example:
+## 🧾Example
 
-### `GET /api/v1/aggregationSchemes/2127/industry-mapping`
+#### 📤 Request
 
-```json
-[
-	// ❗this is only a portion of example data
-    {
-        "displayCode": "1",
-        "displayDescription": "Threes",
-        "codeFrom": 3,
-        "codeTo": 3,
-        "industryIdFrom": 4640,
-        "industryIdTo": 4640
-    },
-```
+> `GET /api/v1/aggregationSchemes/2127/industry-mapping`
+
+#### 📥 Response
+
+> ```json
+> [
+>     {
+>         "displayCode": "1",
+>         "displayDescription": "Threes",
+>         "codeFrom": 3,
+>         "codeTo": 3,
+>         "industryIdFrom": 4640,
+>         "industryIdTo": 4640
+>     },
+> ]
+> ```

@@ -1,8 +1,13 @@
+# Summary Economic Indicators
+
+#### 🔗Links
+- https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Economic-Indicator-Results
+
+---
+
 # `GET /api/v1/impact/results/SummaryEconomicIndicators/{runId}`
 
 This endpoint returns a `csv` report of the Summary Economic Indicators for a Impact Analysis.
-
-https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Economic-Indicator-Results
 
 | Parameter | Spec  | Type              | Details                                                                |
 | --------- | ----- | ----------------- | ---------------------------------------------------------------------- |
@@ -16,12 +21,15 @@ https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Eco
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/impact/results/SummaryEconomicIndicators/17280`
+#### 📤 Request
 
-```csv
-# This is only a portion of example data
-GroupName, EventName, ModelName, Impact, Employment, LaborIncome, ValueAdded, Output, TagName
-Group 2 (2020),Event 4 IO-414-20000000000_Adv-SAM-No LPP-No Mar-No Emp-No EC-No PI-20000000000_Edited-No,South Carolina (2020),1 - Direct,155740.0,32241642330.0,17211263811.0,23220277486.0,""
-```
+> `GET /api/v1/impact/results/SummaryEconomicIndicators/17280`
+
+#### 📥 Response
+
+> ```csv
+> GroupName, EventName, ModelName, Impact, Employment, LaborIncome, ValueAdded, Output, TagName
+> Group 2 (2020),Event 4 IO-414-20000000000_Adv-SAM-No LPP-No Mar-No Emp-No EC-No PI-20000000000_Edited-No,South Carolina (2020),1 - Direct,155740.0,32241642330.0,17211263811.0,23220277486.0,""
+> ```

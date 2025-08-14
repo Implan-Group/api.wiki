@@ -1,10 +1,8 @@
-# `POST /api/v1/impact/project/{projectId}/duplicate`
+# Duplicate Project
 
-This endpoint duplicates an existing Project.
+---
 
-| Parameter | Spec  | Type | Details                                                          |
-| --------- | ----- | ---- | ---------------------------------------------------------------- |
-| projectId | route | guid | The Project's Id.                                                |
+## 🖽 The Duplicated Project Object
 
 | Property    | Type | Details                                                                             |
 | ----------- | ---- | ----------------------------------------------------------------------------------- |
@@ -13,16 +11,27 @@ This endpoint duplicates an existing Project.
 
 ---
 
-## Example
+# `POST /api/v1/impact/project/{projectId}/duplicate`
 
- `POST /api/v1/impact/project/496256c2-a089-4d42-a1a1-cafee3a43216/duplicate`
+This endpoint duplicates an existing Project.
 
-#### Response
+| Parameter | Spec  | Type | Details                                                          |
+| --------- | ----- | ---- | ---------------------------------------------------------------- |
+| projectId | route | guid | The Project's Id.                                                |
 
-```json
-// This is only example data
-{
-    "guid": "deadbeef-cafe-0000-0000-000000000000",
-    "projectName": "New Title",
-}
-```
+---
+
+## 🧾Example
+
+#### 📤 Request
+
+> `POST /api/v1/impact/project/496256c2-a089-4d42-a1a1-cafee3a43216/duplicate`
+
+#### 📥 Response
+
+> ```json
+> {
+>     "guid": "deadbeef-cafe-0000-0000-000000000000",
+>     "projectName": "New Title",
+> }
+> ```

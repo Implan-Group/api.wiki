@@ -12,23 +12,30 @@ Continued authentication attempts can result in temporary API bans and/or additi
 
 ---
 
-## `POST /api/auth`
+# `POST /api/auth`
 
 | Parameter | Spec | Type | Details                                                                    |
 | --------- | ---- | ---- | -------------------------------------------------------------------------- |
 | body      | body | json | A json body containing your IMPLAN username and password must be included. |
 
-### Example Body:
 
-```json
-{
-	"username": "{USERNAME}",
-	"password": "{PASSWORD}"
-}
-```
+---
 
+## 🧾Example
 
-### Example Response:
-```
-Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Il95RlFIVmtRd1ptaU0yaWpUaldZeSJ9.eyJzZXNzaW9uTGlmZXRpbWUiOjgsImlkbGVTZXNzaW9uTGlmZXRpbWUiOjgsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImVhc3Rlci5lZ2dAaW1wbGFuLmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2dpdmVubmFtZSI6IkVhc3RlciIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL3N1cm5hbWUiOiJFZ2ciLCJpc0V6UHJveHlVc2VyIjpmYWxzZSwiaXNzIjoiaHR0cHM6Ly9sb2dpbi5pbXBsYW4uY29tLyIsInN1YiI6ImF1dGgwfGRlYWRiZWVmIiwiYXVkIjpbImh0dHBzOi8vc2VydmljZXMuaW1wbGFuLmNvbSJdLCJpYXQiOjIwMDAwMDAwMDEsImV4cCI6MjAwMDAwMDAwMSwic2NvcGUiOiJvcGVuaWQgcHJvZmlsZSBlbWFpbCIsImF6cCI6IjEzMzd8LXw0Pjw-PDB8MiJ9.o75LYtAVljjNjVZvTpxxG8P3TWSPoCzSv6IOwwv__M4wNnTnmucDtPfazSrBwzDWlfU5VU55LvvzSviJY1dQA8eHiW1z4xkFfnkvZJQ9eHHpgScvrp4oKXL98cE002iAf87R7RQUWP0-ZqWx2h366mjbaIwzS-S8JzNk9K7tjL4OWGDoEIq5oWxD37EFROFLLxDB5-zzW7CBm8Rh77M7Rx_hPAFvLrnI1w_X6QCVfa9eOnDjxWLru1w21GZX3v8MUdu0ib25lolfMg-4rGsTbXgIQdsLVI4XPx0WThyz-8cKbE3hI_AZ_egxibEeP31yhfcgm3mFxtpVaw5gl1KyHw
-```
+#### 📤 Request
+
+> `POST /api/auth`
+
+> ```json
+> {
+> 	"username": "fake.user@example.com",
+> 	"password": "fake_password"
+> }
+> ```
+
+#### 📥 Response
+
+> ```
+> Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uTGlmZXRpbWUiOjAsImlkbGVTZXNzaW9uTGlmZXRpbWUiOjAsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImZha2UudXNlckBleGFtcGxlLmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2dpdmVubmFtZSI6IkZha2UiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9zdXJuYW1lIjoiVXNlciIsImlzcyI6Imh0dHBzOi8vYXBwLmltcGxhbi5jb20vIiwic3ViIjoiYXV0aDB8ZGVhZGJlZWZjYWZlIiwiYXVkIjpbImh0dHBzOi8vc2VydmljZXMuaW1wbGFuLmNvbSJdLCJpYXQiOjE3NTUwMDAwMDAsImV4cCI6MTc1NTAwMDAwMCwic2NvcGUiOiJDb25ncmF0cywgeW91IGZvdW5kIG15IGVhc3RlciBlZ2chIiwiYXpwIjoiV2hhenAgd2l0aCB5b3U_In0.CPjOYKWrUee-x4rntlXsDRzZ_4JW3OcsrwdnH8x8s18
+> ```

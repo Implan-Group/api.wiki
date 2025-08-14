@@ -7,7 +7,7 @@ Only purchased Regions will be accessible through this endpoint.
 | ----------- | ---- | ------------------------------------------------------------------------- |
 | id          | int  | The Region's Model Identifier, unique only for this [[Datasets\|dataset]] |
 | description | str  | The Region's description                                                  |
-| regionType  | str  | The Region's [[definitions/RegionTypes]]                                               |
+| regionType  | str  | The Region's [[RegionTypes]]                                               |
 
 ---
 

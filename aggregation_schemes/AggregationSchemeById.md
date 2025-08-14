@@ -1,6 +1,10 @@
-# `GET /api/v1/aggregationschemes/{aggregationSchemeId}`
+# Aggregation Scheme by Id
 
-Retrieves an [[AggregationSchemes|Aggregation Scheme]] with its identifier.
+Gets an [[AggregationSchemes|Aggregation Scheme]] matching a specified identifier.
+
+---
+
+# `GET /api/v1/aggregationschemes/{aggregationSchemeId}`
 
 | Parameter           | Spec  | Type | Details                              |
 | ------------------- | ----- | ---- | ------------------------------------ |
@@ -10,21 +14,19 @@ Retrieves an [[AggregationSchemes|Aggregation Scheme]] with its identifier.
 
 ## Example:
 
-#### Request
+#### 📤 Request
 
-- `GET /api/v1/aggregationschemes/1`
+>- `GET /api/v1/aggregationschemes/1`
 
-#### Response
+#### 📥 Response
 
-```json
-// ❗this is only example data
-{
-    "id": 1,
-    "description": "536 Unaggregated",
-    "industrySetId": 2,
-    "householdSetIds": [ 1, 2 ],
-    "mapCode": "US",
-    "status": "Complete"
-}
-```
-
+>```json
+>{
+>    "id": 1,
+>    "description": "536 Unaggregated",
+>    "industrySetId": 2,
+>    "householdSetIds": [ 1, 2 ],
+>    "mapCode": "US",
+>    "status": "Complete"
+>}
+>```

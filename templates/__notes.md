@@ -10,4 +10,8 @@ https://docs.github.com/en/get-started/writing-on-github/getting-started-with-wr
 
 ---
 
-# IDs used in these documents:
+## APIs used as reference:
+
+- https://scryfall.com/docs/api/
+- https://developer.spotify.com/documentation/web-api
+- https://docs.stripe.com/api

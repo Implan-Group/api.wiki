@@ -4,7 +4,7 @@ To help you get started with using the Impact API, this section will provide a q
 
 ## Process
 1. Get [[Authentication|authenticated]] to the API.
-2. Identify the [[Data Year|data year]] / [[Datasets|data set]] that you will be using. This choice effects all other identifiers.
+2. Identify the Data Year and [[Datasets|Dataset]] you will be using.
 3. Find the [[Regions|region(s)]] that you will be using.
 4. Choose the [[Industry|industries]] that you will be using in [[Event|events]]
 5. Create a [[Projects|project]]

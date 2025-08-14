@@ -1,3 +1,7 @@
+# Delete Group
+
+---
+
 # `DELETE /api/v1/impact/project/{projectId}/group/{groupId}`
 
 This endpoint deletes an existing [[Groups|Group]].
@@ -10,6 +14,12 @@ The response will simply be a `200 OK` if the Group has been deleted.
 
 ---
 
-## Example
+## 🧾Example
 
-### `DELETE /api/v1/impact/project/03be9dc4-bad7-4d9c-92f9-184c4388ad56/group/1d81eeec-1ace-4fbc-a90f-1189e32e6061`
+#### 📤 Request
+
+> `DELETE /api/v1/impact/project/03be9dc4-bad7-4d9c-92f9-184c4388ad56/group/1d81eeec-1ace-4fbc-a90f-1189e32e6061`
+
+#### 📥 Response
+
+> `200 OK`

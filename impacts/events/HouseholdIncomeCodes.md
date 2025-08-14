@@ -1,8 +1,10 @@
 # Household Income Codes
 
-These are used with [[Events]], usually `HouseholdIncome`.
+These are used with [[Events]], often for [[Events#🖽 The Household Income Event Object]].
 
-## US
+---
+
+## 📋United States Options
 
 | Code  | Details             |
 | ----- | ------------------- |
@@ -16,13 +18,17 @@ These are used with [[Events]], usually `HouseholdIncome`.
 | 10008 | Households 150-200k |
 | 10009 | Households > 200k   |
 
-## Canada
+---
+
+## 📋Canadian Options
 
 | Code  | Details    |
 | ----- | ---------- |
 | 10001 | Households |
 
-## International
+---
+
+## 📋International Options
 
 | Code  | Details                                                                                     |
 | ----- | ------------------------------------------------------------------------------------------- |

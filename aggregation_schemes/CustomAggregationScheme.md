@@ -1,24 +1,33 @@
-# Custom Aggregation Schemes
+# Aggregation Scheme - Customization
 
-It is possible to define your own custom Aggregation Scheme.
-Just like in the IMPLAN Cloud platform, not all Industry Codes must be defined as part of a Sector. Any unmapped industries will automatically be added as-is to the Custom Aggregation Scheme.
+Use these endpoints to define your own customized [[AggregationSchemes|Aggregation Scheme.]]
 
-## Custom Aggregation Scheme Model
+> [!NOTE]
+> Just like in IMPLAN Cloud, not all [[IndustryCodes]] must be defined as part of a sector.
+> Any unmapped industries will automatically be added as-is to the custom scheme.
 
-| Property      | Type                        | Details                                                           |
-| :------------ | :-------------------------- | :---------------------------------------------------------------- |
-| description   | str                         | A description for the custom Aggregation Scheme.                  |
-| industrySetId | int                         | The [[IndustrySets\|Industry Set Id]] for the Aggregation Scheme. |
-| groups        | array[customAggGroup] | A list of the customized Aggregation Scheme Groupings.            |
+---
 
-## Custom Aggregation Grouping Model
+## 🖽 The Custom Aggregation Scheme Object
 
-| Property    | Type                   | Details                                              |
-| :---------- | :--------------------- | :--------------------------------------------------- |
-| description | str                    | A description for the custom Aggregation Grouping.   |
-| sectors     | array[customAggSector] | A list of the customized Aggregation Scheme Sectors. |
+| Property      | Type  | Details                                                           |
+|:------------- |:----- |:----------------------------------------------------------------- |
+| description   | str   | A description for the custom Aggregation Scheme.                  |
+| industrySetId | int   | The [[GetIndustrySets\|Industry Set Id]] for the Aggregation Scheme. |
+| groups        | array | A list of `Custom Aggregation Grouping` objects.                  |
 
-## Custom Aggregation Sectoring Model
+---
+
+## 🖽  The Custom Aggregation Grouping Object
+
+| Property    | Type  | Details                                            |
+|:----------- |:----- |:-------------------------------------------------- |
+| description | str   | A description for the custom Aggregation Grouping. |
+| sectors     | array | A list of `Custom Aggregation Sectoring` objects.  |
+
+---
+
+## 🖽 The Custom Aggregation Sectoring Object
 
 | Property    | Type | Details                                               |
 | :---------- | :--- | :---------------------------------------------------- |
@@ -26,49 +35,59 @@ Just like in the IMPLAN Cloud platform, not all Industry Codes must be defined a
 | code        | int  | The [[IndustryCodes\|Industry Code]] for this sector. |
 
 ---
+
 # `POST /api/v1/aggregationSchemes/create-custom-industry-aggregation-scheme`
 
-Returns a single `int`, the newly created Aggregation Scheme's Id.
-A custom Aggregation Scheme takes some time to build and process, see [[AggregationSchemeDetails]].
+Returns the `int` identifier of the newly created custom aggregation scheme.
+Use [[AggregationSchemeById]] to retrieve all the details of the new scheme.
+
+> [!WARNING]
+> Custom aggregation schemes take time to build and process.
+> Until the scheme's `status` is `Completed` it cannot be used.
 
 ---
 
-## Example:
+## 🧾Example
 
-### `POST /api/v1/aggregationSchemes/create-custom-industry-aggregation-scheme`
+#### 📤 Request
 
-```json
-// ❗this is only a portion of example data
-{
-    "description": "Example Custom Aggregation Scheme",
-    "industrysetid": 2,
-    "groups": [
-        {
-            "description": "Agg Grouping #1",
-            "sectors": [
-                {
-                    "description": "G01S01",
-                    "code": 1
-                },
-                {
-                    "description": "G01S02",
-                    "code": 2
-                }
-            ]
-        },
-        {
-            "description": "Agg Grouping #2",
-            "sectors": [
-                {
-                    "description": "G02S01",
-                    "code": 3
-                },
-                {
-                    "description": "G02S02",
-                    "code": 4
-                }
-            ]
-        }
-    ]
-}
-```
+> `POST /api/v1/aggregationSchemes/create-custom-industry-aggregation-scheme`
+
+> ```json
+> {
+>     "description": "Example Custom Aggregation Scheme",
+>     "industrysetid": 2,
+>     "groups": [
+>         {
+>             "description": "Agg Grouping No1",
+>             "sectors": [
+>                 {
+>                     "description": "G01S01",
+>                     "code": 1
+>                 },
+>                 {
+>                     "description": "G01S02",
+>                     "code": 2
+>                 }
+>             ]
+>         },
+>         {
+>             "description": "Agg Grouping No2",
+>             "sectors": [
+>                 {
+>                     "description": "G02S01",
+>                     "code": 3
+>                 },
+>                 {
+>                     "description": "G02S02",
+>                     "code": 4
+>                 }
+>             ]
+>         }
+>     ]
+> }
+> ```
+
+#### 📥 Response
+
+> `1429`
