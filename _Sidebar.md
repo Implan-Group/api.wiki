@@ -10,7 +10,7 @@
 
 ---
   
-- [[AggregationSchemes|Aggregation Schemes]]
+- [[AggregationSchemes]]
 - [[Datasets]]
 - [[Events]]
 - [[Groups]]
@@ -22,7 +22,7 @@
 
 ---
 
-- [[CodeExamples|Code Examples]]
+- [[CodeExamples]]
 
 ---
 # IMPLAN
