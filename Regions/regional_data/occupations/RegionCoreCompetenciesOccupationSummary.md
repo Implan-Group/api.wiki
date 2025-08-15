@@ -1,14 +1,8 @@
-# `GET /api/v1/regions/export/{aggregationSchemeId}/RegionCoreCompetenciesOccupationSummary`
+# Region Core Competencies - Occupation Summary
 
-This endpoint provides a `zip` of CSV files for each table as found in IMPLAN Cloud under `Regions -> Occupation Data -> Core Competencies -> Occupation Summary`.
+---
 
-| Parameter           | Spec  | Type  | Details                                                               |
-| ------------------- | ----- | ----- | --------------------------------------------------------------------- |
-| aggregationSchemeId | route | int   | The [[AggregationSchemes\|Aggregation Scheme]] to filter by.          |
-| hashId              | query | str❔ | The [[Glossary#HashId\|HashId]] of the Region to filter by.           |
-| urid                | query | int❔ | The [[Glossary#URID\|Urid]] of the Region to filter by.               |
-| userModelId         | query | int❔ | The [[Glossary#UserModelId\|UserModelId]] of the Region to filter by. |
-| body                | body  | str   | Fully formed `json` for the Export Request (see below)                |
+## 🖽 The Export Request Object
 
 | Property                   | Type       | Details                                                            |
 | -------------------------- | ---------- | ------------------------------------------------------------------ |
@@ -18,26 +12,44 @@ This endpoint provides a `zip` of CSV files for each table as found in IMPLAN Cl
 
 ---
 
-## Example
+# `GET /api/v1/regions/export/{aggregationSchemeId}/RegionCoreCompetenciesOccupationSummary`
 
- `GET /api/v1/regions/export/14/RegionCoreCompetenciesOccupationSummary?hashId=9pbP1nM0VN`
+This endpoint provides a `zip` of CSV files for each table as found in IMPLAN Cloud under `Regions -> Occupation Data -> Core Competencies -> Occupation Summary`.
 
-```json
-{
-  "occupationAggregationLevel": 3,
-  "occupationDataYear": 2023,
-  "occupationCode": "11-1000"
-}
-```
+The response will be a `zip` file containing 6 `csvs`:
+- Ability - Occupation Code ##-####.csv
+- Education - Occupation Code ##-####.csv
+- Knowledge - Occupation Code ##-####.csv
+- OnJobTraining - Occupation Code ##-####.csv
+- Skill - Occupation Code ##-####.csv
+- WorkExperience - Occupation Code ##-####.csv
 
-#### Response
+| Parameter           | Spec  | Type  | Details                                                               |
+| ------------------- | ----- | ----- | --------------------------------------------------------------------- |
+| aggregationSchemeId | route | int   | The [[AggregationSchemes\|Aggregation Scheme]] to filter by.          |
+| hashId              | query | str❔ | The [[Glossary#HashId\|HashId]] of the Region to filter by.           |
+| urid                | query | int❔ | The [[Glossary#URID\|Urid]] of the Region to filter by.               |
+| userModelId         | query | int❔ | The [[Glossary#UserModelId\|UserModelId]] of the Region to filter by. |
+| body                | body  | str   | An `Export Request` object.                                           |
 
-```
-# The response is a zip file with the default name `RegionCoreCompetenciesIndustrySummary-IndustryCode-##-####.zip` that contains 6 files:
-Ability - Occupation Code ##-####.csv
-Education - Occupation Code ##-####.csv
-Knowledge - Occupation Code ##-####.csv
-OnJobTraining - Occupation Code ##-####.csv
-Skill - Occupation Code ##-####.csv
-WorkExperience - Occupation Code ##-####.csv
-```
+---
+
+## 🧾Example
+
+#### 📤 Request
+
+>  `GET /api/v1/regions/export/14/RegionCoreCompetenciesOccupationSummary?hashId=9pbP1nM0VN`
+
+> ```json
+> {
+>   "occupationAggregationLevel": 3,
+>   "occupationDataYear": 2023,
+>   "occupationCode": "11-1000"
+> }
+> ```
+
+#### 📥 Response
+
+> ```
+> # The response is a zip file with the default name `RegionCoreCompetenciesOccupationSummary.zip` that contains 6 files.
+> ```

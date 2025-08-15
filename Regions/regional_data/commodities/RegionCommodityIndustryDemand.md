@@ -1,3 +1,7 @@
+# Region Commodities - Industry Demand
+
+---
+
 # `GET /api/v1/regions/export/{aggregationSchemeId}/region-commodity-industry-demand/{commodityCode}`
 
 This endpoint provides a `csv` of industry demand data for a given commodity as found in IMPLAN Cloud under `Regions -> Social Accounts -> Balance Sheets -> Commodity Balance Sheets -> Industry Demand`.
@@ -12,12 +16,15 @@ This endpoint provides a `csv` of industry demand data for a given commodity as 
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/regions/export/1/region-commodity-industry-demand/3019?hashId=9EbJv6yJb0`
+#### 📤 Request
 
-```csv
-# This is only a portion of example data
-Industry Code,Description,RPC,Gross Absorption,Gross Inputs,Regional Absorption,Regional Inputs
-1,Oilseed farming,0.0,0.0,1942315.0,0.0,1875122.0
-```
+> `GET /api/v1/regions/export/1/region-commodity-industry-demand/3019?hashId=9EbJv6yJb0`
+
+#### 📥 Response
+
+> ```csv
+> Industry Code,Description,RPC,Gross Absorption,Gross Inputs,Regional Absorption,Regional Inputs
+> 1,Oilseed farming,0.0,0.0,1942315.0,0.0,1875122.0
+> ```

@@ -1,3 +1,7 @@
+# Region Commodities - Summary Averages
+
+---
+
 # `GET /api/v1/regions/export/{aggregationSchemeId}/region-commodity-summary-averages`
 
 This endpoint provides a `csv` of commodity summary data as found in IMPLAN Cloud under `Regions -> Social Accounts -> Reports -> Commodity Summary -> Commodity Summary Averages`.
@@ -11,12 +15,15 @@ This endpoint provides a `csv` of commodity summary data as found in IMPLAN Clou
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/regions/export/1/region-commodity-summary-averages?hashId=9EbJv6yJb0`
+#### 📤 Request
 
-```csv
-# This is only a portion of example data
-Commodity Code,Description,Average RPC,Average RSC
-3001,Oilseeds,0.01,0.07
-```
+> `GET /api/v1/regions/export/1/region-commodity-summary-averages?hashId=9EbJv6yJb0`
+
+#### 📥 Response
+
+> ```csv
+> Commodity Code,Description,Average RPC,Average RSC
+> 3001,Oilseeds,0.01,0.07
+> ```

@@ -1,14 +1,8 @@
-# `GET /api/v1/regions/export/{aggregationSchemeId}/EnvironmentDetail`
+# Region Environmental - Details
 
-This endpoint provides a CSV file containing environmental data as found in IMPLAN Cloud under `Regions -> Environmental -> Region Environmental Details`.
+---
 
-| Parameter           | Spec  | Type  | Details                                                               |
-| ------------------- | ----- | ----- | --------------------------------------------------------------------- |
-| aggregationSchemeId | route | int   | The [[AggregationSchemes\|Aggregation Scheme]] to filter by.          |
-| hashId              | query | str❔ | The [[Glossary#HashId\|HashId]] of the Region to filter by.           |
-| urid                | query | int❔ | The [[Glossary#URID\|Urid]] of the Region to filter by.               |
-| userModelId         | query | int❔ | The [[Glossary#UserModelId\|UserModelId]] of the Region to filter by. |
-| body                | body  | str   | Fully formed `json` for the Export Request (see below)                |
+## 🖽 The Export Request Object
 
 | Property                 | Type         | Details                                                |
 | ------------------------ | ------------ | ------------------------------------------------------ |
@@ -18,10 +12,11 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 
 ---
 
-## Environment Categories
+## 📋Environment Categories
 
-https://support.implan.com/hc/en-us/articles/20259830843163-Using-Environmental-Data
-https://support.implan.com/hc/en-us/articles/20259678008347-2023-Environmental-Release-Notes
+#### 🔗Links:
+- https://support.implan.com/hc/en-us/articles/20259830843163-Using-Environmental-Data
+- https://support.implan.com/hc/en-us/articles/20259678008347-2023-Environmental-Release-Notes
 
 Please note that the valid categories depend on the `environmentReleaseString`, as different years provide different data (see the linked articles).
 
@@ -45,23 +40,40 @@ Please note that the valid categories depend on the `environmentReleaseString`, 
 
 ---
 
-## Example
+# `GET /api/v1/regions/export/{aggregationSchemeId}/EnvironmentDetail`
 
-### `GET /api/v1/regions/export/14/EnvironmentDetail?hashId=Bzxjpp2YbN`
+This endpoint provides a CSV file containing environmental data as found in IMPLAN Cloud under `Regions -> Environmental -> Region Environmental Details`.
 
-```json
-{
-  "environmentReleaseString": "2024",
-  "industryCodes": [1,2,3],
-  "environmentCategory": "Greenhouse Gases"
-}
-```
+| Parameter           | Spec  | Type  | Details                                                               |
+| ------------------- | ----- | ----- | --------------------------------------------------------------------- |
+| aggregationSchemeId | route | int   | The [[AggregationSchemes\|Aggregation Scheme]] to filter by.          |
+| hashId              | query | str❔ | The [[Glossary#HashId\|HashId]] of the Region to filter by.           |
+| urid                | query | int❔ | The [[Glossary#URID\|Urid]] of the Region to filter by.               |
+| userModelId         | query | int❔ | The [[Glossary#UserModelId\|UserModelId]] of the Region to filter by. |
+| body                | body  | str   | An `Export Request` object.                                           |
 
-```csv
-# This is only a portion of example data
-Environment Name,Environment Context,Environment Unit,Units per $ of Output,Environmental Output
-Carbon dioxide,emission/air,kg,0.0,105201287.0
-Nitrous oxide,emission/air,kg,0.0,3315740.0
-Methane,emission/air,kg,0.0,2202353.0
-Total,,,0.0,110719381.0
-```
+---
+
+## 🧾Example
+
+#### 📤 Request
+
+> `GET /api/v1/regions/export/14/EnvironmentDetail?hashId=Bzxjpp2YbN`
+
+> ```json
+> {
+>   "environmentReleaseString": "2024",
+>   "industryCodes": [1,2,3],
+>   "environmentCategory": "Greenhouse Gases"
+> }
+> ```
+
+#### 📥 Response
+
+> ```csv
+> Environment Name,Environment Context,Environment Unit,Units per $ of Output,Environmental Output
+> Carbon dioxide,emission/air,kg,0.0,105201287.0
+> Nitrous oxide,emission/air,kg,0.0,3315740.0
+> Methane,emission/air,kg,0.0,2202353.0
+> Total,,,0.0,110719381.0
+> ```

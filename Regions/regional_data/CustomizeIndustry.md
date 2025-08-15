@@ -46,3 +46,5 @@ This endpoint initiates a new model build that incorporates user provided indust
     ]
 }
 ```
+
+#### 📥 Response

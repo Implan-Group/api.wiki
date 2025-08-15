@@ -1,3 +1,7 @@
+# Region Commodities - Institutional Demand
+
+---
+
 # `GET /api/v1/regions/export/{aggregationSchemeId}/region-commodity-institutional-demand/{commodityCode}`
 
 This endpoint provides a `csv` of institutional demand data for a given commodity as found in IMPLAN Cloud under `Regions -> Social Accounts -> Balance Sheets -> Commodity Balance Sheets -> Institutional Demand`.
@@ -12,12 +16,15 @@ This endpoint provides a `csv` of institutional demand data for a given commodit
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/regions/export/1/region-commodity-institutional-demand/3019?hashId=9EbJv6yJb0`
+#### 📤 Request
 
-```csv
-# This is only a portion of example data
-Code,Description,RPC,Gross Demand,Regional Demand
-10001,Households LT15k,0.0,561671.0,542240.0
-```
+> `GET /api/v1/regions/export/1/region-commodity-institutional-demand/3019?hashId=9EbJv6yJb0`
+
+#### 📥 Response
+
+> ```csv
+> Code,Description,RPC,Gross Demand,Regional Demand
+> 10001,Households LT15k,0.0,561671.0,542240.0
+> ```

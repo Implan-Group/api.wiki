@@ -101,3 +101,8 @@ A User Model Identifier (`UserModelId`)  refers to a Region created by a user (c
 - [[RegionalChildren]]
 - [[RegionBy]]
 - [[RegionsTopLevel]]
+- [[BuildCombinedRegions]]
+- [[GetUserRegion]]
+- [[GetUserRegions]]
+- [[GetUserRegionsByAggregationScheme]]
+- [[RegionalDataExports]]

@@ -1,3 +1,7 @@
+# Region Commodities - Industry Institutional Production
+
+---
+
 # `GET /api/v1/regions/export/{aggregationSchemeId}/region-industry-institutional-production/{commodityCode}`
 
 This endpoint provides a `csv` of commodity production data for a given commodity as found in IMPLAN Cloud under `Regions -> Social Accounts -> Balance Sheets -> Commodity Balance Sheets -> Industry-Institutional Production`.
@@ -12,12 +16,15 @@ This endpoint provides a `csv` of commodity production data for a given commodit
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/regions/export/1/region-industry-institutional-production/3019?hashId=9EbJv6yJb0`
+#### 📤 Request
 
-```csv
-# This is only a portion of example data
-Code,Description,Industry/Institution Production,Regional Market Share,Coefficient
-1,Oilseed farming,233076.0,0.0,0.0
-```
+> `GET /api/v1/regions/export/1/region-industry-institutional-production/3019?hashId=9EbJv6yJb0`
+
+#### 📥 Response
+
+> ```csv
+> Code,Description,Industry/Institution Production,Regional Market Share,Coefficient
+> 1,Oilseed farming,233076.0,0.0,0.0
+> ```

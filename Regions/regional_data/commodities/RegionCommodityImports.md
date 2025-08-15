@@ -1,3 +1,7 @@
+# Region Commodities - Imports
+
+---
+
 # `GET /api/v1/regions/export/{aggregationSchemeId}/region-commodity-imports`
 
 This endpoint provides a `csv` of commodity summary data as found in IMPLAN Cloud under `Regions -> Social Accounts -> Reports -> Commodity Trade -> Commodity Imports`.
@@ -11,12 +15,15 @@ This endpoint provides a `csv` of commodity summary data as found in IMPLAN Clou
 
 ---
 
-## Example
+## 🧾Example
 
-### `GET /api/v1/regions/export/1/region-commodity-imports?hashId=9EbJv6yJb0`
+#### 📤 Request
 
-```csv
-# This is only a portion of example data
-Commodity Code,Description,Intermediate Imports,Institutional Imports,Domestic Imports,Foreign Imports,Total Imports,Foreign Import Proportion
-3001,Oilseeds,227684165.0,0,220046851.0,7637313.0,227684165.0,0.0
-```
+> `GET /api/v1/regions/export/1/region-commodity-imports?hashId=9EbJv6yJb0`
+
+#### 📥 Response
+
+> ```csv
+> Commodity Code,Description,Intermediate Imports,Institutional Imports,Domestic Imports,Foreign Imports,Total Imports,Foreign Import Proportion
+> 3001,Oilseeds,227684165.0,0,220046851.0,7637313.0,227684165.0,0.0
+> ```
