@@ -4,7 +4,7 @@ This document is intended to provide a developer guide for the API that IMPLAN h
 This document assumes a working knowledge of the IMPLAN Cloud and its workflow, which can be found on [support.implan.com](https://support.implan.com/hc/en-us).  
 
 ## Getting Started
-To help you get started running economic impact analysis, this section will provide a quick overview of the implan workflow after you’ve completed the [Authentication](#authentication---retrieving-bearer-access-token).
+To help you get started running economic impact analysis, this section will provide a quick overview of the implan workflow after you’ve completed the [Authentication](#authentication).
 
 ### Find a region and industry to study
 In order to run an economic impact analysis, you will first need to identify the [Data Year (Dataset)](#dataset-endpoint-get) on when the impact will take place, the [Industry](#industry-codes-endpoint-get) that will change, and the [Region](#region-model-endpoint-get) where the impact will take place.
@@ -90,25 +90,43 @@ The IMPLAN API will currently support the following requests per timeframe, to e
   - 2500 events per request supported.
 
 ---
-# Authentication - Retrieving Bearer access token
-## General Authentication Architecture
-It’s recommended that you implement a backend solution to communicate with the IMPLAN API.  You will need to include a bearer token when sending requests to the IMPLAN API.  This bearer token will be valid for 24 hours and it is expected that you will cache this token while it’s valid.
+# Authentication
 
-## Token Caching
-The “access_token” is good for 24 hours.  It is required that you cache this token and use the token to make additional requests to the IMPLAN API.  Requesting excessive tokens  (eg. Getting a new token for every request) is not necessary and is not supported, and may incur additional cost or temporary disabling of your account if you exceed 1000 tokens per month.  Requesting additional tokens is supported for use cases such as system reboots.  Excessive access_token requests are not supported.
+## Bearer Access Token
+- The ImpactAPI uses a [jwt](jwt.io) to store authentication information about your current user.
+- You are required to send a valid Bearer Token with all Api requests.
 
-## Examples
-Some code examples for obtaining the authentication token are provided in the [Appendix](#appendix).
+### Retrieving the Token (non-SSO, non-M2M)
+`POST {{api_domain}}api/auth`
+You must include a `json` body that includes your username and password:
 
-## Endpoint
-**POST {{api_domain}}api/auth**
+```json
+{  
+	"username": "{ImplanUsername}",
+    "password": "{ImplanPassword}" 
+}
+```
+- There are code examples in the [Appendix](#Appendix) for several languages on how to accomplish this.
 
-## Expected Response
+### Single Sign On (SSO) & Machine to Machine (M2M)
+- SSO and M2M customers _must_ use the following endpoint to retrieve their Bearer Token, substituting your `CLIENT_ID` and `CLIENT_SECRET` into the below:
+```curl
+curl --request POST \
+  --url https://login.implan.com/oauth/token \
+  --header 'content-type: application/json' \
+  --data '{"client_id":"CLIENT_ID","client_secret":"CLIENT_SECRET","audience":"https://services.implan.com","grant_type":"client_credentials"}'
+```
 
-The expected response will be in this format:
+### Response
+```txt
+Bearer {ENCODED_TEXT_HERE}
+```
 
-![alt_text](/images/auth_response.png "auth response")
+### Caching
+- A retrieved Bearer Token is valid for 24 hours. It is required that you cache this token for all requests during this period. 
+- Requesting excessive tokens (e.g. retrieving a new token for every single request) is not necessary, not supported, and may result in additional costs or temporary disabling of your account. Requesting additional tokens is supported for use cases such as system reboots. 
 
+---
 # Preliminary Requests to Running an Impact
 Responses from the following endpoints are needed to provide information to get regional data, or run an impact analysis and receive results.  Once these are collected, you may proceed to get regional data or run an impact and get results.  
 
@@ -121,18 +139,29 @@ IMPLAN models vary based on annual data sets.  In order to provide the correct l
 * Data Set Description (Text)
 * Default Data Set (Boolean - only 1 record in the list should be true)
 Will Return datasets
-```json
+```
 [   
+
 	{
+
         "id": 59,
+
         "description": "2018",
+
         "isDefault": false
+
     },
+
     {
+
         "id": 77,
+
         "description": "2019",
+
         "isDefault": true
+
     }
+
 ]
 ```
 #### Endpoint
@@ -157,23 +186,55 @@ Take a dataset id from the dataset API request and use it for the model’s API 
 * Region Name
 **  **
 Will return Models
-```json
+```
     [
+
+
         {
+
+
             "id": 8367,
+
+
             "description": "Mecklenburg County, North Carolina",
+
+
             "regionType": "County"
+
+
         },
+
+
         {
+
+
             "id": 8368,
+
+
             "description": "South Carolina",
+
+
             "regionType": "State"
+
+
         },
+
+
         {
+
+
             "id": 8467,
+
+
             "description": "Wyoming",
+
+
             "regionType": "State",
+
+
         }
+
+
     ]
 ```
 #### Endpoint
@@ -438,39 +499,39 @@ This endpoint will return commodity margins data in CSV format.
 ### Request
 ```json
 {  
-  "description": "{{Custom Aggregation Scheme Name}}",  
-  "industrysetid": {{IndustrySetId}},
-  "groups": [  
-    {  
-      "description": "{{Group Description}}",  
-      "sectors": [  
-        {  
-          "description": "{{Sector Description}}",  
-          "code": {{Industry Code grouped in this Sector}}
-        },  
-        ...
-        {  
-          "description": "{{Sector Description}}",  
-          "code": {{Industry Code grouped in this Sector}}
-        }
-      ]  
-    },  
+    "description": "{{Custom Aggregation Scheme Name}}",  
+    "industrysetid": {{IndustrySetId}},
+    "groups": [  
+        {  
+            "description": "{{Group Description}}",  
+            "sectors": [  
+                {  
+                    "description": "{{Sector Description}}",  
+                    "code": {{Industry Code grouped in this Sector}}
+                },  
+            ...
+                {  
+                    "description": "{{Sector Description}}",  
+                    "code": {{Industry Code grouped in this Sector}}
+                }
+            ]  
+        },  
     ...
-    {  
-      "description": "{{Group Description}}",  
-      "sectors": [  
-        {  
-          "description": "{{Sector Description}}",  
-          "code": {{Industry Code grouped in this Sector}}
-        },  
-        ...
-        {  
-          "description": "{{Sector Description}}",  
-          "code": {{Industry Code grouped in this Sector}}
-        }
-      ]  
-    }  
-  ]  
+     {  
+            "description": "{{Group Description}}",  
+            "sectors": [  
+                {  
+                    "description": "{{Sector Description}}",  
+                    "code": {{Industry Code grouped in this Sector}}
+                },  
+            ...
+                {  
+                    "description": "{{Sector Description}}",  
+                    "code": {{Industry Code grouped in this Sector}}
+                }
+            ]  
+        }  
+    ]  
 }
 ```
 
@@ -830,8 +891,85 @@ This endpoint will allow a user to build a single combined region by providing t
 
 **Note:** the default Aggregation Scheme ID is 8 for Unaggregated 546 Industries
 
+---
+
+# Regions - Build and Return
+<p>
+This endpoint allows a user to submit a list of Regional Identifiers.
+Any regions in the list that have not yet been built will be, and then the full list of hydrated [[Region Cards|RegionCards]] will be returned.
+</p>
+<p>
+Instead of using this endpoint, it is possible to pull down a full list of Regions and then submit only the ones that need to be built to the [[Build Regions|BuildRegions]] endpoint.
+</p>
+
+
+## ⬆️ Request(s)
+### `POST {api_domain}api/v1/region/build-and-return/{AggregationSchemeId}`
+- [[AggregationSchemeId|AggregationSchemes]] - Aggregation Scheme Id
+
+#### Request Body
+- Must include a list of the Regional Identifiers ([[HashIds|HashIds]] or [[Urids|Urids]]) for the Regions that need to be built and returned. 
+```json
+[
+    "p0aRdZl0VJ",
+    1905981
+]
+```
+
+
+## ⬇️ Response
+- The expected response is `json`
+
+### Example Response:
+```json
+[
+  {
+    "hashId": "wlx6e9WwVk",
+    "urid": 1905008,
+    "userModelId": null,
+    "modelId": 17026,
+    "description": "Marion County, OR",
+    "modelBuildStatus": "Complete",
+    "employment": 0.0,
+    "output": 0.0,
+    "valueAdded": 0.0,
+    "isCustomized": false,
+    "isCombined": false,
+    "regionType": "County",
+    "datasetId": 98,
+    "datasetDescription": "2023",
+    "parentRegionIds": [
+      {
+        "regionType": "Msa",
+        "hashId": "W1aQlLzoxj",
+        "urid": 1862706
+      },
+      {
+        "regionType": "State",
+        "hashId": "9pbP1nM0VN",
+        "urid": 1863644
+      }
+    ],
+    "isMrioAllowed": true,
+    "isCustomizable": true,
+    "isCombinable": true,
+    "hasAccess": true,
+    "hasAccessibleChildren": false,
+    "regionTypeDescription": "County",
+    "regionTypeSort": 3,
+    "geoId": "41047",
+    "congressionalSession": null
+  },
+  ...
+]
+```
+
+
+
+---
 
 ## Customizing Regions
+
 Regions can be customized using the endpoints provided below. For each type of customization, one endpoint will provide regional data that can be used for creating modifications and the other endpoint accepts the modification request.
 
 Note: a region must be built prior to making modifications.
@@ -1039,14 +1177,53 @@ The API response will provide a CSV response with following fields:
 - The final two columns will be named `Gross Operating Surplus` and `Other Taxes on Production Net of Subsidies` in the case of International, to more accurately reflect the data.
 
 ---
-### Study Area Industry Summary (Get)
-This endpoint provides regional industry summary data equivalent to the Region Industries Summary table found in Regions > Study Area Data > Industry Summary in the IMPLAN application.
-#### Parameters
-* Bearer Token
-* AggregationSchemeId (In URL)
-* HashId or URID (required)
+
+## Study Area - Industry Averages
+
+- These endpoint provide regional Industry Averages data equivalent to the Region Industry Averages table found in `Regions > Study Area Data > Industry Averages` in the IMPLAN application.
+
+#### Request
+
+- `GET {{api_domain}}api/v1/regions/export/{{aggregationSchemeId}}/industry-averages?hashId={{hashId}}`
+  - This endpoint is used for US regions
+
+- `GET {{api_domain}}api/v1/regions/export/{{aggregationSchemeId}}/industry-averages/can?hashId={{hashId}}`
+  - This endpoint is used for Canadian regions
+
+- `GET {{api_domain}}api/v1/regions/export/{{aggregationSchemeId}}/industry-averages/intl?hashId={{hashId}}`
+  - This endpoint is used for International regions    
+
+- `aggregationSchemeId` - The Aggregation Scheme for the Region
+- `hashId` - The Region's HashId
+
 #### Response
-The API response will provide a CSV response with following fields for all industries:
+
+- The API response will provide a CSV response with following fields for all industries:
+  - `Sort Field`
+  - `Display Code`
+  - `Description`
+  - `Industry Code`
+  - `Output per Worker`
+  - `Labor Income per Worker`
+  - `Employee Compensation per Employee`
+  - `Proprietor Income per Proprietor`
+    - This field does not exist for International Models
+  - `Taxes on Production and Imports per Worker`
+  - `Other Property Income per Worker`
+
+---
+## Study Area Industry Summary (Get)
+- This endpoint provides regional industry summary data equivalent to the Region Industries Summary table found in Regions > Study Area Data > Industry Summary in the IMPLAN application.
+
+#### Request
+- `GET {{api_domain}}api/v1/regions/export/{{AggregationSchemeId}}/StudyAreaDataIndustrySummary?hashId={{hashId}}`
+- `GET {{api_domain}}api/v1/regions/export/{{AggregationSchemeId}}/StudyAreaDataIndustrySummary?urid={{urid}}`
+- `AggregationSchemeId` - The Aggregation scheme for the Region
+- One of `hashId` or `urid` _must_ be specified alongside this request
+    - This is the ID for the Region
+
+#### Response
+- The API response will provide a CSV response with following fields for all industries:
 * Industry Code
 * Description
 * Total Employment
@@ -1054,10 +1231,59 @@ The API response will provide a CSV response with following fields for all indus
 * Total Intermediate Inputs
 * Total Value Added
 * Labor Income
-#### Endpoint
-**GET {{api_domain}}api/v1/regions/export/{{AggregationSchemeId}}/StudyAreaDataIndustrySummary?hashId={{hashId}}**
 
+---
+## Institution Commodity Demand (Get)
+This endpoint provides regional institution commodity demand data equivalent to the `Regions Institution Commodity Demand` dashboard in `Regions > Study Area Data > Institution Commodity Demand` in the IMPLAN application.
+#### Request
+- `GET {{api_domain}}api/v1/regions/export/{{aggregationSchemeId}}/study-area-data-institution-commodity-demand?hashId={{hashId}}`
+    - This endpoint is used for US regions
+- `GET {{api_domain}}api/v1/regions/export/{{aggregationSchemeId}}/study-area-data-institution-commodity-demand/can?hashId={{hashId}}`
+    - This endpoint is used for Canadian regions
+- `GET {{api_domain}}api/v1/regions/export/{{aggregationSchemeId}}/study-area-data-institution-commodity-demand/intl?hashId={{hashId}}`
+    - This endpoint is used for International regions
+- `AggregationSchemeId` - The Aggregation scheme for the Region
+- `hashId` _must_ be specified alongside this request
+    - This is the ID for the Region
+#### Response
+- The API response will provide a csv response containing the following data:
+  - `Display Code`
+  - `Display Description`
+  - `Sum of Households`
+  - `Sum of Federal Government` (US Data Only)
+  - `Sum of State and Local Government` (US Data Only)
+  - `Government` (Canada and International Only)
+  - `Capital`
+  - `Inventory`
+  - `Domestic Exports`
+  - `Foreign Exports`
 
+---
+## Area Demographics (Get)
+This endpoint provides regional demographic data equivalent to the `Area Demographics` dashboard in `Regions > Study Area Data > Area Demographics `in the IMPLAN application.
+#### Request
+`GET {{api_domain}}api/v1/regions/export/{{AggregationSchemeId}}/study-area-data-area-demographics?hashId={{hashId}}`
+- `AggregationSchemeId` - The Aggregation scheme for the Region
+- `hashId` _must_ be specified alongside this request
+    - This is the ID for the Region
+#### Response
+- The API response will provide a zip file containing a csv file per demographic category. CSV files returned are dictated by the level of demographic data available for the dataset. Examples include:
+* Land Area and Population
+* Households
+* Age and Sex
+* Language Spoken at Home
+* Race and Ethnicity
+* Regional Employee Wage & Salary Income by Place of Residence
+* Resident Wage & Salary Income by Place of Work
+* Housing: Occupancy and Vacancy
+* Labor Force Participation Rate: By Race
+* Labor Force Participation Rate: By Age
+* Unemployment Rate: By Race
+* Unemployment Rate: By Age
+* Educational Attainment Ages 18-24
+* Educational Attainment Ages 25+
+
+---
 ### Region Multipliers Detailed (Get)
 This endpoint provides detailed multipliers by a given type and industry as found in the Regions > Multipliers > Detailed Multipliers tables in the IMPLAN application.
 #### Parameters
@@ -1274,6 +1500,26 @@ The API response will provide a CSV response with following fields (per commodit
 * Household Cateogry (one column per household category)
 #### Endpoint
 **GET {{api_domain}}api/v1/regions/export/{{AggregationSchemeId}}/RegionHouseholdCommodityDemand?hashId={{hashId}}**
+
+
+---
+## Region Industry Commodity Production (Get)
+This endpoint provides commodity production data for a given industry as found in the `Regions > Social Accounts > Balance Sheets > Industry Balance Sheets > Commodity Production` table in the IMPLAN application.
+#### Request
+- `GET {{api_domain}}api/v1/regions/export/{{aggregationSchemeId}}/region-industry-commodity-production/{{industryCode}}?hashId={{hashId}}`
+- `AggregationSchemeId` - The Aggregation scheme for the Region
+- `IndustryCode` - The industry specification code
+- `hashId` _must_ be specified alongside this request
+    - This is the ID for the Region
+#### Response
+- The API response will provide a csv response containing the following data:
+    - `Code`
+    - `Description`
+    - `Commodity Production`
+    - `Byproduct Coefficient`
+    - `Regional Market Share`
+
+---
 
 
 ### Region Industry Commodity Demand (Get)
@@ -1916,6 +2162,55 @@ A list of specifications data containing the following fields:
 - DataSetId
 - MarginType (`PurchaserPrice`, `ProducerPrice`)
 
+##### Industry Impact Analysis json
+```json
+{
+    "impactEventType": "IndustryImpactAnalysis",
+    "IndustryCode" : 1,
+    "IntermediateInputs": 56,
+    "TotalEmployment": 3,
+    "EmployeeCompensation": 4,
+    "ProprietorIncome": 5,
+    "WageAndSalaryEmployment" : 1,
+    "ProprietorEmployment" : 2,
+    "TotalLaborIncome" : 9,
+    "OtherPropertyIncome" : 34,
+    "TaxOnProductionAndImports" : 23,
+    "TotalOutput": null,
+    "title": "IndustryImpactAnalysis_api",
+    "LocalPurchasePercentage": 1,
+    "IsSam": false,
+    "SpendingPatternDatasetId": 87,
+    "SpendingPatternValueType": "IntermediateExpenditure",
+    "SpendingPatternCommodities": null,
+    "Tags": [],
+    "IsLocalEmployeeCompensation": false
+}
+```
+##### International Industry Impact Analysis json
+```json
+{
+    "impactEventType": "InternationalIndustryImpactAnalysis",
+    "IndustryCode" : 5,
+    "IntermediateInputs": 5000000,
+    "TotalEmployment": 24,
+    "EmployeeCompensation": 4000000,
+    "WageAndSalaryEmployment" : 24,
+    "TotalLaborIncome" : 4000000,
+    "GrossOperationSurplus" : 500000,
+    "OtherTaxOnProductionAndImports" : 500000,
+    "TotalOutput": 10000000,
+    "title": "InternationalIndustryImpactAnalysis_api",
+    "LocalPurchasePercentage": 1,
+    "IsSam": false,
+    "SpendingPatternDatasetId": 95,
+    "SpendingPatternRegionUrid": 1861222,
+    "SpendingPatternValueType": "IntermediateExpenditure",
+    "Tags": [],
+    "SpendingPatternCommodities": [],
+    "IsLocalEmployeeCompensation": false
+}
+```
 ###### Custom Industry Impact Analysis Json
 ```json
 {
@@ -1938,6 +2233,7 @@ A list of specifications data containing the following fields:
     "SpendingPatternValueType": "IntermediateExpenditure",
     "SpendingPatternCommodities": null,
     "Tags": ["Testing"]
+    "isLocalEmployeeCompensation": false
 }
 ```
 
@@ -1960,7 +2256,8 @@ A list of specifications data containing the following fields:
   "IsSam": false,
   "SpendingPatternValueType": "IntermediateExpenditure",
   "Tags": ["Testing"],
-  "spendingPatternCommodities": null
+  "spendingPatternCommodities": null,
+  "isLocalEmployeeCompensation": false
 }
 ```
 
@@ -2026,36 +2323,34 @@ A list of specifications data containing the following fields:
 ### Create Event - Requests w/Commodities
 - In order to specify your own commodity information, simply add an additional property to any of the above Spending Pattern Events in order to modify the commodities used for the Event
 ```json
-{
-  "SpendingPatternCommodities": [
-    {
-      "coefficient": 0.0006157221001664674,
-      "commodityCode": 3001,
-      "effect": "Indirect",
-      "isSamValue": true,
-      "localPurchasePercentage": 1,
-      "commodityDescription": "Oilseeds"
-    },
-    ...
-    {
-      "coefficient": 0.15,
-      "commodityCode": 3003,
-      "effect": "Indirect",
-      "isSamValue": false,
-      "localPurchasePercentage": 0.75,
-      "commodityDescription": "Vegetables and melons"
-    },
-    ...
-    {
-      "coefficient": 0.00006742998924789797,
-      "commodityCode": 3526,
-      "effect": "Indirect",
-      "isSamValue": true,
-      "localPurchasePercentage": 1,
-      "commodityDescription": "US Postal delivery services"
-    }
-  ]
-}
+"SpendingPatternCommodities": [
+        {
+            "coefficient": 0.0006157221001664674,
+            "commodityCode": 3001,
+            "effect": "Indirect",
+            "isSamValue": true,
+            "localPurchasePercentage": 1,
+            "commodityDescription": "Oilseeds"
+        },
+        ...
+        {
+            "coefficient": 0.15,
+            "commodityCode": 3003,
+            "effect": "Indirect",
+            "isSamValue": false,
+            "localPurchasePercentage": 0.75,
+            "commodityDescription": "Vegetables and melons"
+        },
+		...
+        {
+            "coefficient": 0.00006742998924789797,
+            "commodityCode": 3526,
+            "effect": "Indirect",
+            "isSamValue": true,
+            "localPurchasePercentage": 1,
+            "commodityDescription": "US Postal delivery services"
+        }
+    ]
 ```
 
 
@@ -2357,7 +2652,7 @@ The API response when the impact analysis is complete will provide Direct, Indir
 Call after Status API request returns “Complete”
 
 Will return.
-```json
+```
 [{
 	"runId": 5923,
 	"regionName": "group 1",
@@ -2516,11 +2811,17 @@ The API response when the analysis is complete will provide a CSV response with 
 GET {{api_domain}}api/v1/impact/results/SummaryEconomicIndicators/{{runId}}?year=2023&impacts=Indirect
 
 ---
+
 ## Summary Taxes Export
-- This endpoint will provide Summary Tax Results from an Impact Analysis, and works with US, Canadian, and International projects
+- This endpoint will provide Summary Tax Results from an Impact Analysis, and works with US, Canadian, and International projects.
 
 #### Request
-`GET {{api_domain}}api/v1/impact/results/SummaryTaxes/{{runId}}`
+- `GET {{api_domain}}api/v1/impact/results/SummaryTaxes/{{runId}}`
+    - This endpoint is used for US regions
+- `GET {{api_domain}}api/v1/impact/results/SummaryTaxes/can/{{runId}}`
+    - This endpoint is used for Canadian regions
+- `GET {{api_domain}}api/v1/impact/results/SummaryTaxes/intl/{{runId}}`
+    - This endpoint is used for International regions
 - `RunId` is the last successful Run Id from running the Impacts for a Project
 - Optional filters can be included in the path with `?{{name}}={{value}}` and `&{{name}}={{value}}` as usual:
     - `year` (number): The dollar year for the Report
@@ -2532,7 +2833,7 @@ GET {{api_domain}}api/v1/impact/results/SummaryEconomicIndicators/{{runId}}?year
 
 #### Response
 - The API response when the analysis is complete will provide a CSV File response
-- For US and Canadian projects, the CSV will include the following columns:
+- For US projects, the CSV will include the following columns:
     - GroupName
     - EventName
     - ModelName
@@ -2543,13 +2844,26 @@ GET {{api_domain}}api/v1/impact/results/SummaryEconomicIndicators/{{runId}}?year
     - State
     - Federal
     - Total
+- For Canadian projects, the CSV will include the following columns:
+    - GroupName
+    - EventName
+    - ModelName
+    - Impact
+    - Federal
+    - ProvincialAndTerritorial
+    - Local
+    - Indigenous
+    - CanadaPensionPlan
+    - QuebecPensionPlan
+    - GeneralGovernmentsTotal 
+      - The General Governments Total is a summation of all the other listed sub tax category impacts, therefore the other tax values should never be added to the General Governments Total values. Results are not available in the sub tax categories for impacts run with Data Years 2020 and older.
 - For International projects, the CSV will include these columns:
     - GroupName
     - EventName
     - ModelName
     - Impact
     - Total
-
+---
 
 
 ## Estimated Growth Percentage
@@ -2867,10 +3181,13 @@ An array of objects, each containing the following properties:
 
 
 # Appendix
-## Code Examples to retrieve tokens
 
-### C# example
-```csharp
+## Code Examples
+
+### Authentication - Getting the Bearer Token - for non-SSO, non-M2M customers:
+
+#### C# example
+```
 var options = new RestClientOptions("{{api_domain}}")
 {
   MaxTimeout = -1,
@@ -2886,8 +3203,8 @@ RestResponse response = await client.ExecuteAsync(request);
 Console.WriteLine(response.Content);
 ```
 
-### Java Example
-```java
+#### Java Example
+```
 Unirest.setTimeouts(0, 0);
 HttpResponse<String> response = Unirest.post("{{api_domain}}{{env}}/auth")
   .header("Content-Type", "text/plain")
@@ -2895,8 +3212,8 @@ HttpResponse<String> response = Unirest.post("{{api_domain}}{{env}}/auth")
   .asString();
 ```
 
-### Node Example
-```js
+#### Node Example
+```
 var request = require('request');
 var options = {
   'method': 'POST',
@@ -2913,8 +3230,8 @@ request(options, function (error, response) {
 });
 ```
 
-###  Python Example
-```python
+####  Python Example
+```
 import http.client
 
 conn = http.client.HTTPSConnection("{{api_domain}}")
@@ -2928,8 +3245,8 @@ data = res.read()
 print(data.decode("utf-8"))
 ```
 
-### R Example
-```r
+#### R Example
+```
 library(RCurl)
 headers = c(
   "Content-Type" = "text/plain"
