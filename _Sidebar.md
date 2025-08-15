@@ -1,11 +1,15 @@
-![IMPLAN Logo](IMPLAN_Logo.png)
+![IMPLAN Logo](images/IMPLAN_Logo.png)
+
+---
 
 - [[Home]]
 - [[Getting Started]]
-- [[Requests]]
-- [[Responses]]
-- [[Authentication]]
+	- [[Requests]]
+	- [[Responses]]
+	- [[Authentication]]
 
+---
+  
 - [[AggregationSchemes|Aggregation Schemes]]
 - [[Datasets]]
 - [[Events]]
@@ -14,7 +18,9 @@
 - [[Impacts]]
 - [[Industries]]
 - [[Regions]]
-- [[Results]]
+- [[ImpactResults]]
+
+---
 
 - [[CodeExamples|Code Examples]]
 

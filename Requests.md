@@ -42,7 +42,7 @@ Any Request parameters will be specified under the endpoint in a table:
 			- _e.g.:_ "b91b0025-7bb1-4046-a968-4c73190f23ea", "B980255B-6FA1-48DE-9172-11214EB9FEA7"
 		- `bool`: A boolean value of `true` or `false`
 		- `null`: Indicates the absence of a value
-			- `null` is not zero!
+			- `null` is not zero!  
 			![0 vs Null](images/0vsNull.png)
 		- `date`: The data is a date and/or time value encoded as a `str`.
 			- _e.g._ `"2025-08-12"` or `"2025-08-12T14:19:51"`

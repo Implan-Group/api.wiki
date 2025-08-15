@@ -22,7 +22,7 @@ The API is available at [https://api.implan.com/], all endpoints are listed in t
 
 ## ❗Rate Limits
 
-Submitting too many authorization requests in a short period time runs the risk of a temporary ban. Please follow the guidelines in [[Authorization]] to avoid triggering this.
+Submitting too many authorization requests in a short period time runs the risk of a temporary ban. Please follow the guidelines in [[Authentication]] to avoid triggering this.
 
 Some endpoints have rate limits to ensure smooth operation for all customers. Submitting more than the indicated number of requests may result in `429 Too Many Requests` response -- continued API requests may result in a temporary ban.
 
