@@ -11,7 +11,7 @@
 | ------------------- | ----- | ----------------------------------------------------------------------------------------- |
 | id                  | guid  | This is the Project's Id, used for adding Events, Groups, and other Project manipulation. |
 | title               | str   | The project's name.                                                                       |
-| aggregationSchemeId | int   | The [[AggregationSchemes\|Aggregation Scheme]] that this Project belongs to.              |
+| aggregationSchemeId | int   | The [[Aggregation Schemes\|Aggregation Scheme]] that this Project belongs to.              |
 | householdSetId      | int   | The [[HouseholdSets\|Household Set]] that this Project uses.                              |
 | isMrio              | bool  | Whether or not the Project is set up for [[Glossary#MRIO]].                               |
 | folderId            | int❔ | If this Project is nested under a folder in IMPLAN Cloud, this is that folder's Id.       |
@@ -37,12 +37,12 @@
 
 ## 🌐 Endpoints
 
-- [[CreateProject]]
-- [[DeleteProject]]
-- [[DuplicateProject]]
-- [[GetProject]]
-- [[GetProjects]]
-- [[GetSharedProjects]]
-- [[ShareProject]]
-- [[TransferProject]]
-- [[UpdateProject]]
+- [[Create Project]]
+- [[Duplicate Project]]
+- [[Get Project]]
+- [[Get Projects]]
+- [[Get Shared Projects]]
+- [[Update Project]]
+- [[Share Project]]
+- [[Transfer Project]]
+- [[Delete Project]]

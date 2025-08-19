@@ -10,19 +10,20 @@
 
 ---
   
-- [[AggregationSchemes]]
+- [[Aggregation Schemes]]
 - [[Datasets]]
-- [[Events]]
-- [[Groups]]
-- [[Projects]]
 - [[Impacts]]
+	- [[Events]]
+	- [[Groups]]
+	- [[Projects]]
 - [[Industries]]
 - [[Regions]]
-- [[ImpactResults]]
+	- [[Regional Data Exports]]
+- [[Impact Results]]
 
 ---
 
-- [[CodeExamples]]
+- [[Code Examples]]
 
 ---
 # IMPLAN

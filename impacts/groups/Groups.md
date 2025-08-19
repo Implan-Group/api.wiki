@@ -12,19 +12,19 @@
 
 ## The Group Object
 
-| Property      | Type       | Details                                                                 |
-| ------------- | ---------- | ----------------------------------------------------------------------- |
-| id            | guid       | The group's identifier.                                                 |
-| projectId     | guid       | The project's identifier.                                               |
-| hashId        | str        | The [[Glossary#HashId]] for the group's [[Regions\|Region]].            |
-| urid          | int❔      | The [[Glossary#URID]] for the group's Region.                           |
-| userModelId   | int❔      | The [[Glossary#UserModelId]] for the group's Region.                    |
-| modelId       | int❔      | The [[Glossary#ModelId]] for the group's Region.                        |
-| title         | str        | A title/description for the group.                                      |
-| dollarYear    | int❔      | The [[Glossary#Dollar Year]] for the group.                             |
-| scalingFactor | float❔    | The [[Glossary#Scaling Factor]] for the group. (defaults to 1.0 = 100%) |
-| datasetId     | int❔      | The [[Datasets\|Dataset Id]] for the group.                             |
-| groupEvents   | array[str] | A list of [[Groups#Group Events]] associated with the group.  .         |
+| Property      | Type    | Details                                                                 |
+| ------------- | ------- | ----------------------------------------------------------------------- |
+| id            | guid    | The group's identifier.                                                 |
+| projectId     | guid    | The project's identifier.                                               |
+| hashId        | str     | The [[Glossary#HashId]] for the group's [[Regions\|Region]].            |
+| urid          | int❔   | The [[Glossary#URID]] for the group's Region.                           |
+| userModelId   | int❔   | The [[Glossary#UserModelId]] for the group's Region.                    |
+| modelId       | int❔   | The [[Glossary#ModelId]] for the group's Region.                        |
+| title         | str     | A title/description for the group.                                      |
+| dollarYear    | int❔   | The [[Glossary#Dollar Year]] for the group.                             |
+| scalingFactor | float❔ | The [[Glossary#Scaling Factor]] for the group. (defaults to 1.0 = 100%) |
+| datasetId     | int❔   | The `Dataset` for the group.                                            |
+| groupEvents   | array   | A list of `Group Event` objects.                                        |
 
 ---
 
@@ -34,3 +34,12 @@
 | ------------- | ------- | ----------------------------------------------------------------------- |
 | eventId       | guid    | An existing [[Events]] identifier.                                      |
 | scalingFactor | float❔ | The [[Glossary#Scaling Factor]] for the group. (defaults to 1.0 = 100%) |
+
+---
+
+## 🌐 Endpoints
+
+- [[Create Group]]
+- [[Get Group]]
+- [[Update Group]]
+- [[Delete Group]]

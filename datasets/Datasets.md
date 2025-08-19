@@ -21,5 +21,5 @@ As new data becomes available, IMPLAN will update the `default` Data Set that is
 
 ## 🌐 Endpoints
 
-- [[DefaultDatasets]]
-- [[DatasetsByAggregationScheme]]
+- [[Dataset by Id]]
+- [[Dataset by Aggregation Scheme]]

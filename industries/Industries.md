@@ -8,7 +8,7 @@
 
 ## 🖽 The Industry Code Object
 
-An Industry Code refers to a particular industry in an [[GetIndustrySets|Industry Set]].
+An Industry Code refers to a particular industry in an [[Get Industry Sets|Industry Set]].
 
 | Property    | Type | Details                                                                                            |
 | :---------- | :--- | :------------------------------------------------------------------------------------------------- |
@@ -26,7 +26,7 @@ An Industry Set is a particular grouping of all the Industries in a [[RegionType
 | :------------------------- | :---- | :---------------------------------------------------------------------------------------------------------------------------------------- |
 | id                         | int   | The Industry Set's Identifier, often referred to as the `IndustrySetId`.                                                                  |
 | description                | str   | A description of the Industry Set.                                                                                                        |
-| defaultAggregationSchemeId | int❔  | A possible default [[AggregationSchemes#`AggregationSchemeId`\|AggregationSchemeId]] for this Industry Set, if one exists.                |
+| defaultAggregationSchemeId | int❔  | A possible default [[Aggregation Schemes#`AggregationSchemeId`\|AggregationSchemeId]] for this Industry Set, if one exists.                |
 | activeStatus               | bool❔ | If `true`, this Industry Set is actively being supported.<br>If `null` or `false`, this Industry Set has been depreciated.                |
 | isDefault                  | bool❔ | If `true`, this is the default Industry Set for the US.<br>If `null` or `false`, this is not the default Industry Set for the US.         |
 | mapTypeId                  | int   |                                                                                                                                           |
@@ -36,6 +36,6 @@ An Industry Set is a particular grouping of all the Industries in a [[RegionType
 
 ## 🌐 Endpoints
 
-- [[GetIndustrySets]]
-- [[IndustryCodesByIndustrySet]]
-- [[IndustryCodesByAggregationScheme]]
+- [[Get Industry Sets]]
+- [[Industry Codes by Industry Set]]
+- [[Industry Codes by Aggregation Scheme]]

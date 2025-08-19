@@ -6,7 +6,7 @@
 
 ---
 
-## 📋Impact Options
+## 📋Impact Types
 
 | Code | Name     | Details |
 | ---- | -------- | ------- |
@@ -18,6 +18,6 @@
 
 ## 🌐 Endpoints
 
-- [[RunImpact]]
-- [[ImpactStatus]]
-- [[CancelImpact]]
+- [[Run Impact Analysis]]
+- [[Get Impact Status]]
+- [[Cancel Impact]]

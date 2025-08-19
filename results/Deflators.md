@@ -33,11 +33,11 @@
 
 This endpoint provides a list of possible Dollar Year Deflators that can be applied to other results.
 
-| Parameter           | Spec  | Type | Details                                                       |
-| ------------------- | ----- | ---- | ------------------------------------------------------------- |
-| aggregationSchemeId | route | int  | The [[AggregationSchemes\|Aggregation Scheme]] to filter by.  |
-| datasetId           | route | int  | The [[Datasets\|Dataset]] to filter by.                       |
-| deflatorTypeCode    | route | int  | The Code for the [[Deflators#Deflator Types\|Deflator Type]]. |
+| Parameter           | Spec  | Type | Details                                |
+| ------------------- | ----- | ---- | -------------------------------------- |
+| aggregationSchemeId | route | int  | The `Aggregation Scheme` to filter by. |
+| datasetId           | route | int  | The `Dataset` to filter by.            |
+| deflatorTypeCode    | route | int  | The Code for the `Deflator Type`.      |
 
 ---
 

@@ -88,21 +88,18 @@ A User Model Identifier (`UserModelId`)  refers to a Region created by a user (c
 
 ### ModelId
 
-
+A Model Identifier `(ModelId)` is an old way to refer to a regional model. It is no longer used.
 
 ---
 
 ## 🌐 Endpoints
 
-- [[BuildAndReturnRegions]]
-- [[BuildBatchRegions]]
-- [[BuiltRegions]]
-- [[GetRegionTypes]]
-- [[RegionalChildren]]
-- [[RegionBy]]
-- [[RegionsTopLevel]]
-- [[BuildCombinedRegions]]
-- [[GetUserRegion]]
-- [[GetUserRegions]]
-- [[GetUserRegionsByAggregationScheme]]
-- [[RegionalDataExports]]
+- [[Regional Data Exports]]
+
+- [[Build and Return Regions]]
+- [[Build Batch Regions]]
+- [[Get Built Regions]]
+- [[Get Region by Id]]
+- [[Get Region Types]]
+- [[Regional Children]]
+- [[Regions - Top Level]]
