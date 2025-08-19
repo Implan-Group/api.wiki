@@ -32,19 +32,7 @@ public class Credentials
 
 ---
 
-## Java
-
-```java
-Unirest.setTimeouts(0, 0);
-HttpResponse<String> response = Unirest.post("https://api.implan.com/api/auth")
-  .header("Content-Type", "text/plain")
-  .body("{  \"username\": \"\",   \"password\": \"\" }\r\n")
-  .asString();
-```
-
----
-
-## Python
+## `Python`
 
 ```python
 import requests
@@ -81,3 +69,17 @@ params = "{  \"username\": \"{username}\",   \"password\": \"{password}\" }\r\n"
 res <- postForm("https://api.implan.com/api/auth", .opts=list(postfields = params, httpheader = headers, followlocation = TRUE), style = "httppost")
 cat(res)
 ```
+
+---
+
+## Java
+
+```java
+Unirest.setTimeouts(0, 0);
+HttpResponse<String> response = Unirest.post("https://api.implan.com/api/auth")
+  .header("Content-Type", "text/plain")
+  .body("{  \"username\": \"\",   \"password\": \"\" }\r\n")
+  .asString();
+```
+
+---

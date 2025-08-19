@@ -8,7 +8,7 @@
 
 ## 🖽 The Industry Code Object
 
-An Industry Code refers to a particular industry in an [[Get Industry Sets|Industry Set]].
+An Industry Code refers to a particular industry in an `Industry Set`.
 
 | Property    | Type | Details                                                                                            |
 | :---------- | :--- | :------------------------------------------------------------------------------------------------- |
@@ -20,15 +20,15 @@ An Industry Code refers to a particular industry in an [[Get Industry Sets|Indus
 
 ## 🖽 The Industry Set Object
 
-An Industry Set is a particular grouping of all the Industries in a [[RegionTypes#Country|Country]].
+An Industry Set is a particular grouping of all the Industries in a Country.
 
 | Property                   | Type  | Details                                                                                                                                   |
 | :------------------------- | :---- | :---------------------------------------------------------------------------------------------------------------------------------------- |
 | id                         | int   | The Industry Set's Identifier, often referred to as the `IndustrySetId`.                                                                  |
 | description                | str   | A description of the Industry Set.                                                                                                        |
-| defaultAggregationSchemeId | int❔  | A possible default [[Aggregation Schemes#`AggregationSchemeId`\|AggregationSchemeId]] for this Industry Set, if one exists.                |
-| activeStatus               | bool❔ | If `true`, this Industry Set is actively being supported.<br>If `null` or `false`, this Industry Set has been depreciated.                |
-| isDefault                  | bool❔ | If `true`, this is the default Industry Set for the US.<br>If `null` or `false`, this is not the default Industry Set for the US.         |
+| defaultAggregationSchemeId | int❔  | A possible default `Aggregation Scheme` for this Industry Set, if one exists.                |
+| activeStatus               | bool❔ | If `true`, this Industry Set is actively being supported.  If `null` or `false`, this Industry Set has been depreciated.                |
+| isDefault                  | bool❔ | If `true`, this is the default Industry Set for the US.  If `null` or `false`, this is not the default Industry Set for the US.         |
 | mapTypeId                  | int   |                                                                                                                                           |
 | isNaicsCompatible          | bool  | Whether or not this Industry Set is compatible with [NAICS](https://en.wikipedia.org/wiki/North_American_Industry_Classification_System). |
 
