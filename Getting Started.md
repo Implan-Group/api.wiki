@@ -3,7 +3,7 @@
 To help you get started with using the Impact API, this section will provide a quick overview of a workflow with links to relevant topics.
 
 ## Process
-1. Get [[Authentication|Authenticated]] to the API.
+1. Get [Authenticated](Authentication) to the API.
 2. Identify the Data Year and [[Datasets]] you will be using.
 3. Find the [[Regions]] that you will be using.
 4. Choose the [[Industry|industries]] that you will be using in [[Event|events]]
