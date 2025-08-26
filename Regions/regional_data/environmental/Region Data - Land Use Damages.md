@@ -1,4 +1,6 @@
-# Region Environmental - Land Use Damages
+# # Region Environmental Damages Land Use
+
+Land Use is just one factor that can damage terrestrial ecosystems.
 
 > [!CAUTION]
 > This data is only available for US regions.
