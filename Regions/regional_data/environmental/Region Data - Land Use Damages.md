@@ -1,0 +1,32 @@
+# Region Environmental - Land Use Damages
+
+> [!CAUTION]
+> This data is only available for US regions.
+
+---
+
+# `GET /api/v1/regions/export/{aggregationSchemeId}/land-use-damages/{hashId}`
+
+This endpoint provides a CSV file containing environmental data as found in IMPLAN Cloud under `Region Details -> Environmental -> Damages from Land Use`.
+
+| Parameter           | Spec  | Type  | Details                                                 |
+| ------------------- | ----- | ----- | ------------------------------------------------------- |
+| aggregationSchemeId | route | int   | The `Aggregation Scheme` to filter by.                  |
+| hashId              | route | str   | The `HashId` of the Region.                             |
+| industryCode        | query | int❔ | An optional `Industry Code` to filter the data further. |
+
+---
+
+## 🧾Example
+
+#### 📤 Request
+
+> `GET /api/v1/regions/export/14/land-use-damages/9pbP1nM0VN`
+
+#### 📥 Response
+
+> ```csv
+> Industry,AnnualCropEquivalent,SpeciesYears
+> 1 - Oilseed farming,45833313.02477823,0.40699981966003074
+> 2 - Grain farming,2477576164.8710527,22.00087634405495
+> ```
