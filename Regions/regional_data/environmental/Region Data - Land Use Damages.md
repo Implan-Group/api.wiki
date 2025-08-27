@@ -1,6 +1,9 @@
-# # Region Environmental Damages Land Use
+# Region Environmental Damages Land Use
 
 Land Use is just one factor that can damage terrestrial ecosystems.
+
+> [!NOTE]
+> As part of the transition towards HashIds, they are the only type of Regional Identifier supported by this endpoint.
 
 > [!CAUTION]
 > This data is only available for US regions.
@@ -29,6 +32,6 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 
 > ```csv
 > Industry,AnnualCropEquivalent,SpeciesYears
-> 1 - Oilseed farming,45833313.02477823,0.40699981966003074
-> 2 - Grain farming,2477576164.8710527,22.00087634405495
+> 1 - Oilseed farming,45833313.0,0.0
+> 2 - Grain farming,2477576164.0,22.0
 > ```

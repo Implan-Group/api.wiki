@@ -1,5 +1,8 @@
 # Region Environmental - Summary
 
+> [!NOTE]
+> Unlike many other endpoints, one of `hashId`, `urid`, or `userModelId` _must_ be specified for any of these endpoints. Failure to specify exactly one of those values will result in an error.
+
 ---
 
 ## 🖽 The Export Request Object
