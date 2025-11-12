@@ -1,6 +1,6 @@
 # Regional Children
 
-This endpoint returns all Child Regions (sub-regions under the [[Regions - Top Level|Top Level Region]]) that are available for a given [[Aggregation Schemes|Aggregation]] and [[Datasets|Data Set]].
+This endpoint returns all Child Regions (sub-regions under the [[Regions - Top Level]]) that are available for a given [[Aggregation Schemes]] and [[Datasets]].
 
 > [!NOTE]
 > There is an optional [[Get Region Types]] filter that can limit the returned Region Types. 
@@ -11,11 +11,11 @@ This endpoint returns all Child Regions (sub-regions under the [[Regions - Top L
 
 # `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/children`
 
-| Parameter           | Spec  | Type  | Details                                                         |
-| ------------------- | ----- | ----- | --------------------------------------------------------------- |
-| aggregationSchemeId | route | int   | The [[Aggregation Schemes\|Aggregation Scheme Id]] to filter by. |
-| datasetId           | route | int   | The [[Datasets\|Data Set Id]] to filter by.                     |
-| regionType          | query | str❔ | An optional filter to limit the [[Get Region Types]] returned.       |
+| Parameter           | Spec  | Type  | Details                                                        |
+| ------------------- | ----- | ----- | -------------------------------------------------------------- |
+| aggregationSchemeId | route | int   | The [[Aggregation Schemes]] to filter by.                      |
+| datasetId           | route | int   | The [[Datasets]] to filter by.                                 |
+| regionType          | query | str❔ | An optional filter to limit the [[Get Region Types]] returned. |
 
 ---
 
@@ -63,7 +63,7 @@ This retrieves a list of all MSAs in the US for Agg Scheme 1, Dataset 119.
 | ------------------- | ----- | ----- | --------------------------------------------------------------------------- |
 | aggregationSchemeId | route | int   | The [[Aggregation Schemes\|Aggregation Scheme Id]] to filter by.             |
 | datasetId           | route | int   | The [[Datasets\|Data Set Id]] to filter by.                                 |
-| regionId            | route | str   | The [[Glossary#Regional Identifiers]] of the Region to get the children of. |
+| regionId            | route | str   | The [[Regions#📋Regional Identifiers]] of the Region to get the children of. |
 | regionType          | query | str❔ | An optional filter to limit the [[Get Region Types]] returned.                   |
 
 ---
