@@ -11,12 +11,12 @@ These endpoints provide the [GAMS](https://www.gams.com/) data for a particular 
 
 This endpoint provides a zip file containing several GAMS `.dat` files for use with GAMS systems.
 
-| Parameter           | Spec  | Type  | Details                                                               |
-| ------------------- | ----- | ----- | --------------------------------------------------------------------- |
-| aggregationSchemeId | route | int   | The [[Aggregation Schemes\|Aggregation Scheme]] to filter by.          |
-| hashId              | query | str❔ | The [[Glossary#HashId\|HashId]] of the Region to filter by.           |
-| urid                | query | int❔ | The [[Glossary#URID\|Urid]] of the Region to filter by.               |
-| userModelId         | query | int❔ | The [[Glossary#UserModelId\|UserModelId]] of the Region to filter by. |
+| Parameter           | Spec  | Type  | Details                                                 |
+| ------------------- | ----- | ----- | ------------------------------------------------------- |
+| aggregationSchemeId | route | int   | The [[Aggregation Schemes]] to filter by.               |
+| hashId              | query | str❔ | The [[Regions#HashId]] of the Region to filter by.      |
+| urid                | query | int❔ | The [[Regions#URID]] of the Region to filter by.        |
+| userModelId         | query | int❔ | The [[Regions#UserModelId]] of the Region to filter by. |
 
 > [!CAUTION]
 > Exactly _one_ of `hashId`, `urid`, or `userModelId` _must_ be specified.
@@ -29,10 +29,10 @@ This endpoint provides a single `.gms` file for use with GAMS systems.
 
 | Parameter           | Spec  | Type  | Details                                                               |
 | ------------------- | ----- | ----- | --------------------------------------------------------------------- |
-| aggregationSchemeId | route | int   | The [[Aggregation Schemes\|Aggregation Scheme]] to filter by.          |
-| hashId              | query | str❔ | The [[Glossary#HashId\|HashId]] of the Region to filter by.           |
-| urid                | query | int❔ | The [[Glossary#URID\|Urid]] of the Region to filter by.               |
-| userModelId         | query | int❔ | The [[Glossary#UserModelId\|UserModelId]] of the Region to filter by. |
+| aggregationSchemeId | route | int   | The [[Aggregation Schemes]] to filter by.               |
+| hashId              | query | str❔ | The [[Regions#HashId]] of the Region to filter by.      |
+| urid                | query | int❔ | The [[Regions#URID]] of the Region to filter by.        |
+| userModelId         | query | int❔ | The [[Regions#UserModelId]] of the Region to filter by. |
 
 > [!CAUTION]
 > Exactly _one_ of `hashId`, `urid`, or `userModelId` _must_ be specified.

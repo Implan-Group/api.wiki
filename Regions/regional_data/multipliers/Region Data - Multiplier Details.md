@@ -12,8 +12,8 @@ This endpoint provides a `csv` of detailed multipliers of an effect type and ind
 | hashId              | query | str❔ | The `HashId` of the Region to filter by.                                       |
 | urid                | query | int❔ | The `Urid` of the Region to filter by.                                         |
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by.                                  |
-| effectType          | query | str   | The [[Region Data - Multipliers#Effect Type\|Effect Type]] of the multipliers. |
-| industryCode        | query | int   | The [[IndustryCodes\|Industry Code]] of the industry.                          |
+| effectType          | query | str   | The [[Region Data - Multipliers#effect-type]] of the multipliers. |
+| industryCode        | query | int   | The [[Industry Data]] of the industry.                          |
 
 ---
 

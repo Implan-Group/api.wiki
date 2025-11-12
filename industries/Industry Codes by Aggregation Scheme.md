@@ -4,11 +4,11 @@
 
 # `GET /api/v1/IndustryCodes/{aggregationSchemeId}`
 
-Returns a list of all the Industry Codes that belong to an [[Aggregation Schemes|AggregationScheme]].
+Returns a list of all the Industry Codes that belong to an [[Aggregation Schemes]].
 
 | Parameter           | Type | Details                                                                                             |
 | ------------------- | ---- | --------------------------------------------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[Aggregation Schemes\|Aggregation Scheme Id]] that the resulting `IndustryCode` will belong to. |
+| aggregationSchemeId | int  | The [[Aggregation Schemes]] that the resulting `IndustryCode` will belong to. |
 
 ---
 

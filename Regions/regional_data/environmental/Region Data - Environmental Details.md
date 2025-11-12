@@ -10,7 +10,7 @@
 | Property                 | Type         | Details                                                |
 | ------------------------ | ------------ | ------------------------------------------------------ |
 | environmentReleaseString | str          | The year to filter environmental release data by.      |
-| industryCodes            | array[int]❔ | An array of [[IndustryCodes]] used to filter the data. |
+| industryCodes            | array[int]❔ | An array of [[Industry Data]] used to filter the data. |
 | environmentCategory      | str          | The category of environmental effects to filter by.    |
 
 ---

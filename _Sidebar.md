@@ -24,6 +24,7 @@
 ---
 
 - [[Code Examples]]
+- [Additional Workflow Examples](https://github.com/Implan-Group/api/tree/main/sampleCode)
 
 ---
 # IMPLAN
