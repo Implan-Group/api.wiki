@@ -13,7 +13,7 @@ This document assumes a working knowledge of IMPLAN Cloud and its workflow.
 
 ## API Endpoint Details
 
-The API is available at [https://api.implan.com/], all endpoints are listed in these documents as relative paths from this root.
+The API is available at https://api.implan.com, all endpoints are listed in these documents as relative paths from this root.
 
 - [[Requests]]
 - [[Responses]]

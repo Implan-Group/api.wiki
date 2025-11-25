@@ -1,13 +1,21 @@
 # 📤 API Requests
 
-All requests to `api.implan.com` must:
-- Use [HTTPS](https://en.wikipedia.org/wiki/HTTPS)
-- Must include a valid [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token)
-	- see [[Authentication]] for information on retrieving that token
-	- This is included in the header as `Authentication = Bearer {token}`
-- If a `json` body is included with the request, the `Content-Type` header _must_ be `application/json`.
-- All request routes are **case-sensitive**.
-- All text is expected to be encoded with `utf-8`.
+> [!WARNING]
+> **Requirements** -- all requests to `api.implan.com` must meet the following criteria or they will be rejected:
+> - Use the [HTTPS](https://en.wikipedia.org/wiki/HTTPS) endpoint at https://api.implan.com
+> - Have any text encoded in `utf-8`
+> - Headers
+> 	- `Authentication`
+> 		- Must be a valid [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token) token from [[Authentication]] in the form `Bearer {token}`
+> 	- `User-Agent`
+> 		- Must be a valid [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent) from a browser _or_ an identifier for your script/application.
+> 	- `Content-Type`
+> 		- Must be `application/json`
+
+
+> [!NOTE]
+> All request routes are **case-sensitive**!
+> This means that `/aggregation-schemes/` and `/aggregation-Schemes/` are not the same.
 
 ---
 
