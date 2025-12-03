@@ -1,9 +1,12 @@
 # IMPLAN Impact API
 
-IMPLAN provides a [REST](https://en.wikipedia.org/wiki/REST) API that includes most of the functionality of [Implan.com](https://app.implan.com/).
-These documents describe the format, function, and use of the API.
+IMPLAN provides a [REST](https://en.wikipedia.org/wiki/REST) API that includes most of the functionality of [Implan.com](https://app.implan.com/).  
 
-This document assumes a working knowledge of IMPLAN Cloud and its workflow.
+These documents describe the format, function, and use of the API and assume a working knowledge of IMPLAN Cloud and its workflow.
+
+> [!NOTE]
+> You can easily search the contents of this Wiki using the search bar on the right!
+> Click on the `> Pages` dropdown above the table-of-contents and it will appear.
 
 #### 🔗Links
 - https://support.implan.com
