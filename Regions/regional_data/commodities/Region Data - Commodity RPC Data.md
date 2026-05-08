@@ -4,10 +4,10 @@
 
 ## 🖽 The Commodity RPC Data Object
 
-| Property                 | Type  | Details                                                              |
-| ------------------------ | ----- | -------------------------------------------------------------------- |
-| isCustomized             | bool  | Whether or not this is a [[RegionCustomization\|Customized Region]]. |
-| commodityRpcEconomicData | array | A list of `Commodity RPC Economic Data` objects.                     |
+| Property                 | Type  | Details                                          |
+| ------------------------ | ----- | ------------------------------------------------ |
+| isCustomized             | bool  | Whether or not this is a Customized Region.      |
+| commodityRpcEconomicData | array | A list of `Commodity RPC Economic Data` objects. |
 
 ---
 

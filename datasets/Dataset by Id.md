@@ -4,7 +4,7 @@
 
 # `GET /api/v1/datasets`
 
-Get a list of all the available Datasets for the current default [Aggregation Scheme](Aggregation Schemes).
+Get a list of all the available Datasets for the current default [[Aggregation Schemes]].
 
 ---
 

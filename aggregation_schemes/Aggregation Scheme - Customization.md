@@ -3,7 +3,7 @@
 Use these endpoints to define your own customized [[Aggregation Schemes]]
 
 > [!NOTE]
-> Just like in IMPLAN Cloud, not all [[IndustryCodes]] must be defined as part of a sector.
+> Just like in IMPLAN Cloud, not all Industry Codes must be defined as part of a sector.
 > Any unmapped industries will automatically be added as-is to the custom scheme.
 
 ---

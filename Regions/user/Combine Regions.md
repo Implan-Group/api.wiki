@@ -79,10 +79,10 @@ This endpoint allows for the creation of custom [[Regions]] by combining existin
 
 If you would to create more than one Combined Region at a time, use this batch version of the above endpoint.
 
-| Parameter            | Spec  | Type | Details                                                                         |
-| -------------------- | ----- | ---- | ------------------------------------------------------------------------------- |
-| aggregationSchemeId | route | int  | The [[Aggregation Schemes\|Aggregation Scheme Id]] the new Region will belong to |
-| body                 | body  | json | A list of `Combine Region` objects.                                             |
+| Parameter           | Spec  | Type | Details                                                                     |
+| ------------------- | ----- | ---- | --------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[Aggregation Schemes]] the new Region will belong to |
+| body                | body  | json | A list of `Combine Region` objects.                                         |
 
 ---
 
@@ -90,10 +90,10 @@ If you would to create more than one Combined Region at a time, use this batch v
 
 If you would like to specify the Regions to be combined with a `csv` file, you can use this endpoint.
 
-| Parameter           | Spec  | Type | Details                                                                         |
-| ------------------- | ----- | ---- | ------------------------------------------------------------------------------- |
-| aggregationSchemeId | route | int  | The [[Aggregation Schemes\|Aggregation Scheme Id]] the new Region will belong to |
-| body                | body  | form | A csv specifying the regions to combine (see below).                            |
+| Parameter           | Spec  | Type | Details                                                                       |
+| ------------------- | ----- | ---- | ----------------------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [[Aggregation Schemes]]\| the new Region will belong to |
+| body                | body  | form | A csv specifying the regions to combine (see below).                          |
 
 Please do not include a header row, just the data for the Regions to be combined:
 ```csv

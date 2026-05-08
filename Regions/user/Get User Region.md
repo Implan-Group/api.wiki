@@ -6,6 +6,6 @@
 
 Returns the [[Regions#🖽 The Region Object]] about a specific user-created Region.
 
-| Parameter | Spec  | Type | Details                                               |
-| --------- | ----- | ---- | ----------------------------------------------------- |
-| regionId  | route | str  | The [[Glossary#HashId\|HashId]] of the user's Region. |
+| Parameter | Spec  | Type | Details                              |
+| --------- | ----- | ---- | ------------------------------------ |
+| regionId  | route | str  | The **HashId** of the user's Region. |

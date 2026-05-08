@@ -23,17 +23,17 @@
 
 ## 🖽 The Spending Pattern Detail Object
 
-| Property                | Type  | Details                                 |
-| ----------------------- | ----- | --------------------------------------- |
-| coefficient             | float |                                         |
-| commodityCode           | int   | The Commodity's [Code](CommodityCodes). |
-| effect                  | str   | The [[Impacts#📋Impact Types]]          |
-| id                      | int❔ |                                         |
-| isSamValue              | bool  |                                         |
-| localPurchasePercentage | float |                                         |
-| commodityDescription    | str   |                                         |
-| userSpendingPatternId   | int❔ |                                         |
-| isNew                   | bool  |                                         |
+| Property                | Type  | Details                        |
+| ----------------------- | ----- | ------------------------------ |
+| coefficient             | float |                                |
+| commodityCode           | int   | The Commodity's Code.          |
+| effect                  | str   | The [[Impacts#📋Impact Types]] |
+| id                      | int❔  |                                |
+| isSamValue              | bool  |                                |
+| localPurchasePercentage | float |                                |
+| commodityDescription    | str   |                                |
+| userSpendingPatternId   | int❔  |                                |
+| isNew                   | bool  |                                |
 
 ---
 

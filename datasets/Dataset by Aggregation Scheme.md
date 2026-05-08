@@ -4,7 +4,7 @@
 
 # `GET /api/v1/datasets/{aggregationSchemeId}`
 
-Gets a list of all the Datasets that can be used with a particular [Aggregation Scheme](Aggregation Schemes).
+Gets a list of all the Datasets that can be used with a particular [Aggregation Scheme](aggregation_schemes/).
 
 | Parameter           | Spec  | Type | Details                                               |
 |:------------------- |:----- |:---- | ----------------------------------------------------- |

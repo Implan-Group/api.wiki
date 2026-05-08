@@ -9,9 +9,9 @@
 
 This endpoint creates a new Project.
 
-| Parameter | Spec | Type | Details                                                      |
-| --------- | ---- | ---- | ------------------------------------------------------------ |
-| body      | body | json | The [[Projects\|Project]] specification for the new Project. |
+| Parameter | Spec | Type | Details                                                    |
+| --------- | ---- | ---- | ---------------------------------------------------------- |
+| body      | body | json | The [Project](projects) specification for the new Project. |
 
 ---
 

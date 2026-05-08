@@ -4,7 +4,7 @@
 
 # `GET /api/v1/region/{aggregationSchemeId}/{datasetId}`
 
-This endpoint returns all of the top-level (largest grouping geographically) Regions that are available for a given [Aggregation Scheme](aggregation_schemes) and [[Datasets]].
+This endpoint returns all of the top-level (largest grouping geographically) Regions that are available for a given [[Aggregation Schemes]] and [[Datasets]].
 
 | Parameter           | Spec  | Type | Details                                |
 | ------------------- | ----- | ---- | -------------------------------------- |

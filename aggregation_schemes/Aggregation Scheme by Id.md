@@ -1,6 +1,6 @@
 # Aggregation Scheme by Id
 
-Gets an [Aggregation Scheme](Aggregation Schemes) matching a specified identifier.
+Gets an [[Aggregation Schemes]] matching a specified identifier.
 
 ---
 

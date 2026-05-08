@@ -6,10 +6,10 @@
 
 Returns a list of all of the current user's combined and customized Regions.
 
-| Parameter           | Spec  | Type  | Details                                                         |
-| ------------------- | ----- | ----- | --------------------------------------------------------------- |
-| aggregationSchemeId | query | int❔ | The [[Aggregation Schemes\|Aggregation Scheme Id]] to filter by. |
-| datasetId           | query | int❔ | The [[Datasets\|Data Set Id]] to filter by.                     |
+| Parameter           | Spec  | Type | Details                                                        |
+| ------------------- | ----- | ---- | -------------------------------------------------------------- |
+| aggregationSchemeId | query | int❔ | The [Aggregation Scheme Id](aggregation_schemes) to filter by. |
+| datasetId           | query | int❔ | The [Data Set Id](datasets) to filter by.                      |
 
 ---
 

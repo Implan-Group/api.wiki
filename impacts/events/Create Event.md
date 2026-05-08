@@ -5,12 +5,12 @@
 # `POST /api/v1/impact/project/{projectId}/event`
 
 This endpoint adds a new Event to an existing Project.
-The response will be the full [[Events]]'s json.
+The response will be the full [Event](events)'s json.
 
-| Parameter | Spec  | Type | Details                        |
-| --------- | ----- | ---- | ------------------------------ |
-| projectId | route | guid | The [[Projects]]'s identifier. |
-| body      | body  | json | An `Event Object`.             |
+| Parameter | Spec  | Type | Details                               |
+| --------- | ----- | ---- | ------------------------------------- |
+| projectId | route | guid | The [Project](projects)'s identifier. |
+| body      | body  | json | An `Event Object`.                    |
 
 > [!WARNING]
 > Do not specify an `id` in the Event's json, it will be automatically generated and returned.

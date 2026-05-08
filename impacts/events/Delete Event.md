@@ -4,7 +4,7 @@
 
 # `DELETE /api/v1/impact/project/{projectId}/event/{eventId}`
 
-This endpoint deletes an existing [Event](Events).
+This endpoint deletes an existing [Event](events).
 The response will simply be a `200 OK` if the event has been deleted.
 
 | Parameter | Spec  | Type | Details                   |

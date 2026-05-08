@@ -6,8 +6,8 @@
 
 Returns a list of all the Industry Codes that belong to an [[Aggregation Schemes]].
 
-| Parameter           | Type | Details                                                                                             |
-| ------------------- | ---- | --------------------------------------------------------------------------------------------------- |
+| Parameter           | Type | Details                                                                       |
+| ------------------- | ---- | ----------------------------------------------------------------------------- |
 | aggregationSchemeId | int  | The [[Aggregation Schemes]] that the resulting `IndustryCode` will belong to. |
 
 ---

@@ -11,10 +11,10 @@ This endpoint allows you to use the [Event Template](https://support.implan.com/
 
 The response will be a `200 OK` if the template was processed and imported, and a `400 Bad Request` with details if validation of the template failed.
 
-| Parameter | Spec  | Type | Details                                 |
-| --------- | ----- | ---- | --------------------------------------- |
-| projectId | route | guid | The [[Projects\|Project]]'s identifier. |
-| body      | body  | form | The form data for an [[EventTemplate]]. |
+| Parameter | Spec  | Type | Details                              |
+| --------- | ----- | ---- | ------------------------------------ |
+| projectId | route | guid | The Project's identifier.            |
+| body      | body  | form | The form data for an Event Template. |
 
 ---
 

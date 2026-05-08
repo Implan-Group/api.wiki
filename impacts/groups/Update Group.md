@@ -7,7 +7,7 @@
 
 # `PUT /api/v1/impact/project/{projectId}/group/{groupId}`
 
-This endpoint modifies an existing [[Groups|Group]].
+This endpoint modifies an existing [Group](groups).
 
 | Parameter | Spec  | Type | Details                     |
 | --------- | ----- | ---- | --------------------------- |

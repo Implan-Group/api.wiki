@@ -6,9 +6,9 @@
 
 This endpoint initiates a new model build that incorporates user provided industry customizations. Only the industries being customized need to be provided in the request body customization array. All fields must be provided for each customization.
 
-| Parameter           | Spec  | Type | Details                                                         |
-| ------------------- | ----- | ---- | --------------------------------------------------------------- |
-| aggregationSchemeId | route | int  | The [[Aggregation Schemes\|Aggregation Scheme Id]] to filter by. |
+| Parameter           | Spec  | Type | Details                                                        |
+| ------------------- | ----- | ---- | -------------------------------------------------------------- |
+| aggregationSchemeId | route | int  | The [Aggregation Scheme Id](aggregation_schemes) to filter by. |
 
 | Property               | Type  | Details                                           |                                               |
 | ---------------------- | ----- | ------------------------------------------------- | --------------------------------------------- |

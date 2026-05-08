@@ -4,10 +4,10 @@
 
 ## 🖽 The Industry Data Object
 
-| Property             | Type  | Details                                                              |
-| -------------------- | ----- | -------------------------------------------------------------------- |
-| isCustomized         | bool  | Whether or not this is a [[RegionCustomization\|Customized Region]]. |
-| industryEconomicData | array | A list of `Industry Economic Data` objects.                          |
+| Property             | Type  | Details                                     |
+| -------------------- | ----- | ------------------------------------------- |
+| isCustomized         | bool  | Whether or not this is a Customized Region. |
+| industryEconomicData | array | A list of `Industry Economic Data` objects. |
 
 ---
 

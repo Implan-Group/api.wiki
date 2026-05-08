@@ -7,9 +7,9 @@
 
 ## 🖽 The Export Request Object
 
-| Property                 | Type         | Details                                                |
-| ------------------------ | ------------ | ------------------------------------------------------ |
-| environmentReleaseString | str          | The year to filter environmental release data by.      |
+| Property                 | Type        | Details                                                |
+| ------------------------ | ----------- | ------------------------------------------------------ |
+| environmentReleaseString | str         | The year to filter environmental release data by.      |
 | industryCodes            | array[int]❔ | An array of [[Industry Data]] used to filter the data. |
 
 ---

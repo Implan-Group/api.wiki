@@ -1,7 +1,7 @@
 # Update Project
 
 > [!WARNING]
-> You cannot change a Project's [[Aggregation Schemes|Aggregation Scheme]] nor [[HouseholdSets|Household Set]] as that could potentially invalidate existing [[Events]] and/or [[Groups]].
+> You cannot change a Project's [[Aggregation Schemes]] nor Household Set as that could potentially invalidate existing [[Events]] and/or [[Groups]].
 
 ---
 
