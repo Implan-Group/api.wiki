@@ -4,7 +4,7 @@ To help you get started with using the Impact API, this section will provide a q
 
 ## Process
 
-1. Get [Authenticated](Authentication) to the API.
+1. Get [Authenticated](Authentication.md) to the API.
 2. Identify the Data Year and [[Datasets]] you will be using.
 3. Find the [[Regions]] that you will be using.
 4. Choose the [Industry](Industries) that you will be using for [[Events]].

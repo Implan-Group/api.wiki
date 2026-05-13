@@ -8,6 +8,11 @@ These documents describe the format, function, and use of the API and assume a w
 > You can easily search the contents of this Wiki using the search bar on the right!
 > Click on the `> Pages` dropdown above the table-of-contents and it will appear.
 
+> [!TIP]
+> There is a newer version of the API coming!  
+> [Impact Api v2](https://github.com/Implan-Group/impact-api-v2)
+> There will be fewer updates coming to this `v1` API and it will remain functional until `v2` has met a minimum feature parity.
+
 #### 🔗Links
 - https://support.implan.com
 - [Glossary](https://support.implan.com/hc/en-us/sections/16901820111003-Glossary) of economic terms.
