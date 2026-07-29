@@ -19,6 +19,9 @@ This endpoint returns a `zip` file containing `csv` reports of the Occupation Co
 | events    | query | array[str]        |                                                          |
 | eventTags | query | array[str]        | An optional list of Event Tags to limit the results.     |
 
+> [!NOTE]<br>
+> **CANADA**: Use `/api/v1/impact/results/ImpactOccupationCoreCompetenciesCanada/{runId}`.
+
 ---
 
 ## 🧾Example

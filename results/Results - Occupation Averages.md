@@ -19,6 +19,9 @@ This endpoint returns a `csv` report of the Occupation Results Averages for a Im
 | events    | query | array[str]        |                                                          |
 | eventTags | query | array[str]        | An optional list of Event Tags to limit the results.     |
 
+> [!NOTE]<br>
+> **CANADA**: Use `/api/v1/impact/results/ImpactOccupationAveragesCanada/{runId}`.
+
 ---
 
 ## 🧾Example
