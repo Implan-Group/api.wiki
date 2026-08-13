@@ -13,8 +13,9 @@ This endpoint provides a `csv` of institution industry demand data for a given i
 | urid                | query | int❔ | The `Urid` of the Region to filter by.        |
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by. |
 
-> [!NOTE]
-> This data is also available for Canadian and International Regions.
+> [!NOTE]<br>
+> **CANADA**: Use `api/v1/regions/export/can/{aggregationSchemeId}}/region-institution-industry-demand`.<br>
+> **INTL**: Use `api/v1/regions/export/intl/{aggregationSchemeId}}/region-institution-industry-demand`.
 
 ---
 

@@ -7,17 +7,28 @@
 
 # `GET /api/v1/impact/results/ImpactOccupationAverages/{runId}`
 
-This endpoint returns a `csv` report of the Occupation Results Averages for a Impact Analysis.
+> [!NOTE]
+> This endpoint supports US and Canadian Impacts.
 
-| Parameter | Spec  | Type              | Details                                                  |
-| --------- | ----- | ----------------- | -------------------------------------------------------- |
-| runId     | route | int               | The impact analysis run identifier.                      |
-| year      | query | int               | An optional override for the `Dollar Year`.              |
-| regions   | query | array[str]        |                                                          |
-| impacts   | query | array[str or int] | An optional list of `Impact Types` to limit the results. |
-| groups    | query | array[str]        |                                                          |
-| events    | query | array[str]        |                                                          |
-| eventTags | query | array[str]        | An optional list of Event Tags to limit the results.     |
+> [!CAUTION]
+> International occupational results are not yet available.
+
+
+This endpoint returns a `csv` report of the Occupation Averages for a Impact Analysis.
+
+| Parameter                  | Spec  | Type              | Details                                                  |
+| -------------------------- | ----- | ----------------- | -------------------------------------------------------- |
+| runId                      | route | int               | The impact analysis run identifier.                      |
+| occupationAggregationLevel | query | int               | The Occupation Aggregation Level (Code-Only) to show.    |
+| occupationDataYear         | query | int               | The Occupation Data Year.                                |
+| dollarYear                 | query | int               | An optional override for the Dollar Year.                |
+| industryCode               | query | int?              | An optional Industry Code.                               |
+| regions                    | query | array[str]        |                                                          |
+| impacts                    | query | array[str or int] | An optional list of `Impact Types` to limit the results. |
+| groupNames                 | query | array[str]        |                                                          |
+| eventNames                 | query | array[str]        |                                                          |
+| eventTags                  | query | array[str]        | An optional list of Event Tags to limit the results.     |
+
 
 ---
 
@@ -26,11 +37,27 @@ This endpoint returns a `csv` report of the Occupation Results Averages for a Im
 #### 📤 Request
 
 > `GET /api/v1/impact/results/ImpactOccupationAverages/17289`
+```json
+{
+  "occupationAggregationLevel": 3,
+  "occupationDataYear": 2023,
+  "dollarYear": 2023,
+  "industryCode": null,
+  "regions": [],
+  "impacts": [],
+  "groupNames": [],
+  "eventNames": [],
+  "eventTags": []
+}
+```
 
 #### 📥 Response
 
-> ```csv
-> OCC Code,Occupation,Average Wage and Salary Income,Average Supplements to Wages and Salaries,Average Employee Compensation,Average Hours per Year,Average Wage and Salary Income per Hour,Average Supplements to Wages and Salaries per Hour,Average Employee Compensation per Hour
-> 11-1000,Top Executives,195884.0,37512.0,233396.0,2307.0,84.0,16.0,101.0
-> 11-2000,"Advertising, Marketing, Promotions, Public Relations, and Sales Managers",183771.0,35192.0,218964.0,2173.0,84.0,16.0,100.0
-> ```
+```csv
+OCC Code,Occupation,Average Wage and Salary Income,Average Supplements to Wages and Salaries,Average Employee Compensation,Average Hours per Year,Average Wage and Salary Income per Hour,Average Supplements to Wages and Salaries per Hour,Average Employee Compensation per Hour
+11-1000,Top Executives,129350.43900760927,26584.134814157722,155934.57382176688,2188.9507663581226,59.09243871337348,12.144692892470673,71.23713160584411
+11-2000,"Advertising, Marketing, Promotions, Public Relations, and Sales Managers",154994.97855096878,27436.83336513687,182431.81191610583,2187.56076881669,70.85287904244585,12.542203972682408,83.39508301512834
+11-3000,Operations Specialties Managers,160453.39755008527,28869.999488412013,189323.39703849753,2137.966933013229,75.04952254988521,13.503482697799692,88.55300524768502
+11-9000,Other Management Occupations,96923.27432925963,20077.554439195737,117000.82876845509,2046.8011475218216,47.353537223980034,9.809235481182318,57.16277270516222
+...
+```
