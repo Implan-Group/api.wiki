@@ -19,19 +19,23 @@ This endpoint returns a `csv` report of Global Warming Potential by Scope and Ti
 
 ### 📋Filters
 
-| Property                 | Type              | Details                                          |
-| ------------------------ | ----------------- | ------------------------------------------------ |
-| dollarYear               | int❔             | The `Dollar Year` to filter by.                  |
-| environmentReleaseString | str❔             |                                                  |
-| environmentName          | str❔             |                                                  |
-| environmentCategories    | array[str]        |                                                  |
-| industryCode             | int❔             |                                                  |
-| regions                  | array[str]        |                                                  |
-| impacts                  | array[str or int] | An optional list of `Impact Types` to filter by. |
-| groupNames               | array[str]        |                                                  |
-| eventNames               | array[str]        |                                                  |
-| eventTags                | array[str]        |                                                  |
-| naicsAggregationSchemeId | int❔             |                                                  |
+| Property                     | Type              | Details                                                                                      |
+|------------------------------|-------------------|----------------------------------------------------------------------------------------------|
+| dollarYear                   | int❔             | The `Dollar Year` to filter by.                                                              |
+| environmentReleaseString     | str❔             |                                                                                              |
+| environmentName              | str❔             |                                                                                              |
+| environmentCategories        | array[str]        |                                                                                              |
+| industryCode                 | int❔             |                                                                                              |
+| regions                      | array[str]        |                                                                                              |
+| impacts                      | array[str or int] | An optional list of `Impact Types` to filter by.                                             |
+| groupNames                   | array[str]        |                                                                                              |
+| eventNames                   | array[str]        |                                                                                              |
+| eventTags                    | array[str]        |                                                                                              |
+| naicsAggregationSchemeId     | int❔             |                                                                                              |
+| environmentalDataSpecificity | str               | The environmental data specificity (`National` or `Subnational`). `National` is the default. |
+
+See the comment on the Region Data - Environmental page for more regarding Environmental Data Specificity.
+- [[Region Data - Environmental]]
 
 ---
 
@@ -45,6 +49,7 @@ This endpoint returns a `csv` report of Global Warming Potential by Scope and Ti
 > {
 >   "dollarYear": 2019,
 >   "environmentReleaseString": "2023",
+>   "environmentalDataSpecificity": "National"
 > }
 > ```
 
