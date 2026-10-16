@@ -30,6 +30,9 @@ This endpoint returns a `csv` report of the Occupation Averages for a Impact Ana
 | eventTags                  | query | array[str]        | An optional list of Event Tags to limit the results.     |
 
 
+> [!NOTE]<br>
+> **CANADA**: Use `/api/v1/impact/results/ImpactOccupationAveragesCanada/{runId}`.
+
 ---
 
 ## 🧾Example

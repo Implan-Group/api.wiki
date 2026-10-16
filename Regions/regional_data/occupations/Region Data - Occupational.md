@@ -36,3 +36,5 @@ All of these endpoints retrieve Occupational information about a particular IMPL
 - [[Region Data - Core Competencies - Region Summary]]
 - [[Region Data - Industry Occupation Averages]]
 - [[Region Data - Industry Occupation Details]]
+- [[Region Data - Occupation Summary]]
+- [[Region Data - Occupation Averages]]

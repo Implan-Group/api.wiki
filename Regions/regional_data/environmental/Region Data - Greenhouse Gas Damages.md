@@ -14,11 +14,15 @@ Only Environmental Outputs from the Greenhouse Gases Category have been included
 
 This endpoint provides a CSV file containing environmental data as found in IMPLAN Cloud under `Region Details -> Environmental -> Damages from Greenhouse Gasses`.
 
-| Parameter           | Spec  | Type  | Details                                                 |
-| ------------------- | ----- | ----- | ------------------------------------------------------- |
-| aggregationSchemeId | route | int   | The `Aggregation Scheme` to filter by.                  |
-| hashId              | route | str   | The `HashId` of the Region.                             |
-| industryCode        | query | int❔ | An optional `Industry Code` to filter the data further. |
+| Parameter                    | Spec  | Type  | Details                                                                                      |
+|------------------------------|-------|-------|----------------------------------------------------------------------------------------------|
+| aggregationSchemeId          | route | int   | The `Aggregation Scheme` to filter by.                                                       |
+| hashId                       | route | str   | The `HashId` of the Region.                                                                  |
+| industryCode                 | query | int❔ | An optional `Industry Code` to filter the data further.                                      |
+| environmentalDataSpecificity | query | str   | The environmental data specificity (`National` or `Subnational`). `National` is the default. |
+
+See the comment on the Region Data - Environmental page for more regarding Environmental Data Specificity.
+- [[Region Data - Environmental]]
 
 ---
 
@@ -26,7 +30,7 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/greenhouse-gas-damages/9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/greenhouse-gas-damages/9pbP1nM0VN?environmentalDataSpecificity=National`
 
 #### 📥 Response
 

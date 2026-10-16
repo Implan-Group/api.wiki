@@ -7,12 +7,15 @@
 
 ## 🖽 The Export Request Object
 
-| Property                 | Type         | Details                                                |
-| ------------------------ | ------------ | ------------------------------------------------------ |
-| environmentReleaseString | str          | The year to filter environmental release data by.      |
-| industryCodes            | array[int]❔ | An array of [[Industry Data]] used to filter the data. |
-| environmentCategory      | str          | The category of environmental effects to filter by.    |
+| Property                     | Type         | Details                                                                                      |
+|------------------------------|--------------|----------------------------------------------------------------------------------------------|
+| environmentReleaseString     | str          | The year to filter environmental release data by.                                            |
+| industryCodes                | array[int]❔ | An array of [[Industry Data]] used to filter the data.                                       |
+| environmentCategory          | str          | The category of environmental effects to filter by.                                          |
+| environmentalDataSpecificity | str          | The environmental data specificity (`National` or `Subnational`). `National` is the default. |
 
+See the comment on the Region Data - Environmental page for more regarding Environmental Data Specificity.
+- [[Region Data - Environmental]]
 ---
 
 ## 📋Environment Categories
@@ -67,7 +70,8 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 > {
 >   "environmentReleaseString": "2024",
 >   "industryCodes": [1,2,3],
->   "environmentCategory": "Greenhouse Gases"
+>   "environmentCategory": "Greenhouse Gases",
+>   "environmentalDataSpecificity": "National"
 > }
 > ```
 
