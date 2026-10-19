@@ -23,7 +23,7 @@ This endpoint returns the details about a specific Project Folder that has been 
 > ```json
 > {
 >     "id": "395",
->     "title": "PHX-11337 Test Config With Access Limits",
+>     "title": "Shared Folder With Access Limits",
 >     "created": "2024-03-28T17:13:27",
 >     "ownerId": 171,
 >     "parentId": null

@@ -20,14 +20,14 @@ This endpoint returns all Project Folders that have been shared with the current
 > [
 >     {
 >         "id": "395",
->         "title": "PHX-11337 Test Config With Access Limits",
+>         "title": "Shared Folder With Access Limits",
 >         "created": "2024-03-28T17:13:27",
 >         "ownerId": 171,
 >         "parentId": null
 >     },
 >     {
 >         "id": "432",
->         "title": "PHX-9262",
+>         "title": "Shared Templates",
 >         "created": "2024-04-26T17:13:33",
 >         "ownerId": 171,
 >         "parentId": null

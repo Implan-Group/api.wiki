@@ -24,7 +24,7 @@ This endpoint returns a list of all [[Projects]] assigned to a particular Folder
 > [
 >     {
 >         "id": "5c3f483e-03f0-11ef-b006-1266878a14f1",
->         "title": "PHX-9262 Test Template Import 1",
+>         "title": "Template Import Example",
 >         "aggregationSchemeId": 8,
 >         "householdSetId": 1,
 >         "isMrio": false,
