@@ -20,7 +20,7 @@ This endpoint provides a `csv` of data equivalent to the `Industries` table foun
 
 > [!NOTE]
 > This endpoint can also be used for Canadian Regions.
-> **INTL**: Use `api/v1/regions/export/intl/{aggregationSchemeId}}/RegionOverviewIndustries`.
+> **INTL**: Use `/api/v1/regions/export/intl/{aggregationSchemeId}/RegionOverviewIndustries`. For an International Region this route returns `Average Proprietor Income per Proprietor` as zero or empty for most Industries.
 
 ---
 

@@ -19,8 +19,10 @@ This endpoint provides a `csv` of data equivalent to the `Region Industries Deta
 > Exactly _one_ of `hashId`, `urid`, or `userModelId` _must_ be specified.
 
 > [!NOTE]
-> **CANADA**: Use `api/v1/regions/export/can/{aggregationSchemeId}}/StudyAreaDataIndustryDetail`.<br>
-> **INTL**: Use `api/v1/regions/export/intl/{aggregationSchemeId}}/StudyAreaDataIndustryDetail`.
+> **CANADA**: Use `/api/v1/regions/export/can/{aggregationSchemeId}/StudyAreaDataIndustryDetail`.<br>
+> **INTL**: Use `/api/v1/regions/export/intl/{aggregationSchemeId}/StudyAreaDataIndustryDetail`.
+>
+> This route also answers for a Canadian or International Region, but with the United States columns, such as `Proprietor Income`. The Canadian and International routes return that geography's own columns, such as `Gross Mixed Income` and `Gross Operating Surplus`.
 
 ---
 

@@ -21,7 +21,7 @@ The response will be `200 OK` when the folder has been deleted.
 | Parameter           | Spec  | Type  | Details                                                                                              |
 | ------------------- | ----- | ----- | ---------------------------------------------------------------------------------------------------- |
 | id        | route | str  | The identifier of the Folder to delete. |
-| projectHandlingType | query | str❔ | An option to control what happens to any projects that are in the folder. (Defaults to `MoveToRoot`) |
+| projectHandlingType | query | str❔ | What to do with the Projects in the folder and the folders inside it: `Delete` or `MoveToRoot`. Required when any of them hold a Project; without it the request answers `400 Bad Request` and nothing is deleted. |
 
 ---
 

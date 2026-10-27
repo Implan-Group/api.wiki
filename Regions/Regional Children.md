@@ -71,6 +71,8 @@ This retrieves a list of all MSAs in the US for Agg Scheme 1, Dataset 119.
 
 ## 🧾 Example
 
+Without a filter this returns the Region's direct children: a state's counties, MSAs, and congressional districts. A `regionTypeFilter` of `Zipcode` returns the state's ZIP codes instead.
+
 This retrieves a list of all counties (`regionTypeFilter`) in Oregon (`yDxXX13pxJ` is the HashId for Oregon in Agg Scheme 1, Dataset 119).
 
 #### 📤 Request

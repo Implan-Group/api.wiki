@@ -22,4 +22,6 @@ These endpoints export a built Region's Commodity data.
 - [[Region Data - Commodity Local Household Demand]]
 - [[Region Data - Industry Commodity Demand]]
 - [[Region Data - Commodity Production]]
+- [[Region Data - Industry Commodity Production]]
+- [[Region Data - Institution Commodity Demand]]
 - [[Region Data - Commodity RPC Data]]

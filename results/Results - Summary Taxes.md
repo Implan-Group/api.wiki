@@ -27,18 +27,22 @@ Exports an impact run's Summary Tax results as a CSV file, with a route for Unit
 
 # `GET /api/v1/impact/results/SummaryTaxes/can/{runId}`
 
-- Use this endpoint for Canadian regions.
-- - The response `csv` will include these columns:
+- Use this endpoint for Canadian regions. The United States route refuses a Canadian run with `422 Unprocessable Content`.
+- The response `csv` will include these columns:
     - GroupName
     - EventName
     - ModelName
     - Impact
-    - SubCountyGeneral
-    - SubCountySpecialDistricts
-    - County
-    - State
     - Federal
-    - Total
+    - ProvincialAndTerritorial
+    - Local
+    - Indigenous
+    - CanadaPensionPlan
+    - QuebecPensionPlan
+    - GeneralGovernmentsTotal
+    - TagName
+- `GeneralGovernmentsTotal` is already the sum of the other tax columns. Do not add it to them.
+- For Canadian data years 2020 and earlier, only `GeneralGovernmentsTotal` is filled in; the other tax columns are `0`.
 
 # `GET /api/v1/impact/results/SummaryTaxes/intl/{runId}`
 

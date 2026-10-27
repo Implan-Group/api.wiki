@@ -23,3 +23,4 @@ Occasionally it will be a [zip](https://en.wikipedia.org/wiki/ZIP_(file_format))
 - [[Region Data - Occupational]]
 - [[Region Data - SAM]]
 - [[Region Data - GAMS]]
+- [[Region Data - Area Demographics]]

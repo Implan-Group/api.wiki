@@ -16,8 +16,10 @@ This endpoint provides a `csv` of institution industry demand data for a given i
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by. |
 
 > [!NOTE]
-> **CANADA**: Use `api/v1/regions/export/can/{aggregationSchemeId}}/region-institution-industry-demand`.<br>
-> **INTL**: Use `api/v1/regions/export/intl/{aggregationSchemeId}}/region-institution-industry-demand`.
+> **CANADA**: Use `/api/v1/regions/export/can/{aggregationSchemeId}/region-institution-industry-demand`.<br>
+> **INTL**: Use `/api/v1/regions/export/intl/{aggregationSchemeId}/region-institution-industry-demand`.
+>
+> This route refuses a Canadian or International Aggregation Scheme with `422 Unprocessable Content`.
 
 ---
 

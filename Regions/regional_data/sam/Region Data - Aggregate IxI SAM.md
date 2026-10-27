@@ -6,7 +6,7 @@ Exports a Region's aggregate Industry-by-Industry SAM as a CSV file.
 
 # `GET /api/v1/regions/export/{aggregationSchemeId}/study-area-data-aggregate-ixi-sam`
 
-This endpoint provides a zipped CSV file containing a Region's Aggregate IxI SAM Output data as found in IMPLAN Cloud under `Regions -> Industry Accounts -> IxI Social Accounting Matrix -> Aggregate IxI SAM`.
+This endpoint provides a CSV file of a Region's Aggregate IxI SAM Output data as found in IMPLAN Cloud under `Regions -> Industry Accounts -> IxI Social Accounting Matrix -> Aggregate IxI SAM`.
 
 | Parameter           | Spec  | Type  | Details                                       |
 | ------------------- | ----- | ----- | --------------------------------------------- |

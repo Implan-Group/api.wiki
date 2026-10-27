@@ -9,7 +9,7 @@ Creates a new [[Project|Projects]].
 
 # `POST /api/v1/impact/project`
 
-This endpoint creates a new Project. Project titles must be unique among your Projects and must not contain any of `& | ; % * ? ! = ' " ^ #`. A Project's Aggregation Scheme and Household Set are fixed once it is created.
+This endpoint creates a new Project. Project titles must be unique among your Projects and must not contain any of `& | ; % * ? ! = ' " ^ #`. A Project's Aggregation Scheme and Household Set are fixed once it is created, and neither has a default: send both. A request without `aggregationSchemeId` answers `403 Forbidden`, naming Aggregation Scheme #0.
 
 | Parameter | Spec | Type | Details                                                    |
 | --------- | ---- | ---- | ---------------------------------------------------------- |
