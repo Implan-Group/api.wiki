@@ -1,4 +1,6 @@
-# Region - Study Area Detail - IxC SAM
+# Region Data - Detail IxC SAM
+
+Exports a Region's detailed Industry-by-Commodity SAM as a ZIP file.
 
 ---
 
@@ -18,7 +20,7 @@ This endpoint provides a zipped CSV file containing a Region's IxC SAM Output da
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

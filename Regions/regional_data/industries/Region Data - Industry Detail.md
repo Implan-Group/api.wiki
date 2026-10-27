@@ -1,4 +1,6 @@
-# Study Area Data - Industry Detail
+# Region Data - Industry Detail
+
+Exports a Region's Study Area Data Industry detail as a CSV file.
 
 ---
 
@@ -22,7 +24,7 @@ This endpoint provides a `csv` of data equivalent to the `Region Industries Deta
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

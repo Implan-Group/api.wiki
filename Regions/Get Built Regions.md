@@ -1,5 +1,7 @@
 # Get Built Regions
 
+Returns the [[Regions]] already built for an [[Aggregation Scheme|Aggregation Schemes]] and [[Dataset|Datasets]].
+
 ---
 
 # `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/built`
@@ -13,7 +15,7 @@ This endpoint returns a list of currently built models accessible to the user.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -44,6 +46,6 @@ This endpoint returns a list of currently built models accessible to the user.
 >         "regionTypeDescription": "Zipcode",
 >         "geoId": null,
 >         "isMrioAllowed": true
->     },
+>     }
 > ]
 > ```

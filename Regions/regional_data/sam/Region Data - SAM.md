@@ -1,8 +1,9 @@
-# Regional Data - Social Accounting Matrix (SAM)
+# Region Data - SAM
 
-#### 🔗Links
+These endpoints export a built Region's Social Accounting Matrix (SAM).
+
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/360035196493-Social-Accounting-Matrix-SAM
-- 
 ---
 
 ## 🌐 Endpoints

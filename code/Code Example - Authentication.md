@@ -15,7 +15,7 @@ using System.Net.Http.Json;
 
 // create a new HttpClient to make the Request
 using var client = new HttpClient();
-// setup your Implan credentials
+// setup your IMPLAN credentials
 var credentials = new Credentials("{username}", "{password}");
 // POST the request to the auth endpoint.
 // PostAsJsonAsync sends Content-Type: application/json, which this endpoint needs.
@@ -107,7 +107,7 @@ String token = response.getBody().trim();
 
 ## Two rules that apply in every language
 
-**Cache the token and reuse it.** A token is valid for 24 hours. Authenticating on every call is unnecessary, is not supported, and repeated requests in a short period can earn a temporary ban on the account. Write the token somewhere your next run can read it, check that it still works with one cheap authenticated call such as `GET /api/v1/region/RegionTypes`, and only POST to `/api/auth` again when that check answers `401`. A `429` or a `503` means slow down, not sign in again: more token requests are what earn the ban. Keep the file you cache the token in out of source control, as the samples do by listing theirs in `.gitignore`. Every sample in [sampleCode](https://github.com/Implan-Group/api/tree/main/sampleCode) implements this pattern.
+**Cache the token and reuse it.** A token is valid for 24 hours. Authenticating on every call is unnecessary, is not supported, and repeated requests in a short period can earn a temporary ban on the account. Write the token somewhere your next run can read it, check that it still works with one cheap authenticated call such as `GET /api/v1/region/RegionTypes`, and only POST to `/api/auth` again when that check answers `401`. A `429` or a `503` means slow down, not sign in again: more token requests are what earn the ban. A `503` that keeps coming back from `/api/auth` can also mean API access has not been enabled on the account; contact your Customer Success Manager. Keep the file you cache the token in out of source control, as the samples do by listing theirs in `.gitignore`. Every sample in [sampleCode](https://github.com/Implan-Group/api/tree/main/sampleCode) implements this pattern.
 
 **Never print or log the token.** It is a credential, and for the next 24 hours it is as good as the password that produced it. Keep it out of consoles, log files, and screenshots. The samples redact the `Authorization` header everywhere they write a request out.
 

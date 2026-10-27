@@ -4,7 +4,7 @@ These are used with [[Events]], often for [[Events#🖽 The Household Income Eve
 
 ---
 
-## 📋United States Options
+## 📋 United States Options
 
 | Code  | Details             |
 | ----- | ------------------- |
@@ -20,7 +20,7 @@ These are used with [[Events]], often for [[Events#🖽 The Household Income Eve
 
 ---
 
-## 📋Canadian Options
+## 📋 Canadian Options
 
 | Code  | Details    |
 | ----- | ---------- |
@@ -28,7 +28,7 @@ These are used with [[Events]], often for [[Events#🖽 The Household Income Eve
 
 ---
 
-## 📋International Options
+## 📋 International Options
 
 | Code  | Details                                                                                     |
 | ----- | ------------------------------------------------------------------------------------------- |

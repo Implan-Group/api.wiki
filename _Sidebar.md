@@ -33,5 +33,6 @@
 
 # Impact Api
 - [Impact Api on GitHub](https://github.com/Implan-Group/api/)
-- [Impact Api on GitHub Wiki](https://github.com/Implan-Group/api/wiki)
-- [Original Impact Readme](https://github.com/Implan-Group/api/blob/main/impact/readme.md)
+- [[Impact API Wiki|Home]]
+- [OpenAPI Specification](https://github.com/Implan-Group/api/blob/main/openapi/impact-api-v1.json)
+- [Postman Collection](https://github.com/Implan-Group/api/blob/main/IMPLAN-API.postman_collection.json)

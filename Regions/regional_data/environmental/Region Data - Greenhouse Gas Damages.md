@@ -1,4 +1,4 @@
-# Region Environmental Damages Greenhouse Gases
+# Region Data - Greenhouse Gas Damages
 
 Only Environmental Outputs from the Greenhouse Gases Category have been included. There may be other Environmental Outputs that contribute to global warming in other Environmental Categories. Global warming is just one factor that can damage human health and terrestrial and freshwater ecosystems.
 
@@ -26,7 +26,7 @@ See the comment on the Region Data - Environmental page for more regarding Envir
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

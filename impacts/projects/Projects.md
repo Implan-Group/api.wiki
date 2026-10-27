@@ -1,6 +1,8 @@
 # Projects
 
-#### 🔗Links
+A Project holds the [[Events]] and [[Groups]] of an analysis, and is what an impact run analyzes.
+
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/360051149333-Quick-Start-Guide-2-Starting-a-Project-in-IMPLAN
 
 ---
@@ -19,7 +21,7 @@
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 > ```json
 > {

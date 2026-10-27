@@ -1,5 +1,7 @@
 # Get Shared Folders
 
+Returns the [[Project Folders]] other users have shared with the authenticated user.
+
 ---
 
 # `GET /api/v1/impact/shared-folders`
@@ -8,7 +10,7 @@ This endpoint returns all Project Folders that have been shared with the current
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -34,4 +36,3 @@ This endpoint returns all Project Folders that have been shared with the current
 >     }
 > ]
 > ```
-

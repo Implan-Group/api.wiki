@@ -1,4 +1,6 @@
-# Region Commodities - Summary
+# Region Data - Commodity Summary
+
+Exports a Region's Commodity summary as a CSV file.
 
 ---
 
@@ -15,7 +17,7 @@ This endpoint provides a `csv` of commodity summary data as found in IMPLAN Clou
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

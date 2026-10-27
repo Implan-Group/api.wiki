@@ -1,6 +1,8 @@
-# Estimated Growth Percentage
+# Results - Estimated Growth Percentage
 
-#### 🔗Links
+Exports an impact run's Estimated Growth Percentage results as a CSV file.
+
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/18432906602395-Summary-Detailed-Economic-Indicator-Results
 
 ---
@@ -9,23 +11,41 @@
 
 This endpoint returns a `csv` report of the Estimated Growth Percentages for a Impact Analysis.
 
-| Parameter | Spec  | Type              | Details                                                  |
-| --------- | ----- | ----------------- | -------------------------------------------------------- |
-| runId     | route | int               | The impact analysis run identifier.                      |
-| year      | query | int               | An optional override for the `Dollar Year`.              |
-| regions   | query | array[str]        |                                                          |
-| impacts   | query | array[str or int] | An optional list of `Impact Types` to limit the results. |
-| groups    | query | array[str]        |                                                          |
-| events    | query | array[str]        |                                                          |
-| eventTags | query | array[str]        | An optional list of Event Tags to limit the results.     |
+> [!WARNING]
+> This is a `GET` that requires a JSON body. Unlike the other CSV reports, its filters go in the body, not on the query string, and all five lists must be present: send `[]` for no filter.
+
+| Parameter | Spec  | Type | Details                                                     |
+| --------- | ----- | ---- | ----------------------------------------------------------- |
+| runId     | route | int  | The impact analysis run identifier.                         |
+| body      | body  | json | Required. An `Impact Results Export Request` object (below). |
+
+| Property   | Type       | Details                                                                                                  |
+| ---------- | ---------- | -------------------------------------------------------------------------------------------------------- |
+| dollarYear | int❔       | The `Dollar Year` the results are expressed in. Left unset, your account's dollar-year preference is used. |
+| regions    | array[str] | Required; `[]` for no filter. Regions to include, with the data year: `Oregon (2024)`.                   |
+| impacts    | array[str] | Required; `[]` for no filter. Impact types to include: `Direct`, `Indirect`, and `Induced`.              |
+| groupNames | array[str] | Required; `[]` for no filter. Groups to include, with the data year.                                     |
+| eventNames | array[str] | Required; `[]` for no filter. Event titles to include.                                                   |
+| eventTags  | array[str] | Required; `[]` for no filter. Event Tags to include.                                                     |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
 > `GET /api/v1/impact/results/EstimatedGrowthPercentage/17289`
+
+> ```json
+> {
+>     "dollarYear": 2024,
+>     "regions": [],
+>     "impacts": [],
+>     "groupNames": [],
+>     "eventNames": [],
+>     "eventTags": []
+> }
+> ```
 
 #### 📥 Response
 

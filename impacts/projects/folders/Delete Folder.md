@@ -1,8 +1,10 @@
 # Delete Folder
 
+Deletes a [[Project Folder|Project Folders]].
+
 ---
 
-## 📋Project Handling Type
+## 📋 Project Handling Type
 
 | Code | Name       | Details                                                           |
 | ---- | ---------- | ----------------------------------------------------------------- |
@@ -23,7 +25,7 @@ The response will be `200 OK` when the folder has been deleted.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

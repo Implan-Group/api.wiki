@@ -1,4 +1,4 @@
-# Region Environmental Damages Land Use
+# Region Data - Land Use Damages
 
 Land Use is just one factor that can damage terrestrial ecosystems.
 
@@ -22,7 +22,7 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

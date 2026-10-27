@@ -1,4 +1,6 @@
-# Regional Data - Commodities
+# Region Data - Commodities
+
+These endpoints export a built Region's Commodity data.
 
 > [!NOTE]
 > Unlike many other endpoints, one of `hashId`, `urid`, or `userModelId` _must_ be specified for any of these endpoints. Failure to specify exactly one of those values will result in an error.

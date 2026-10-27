@@ -1,10 +1,17 @@
 # Create Group
 
+Adds a [[Group|Groups]] to a [[Project|Projects]].
+
 ---
 
 # `POST /api/v1/impact/project/{projectId}/group`
 
 This endpoint adds a new Group to an existing Project.
+
+> [!WARNING]
+> Always include `dollarYear`. There is no default, and a Group saved without one produces an impact run that never attaches.
+
+Group titles must be distinct within the Project and must not contain any of `& | ; % * ? ! = ' " ^ #`.
 
 | Parameter | Spec  | Type | Details                   |
 | --------- | ----- | ---- | ------------------------- |
@@ -13,7 +20,7 @@ This endpoint adds a new Group to an existing Project.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -21,10 +28,10 @@ This endpoint adds a new Group to an existing Project.
 
 > ```json
 > {
->     "Title" : "Example Group",
->     "HashId" : "9EbJv6yJb0",
->     "DollarYear" : 2021,
->     "DatasetId" : 83,
+>     "Title": "Example Group",
+>     "HashId": "9EbJv6yJb0",
+>     "DollarYear": 2021,
+>     "DatasetId": 83,
 >     "groupEvents": [
 >         {
 >             "eventId": "840f5441-c747-4875-ad82-ca2977ae57c7"

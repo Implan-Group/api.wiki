@@ -1,6 +1,8 @@
-# Impact - Occupation Core Competencies
+# Results - Occupation Core Competencies
 
-#### 🔗Links
+Exports an impact run's occupation core competencies as a ZIP file.
+
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/18590235069339-Occupation-Results
 
 ---
@@ -13,10 +15,10 @@ This endpoint returns a `zip` file containing `csv` reports of the Occupation Co
 | --------- | ----- | ----------------- | -------------------------------------------------------- |
 | runId     | route | int               | The impact analysis run identifier.                      |
 | year      | query | int               | An optional override for the `Dollar Year`.              |
-| regions   | query | array[str]        |                                                          |
-| impacts   | query | array[str or int] | An optional list of `Impact Types` to limit the results. |
-| groups    | query | array[str]        |                                                          |
-| events    | query | array[str]        |                                                          |
+| regions   | query | array[str]        | An optional list of Regions to include. |
+| impacts   | query | array[str or int] | An optional list of impact types to include: `Direct`, `Indirect`, and `Induced`. |
+| groups    | query | array[str]        | The custom sector groupings. Industry codes that are not assigned to a group are added to the scheme unaggregated, exactly as in IMPLAN Cloud. |
+| events    | query | array[str]        | An optional list of Event titles to include. |
 | eventTags | query | array[str]        | An optional list of Event Tags to limit the results.     |
 
 > [!NOTE]<br>
@@ -24,7 +26,7 @@ This endpoint returns a `zip` file containing `csv` reports of the Occupation Co
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -32,10 +34,10 @@ This endpoint returns a `zip` file containing `csv` reports of the Occupation Co
 
 #### 📥 Response
 
-- A `zip` file containing 6 files
-	- Ability.csv
-	- Education.csv
-	- Knowledge.csv
-	- OnJobTraining.csv
-	- Skill.csv
-	- WorkExperience.csv
+> - A `zip` file containing 6 files
+> 	- Ability.csv
+> 	- Education.csv
+> 	- Knowledge.csv
+> 	- OnJobTraining.csv
+> 	- Skill.csv
+> 	- WorkExperience.csv

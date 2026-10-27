@@ -1,4 +1,6 @@
-# Region Multipliers - Per Million Effects
+# Region Data - Multipliers per Million Effects
+
+Exports a Region's per-million-dollar effect multipliers as a CSV file.
 
 ---
 
@@ -16,7 +18,7 @@ This endpoint provides a `csv` of detailed multipliers of an effect type and ind
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

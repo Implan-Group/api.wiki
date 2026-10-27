@@ -1,5 +1,7 @@
 # Get Economic Industry Data
 
+Returns a Region's economic data for each Industry.
+
 ---
 
 # `GET /api/v1/region/EconomicIndustryData/{aggregationSchemeId}`
@@ -18,7 +20,7 @@ This endpoint returns region specific industry data to use as a starting place f
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -39,8 +41,7 @@ This endpoint returns region specific industry data to use as a starting place f
 >             "proprietorIncome": 1151895.53373233,
 >             "otherPropertyTypeIncome": 1574145.22426301,
 >             "taxOnProductionAndImports": -134705.135564757
->         },
+>         }
 >     ]
 > }
 > ```
-

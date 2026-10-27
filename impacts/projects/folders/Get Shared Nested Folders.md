@@ -1,5 +1,7 @@
 # Get Shared Nested Folders
 
+Returns the folders nested under a [[Project Folder|Project Folders]] shared with the authenticated user.
+
 ---
 
 # `GET /api/v1/impact/shared-folders/{folderId}/folders`
@@ -12,7 +14,7 @@ This endpoint returns all the Folders nested under a Folder that has been shared
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -31,4 +33,3 @@ This endpoint returns all the Folders nested under a Folder that has been shared
 >     }
 > ]
 > ```
-

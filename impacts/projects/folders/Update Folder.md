@@ -1,5 +1,7 @@
 # Update Folder
 
+Updates a [[Project Folder|Project Folders]].
+
 ---
 
 # `PUT /api/v1/impact/folder/{folderId}`
@@ -16,7 +18,7 @@ The endpoint updates an existing Project Folder.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 🏛️ Original
 
@@ -36,7 +38,7 @@ The endpoint updates an existing Project Folder.
 
 > ```json
 > {
->     "id" : 591,
+>     "id": 591,
 >     "Title": "Updated Folder Title",
 >     "ParentId": 590
 > }
@@ -53,4 +55,3 @@ The endpoint updates an existing Project Folder.
 >     "parentId": 590
 > }
 > ```
-

@@ -1,5 +1,7 @@
 # Get Shared Folder
 
+Returns a single [[Project Folder|Project Folders]] shared with the authenticated user.
+
 ---
 
 # `GET /api/v1/impact/shared-folders/{folderId}`
@@ -12,11 +14,11 @@ This endpoint returns the details about a specific Project Folder that has been 
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/impact/folder/395`
+> `GET /api/v1/impact/shared-folders/395`
 
 #### 📥 Response
 
@@ -29,4 +31,3 @@ This endpoint returns the details about a specific Project Folder that has been 
 >     "parentId": null
 > }
 > ```
-

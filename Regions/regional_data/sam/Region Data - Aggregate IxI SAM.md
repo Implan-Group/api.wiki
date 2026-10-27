@@ -1,4 +1,6 @@
-# Region - Study Area Detail - Aggregate IxI SAM
+# Region Data - Aggregate IxI SAM
+
+Exports a Region's aggregate Industry-by-Industry SAM as a CSV file.
 
 ---
 
@@ -18,7 +20,7 @@ This endpoint provides a zipped CSV file containing a Region's Aggregate IxI SAM
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

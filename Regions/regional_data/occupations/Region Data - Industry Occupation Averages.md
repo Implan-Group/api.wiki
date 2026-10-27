@@ -1,4 +1,6 @@
-# Region Industry Occupations - Averages
+# Region Data - Industry Occupation Averages
+
+Exports the occupation averages of one Industry in a Region as a CSV file.
 
 ---
 
@@ -9,7 +11,7 @@
 | occupationAggregationLevel | str or int | The code or name of the `Aggregation Level`.     |
 | occupationDataYear         | int        | The `Data Year` to be used.                      |
 | industryCode               | int        | The `Industry Code` for the Industry.            |
-| occupationCodeFilter       | array      | A list of `Occupation Codes` used for filtering. |
+| occupationCodeFilter       | array[str]❔ | A list of `Occupation Codes` used for filtering. |
 
 ---
 
@@ -30,7 +32,7 @@ This endpoint provides a `csv` of industry occupation averages as found in IMPLA
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -38,10 +40,14 @@ This endpoint provides a `csv` of industry occupation averages as found in IMPLA
 
 > ```json
 > {
->   "occupationDataYear": 2023,
->   "occupationAggregationLevel": 3,
->   "industryCode": 1,
->   "occupationCodeFilter": ["11-1000", "37-2000", "51-1000"]
+>     "occupationDataYear": 2023,
+>     "occupationAggregationLevel": 3,
+>     "industryCode": 1,
+>     "occupationCodeFilter": [
+>         "11-1000",
+>         "37-2000",
+>         "51-1000"
+>     ]
 > }
 > ```
 

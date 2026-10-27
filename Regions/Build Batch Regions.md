@@ -1,6 +1,9 @@
-# Regions - Build Batch
+# Build Batch Regions
 
 This endpoint provides a way to build multiple [[Regions]] at once.
+
+> [!NOTE]
+> Each request here counts against the Region Models limit of 5 model builds a minute; reads do not count. A `429 Too Many Requests` means slow down. See [[Home]].
 
 > [!WARNING]
 > Only Regions that needed to be built will be returned from this endpoint; any existing Regions will not be returned.
@@ -16,7 +19,7 @@ This endpoint provides a way to build multiple [[Regions]] at once.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

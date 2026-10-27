@@ -1,4 +1,6 @@
-# Region Overview - Industries
+# Region Data - Overview Industries
+
+Exports an overview of a Region's Industries as a CSV file.
 
 ---
 
@@ -22,7 +24,7 @@ This endpoint provides a `csv` of data equivalent to the `Industries` table foun
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

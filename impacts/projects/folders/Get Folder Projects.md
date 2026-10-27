@@ -1,5 +1,7 @@
 # Get Folder Projects
 
+Returns the [[Projects]] in a [[Project Folder|Project Folders]].
+
 ---
 
 # `GET /api/v1/impact/folder/{folderId}/projects`
@@ -12,7 +14,7 @@ This endpoint returns a list of all [[Projects]] assigned to a particular Folder
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -30,6 +32,6 @@ This endpoint returns a list of all [[Projects]] assigned to a particular Folder
 >         "isMrio": false,
 >         "folderId": 534,
 >         "lastImpactRunId": null
->     },
+>     }
+> ]
 > ```
-

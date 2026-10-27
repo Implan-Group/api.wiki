@@ -1,4 +1,6 @@
-# Regional Data - Industrial
+# Region Data - Industrial
+
+These endpoints export a built Region's Industry data, and read and customize it.
 
 ---
 

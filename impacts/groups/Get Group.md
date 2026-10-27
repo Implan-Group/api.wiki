@@ -1,10 +1,12 @@
 # Get Group
 
+Returns a single [[Group|Groups]] from a [[Project|Projects]].
+
 ---
 
 # `GET /api/v1/impact/project/{projectId}/group/{groupId}`
 
-This endpoint retrieves an existing Group.
+This endpoint retrieves an existing Group. Read a single Group this way, rather than scanning the list, when you care about a Group's settings such as its scaling factors; the single-Group read is the authoritative one.
 
 | Parameter | Spec  | Type | Details                   |
 | --------- | ----- | ---- | ------------------------- |
@@ -13,7 +15,7 @@ This endpoint retrieves an existing Group.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

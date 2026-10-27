@@ -1,5 +1,7 @@
 # Get Nested Folders
 
+Returns the folders nested directly under a [[Project Folder|Project Folders]].
+
 ---
 
 # `GET /api/v1/impact/folder/{folderId}/folders`
@@ -12,7 +14,7 @@ This endpoint returns all the Folders nested under a Folder.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -31,4 +33,3 @@ This endpoint returns all the Folders nested under a Folder.
 >     }
 > ]
 > ```
-

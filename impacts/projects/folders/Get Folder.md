@@ -1,5 +1,7 @@
 # Get Folder
 
+Returns a single [[Project Folder|Project Folders]] by its identifier.
+
 ---
 
 # `GET /api/v1/impact/folder/{folderId}`
@@ -12,7 +14,7 @@ This endpoint returns the details about a specific Project Folder.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -29,4 +31,3 @@ This endpoint returns the details about a specific Project Folder.
 >     "parentId": null
 > }
 > ```
-

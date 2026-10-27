@@ -2,12 +2,13 @@
 
 IMPLAN models vary based on annual data sets. In order to provider the correct list of [[Regions]] and Industries, these API endpoints will provide available data sets.
 It is recommended to cache this data, as it does not change frequently.
-As new data becomes available, IMPLAN will update the `default` Data Set that is returned.
+As new data becomes available, IMPLAN will update the `default` Dataset that is returned.
+Dataset ids belong to one [[Aggregation Scheme|Aggregation Schemes]] and are not ordered by year, so read them per scheme with [[Dataset by Aggregation Scheme]].
 
 > [!NOTE]
 > The proper term is `Dataset` or `dataset`, _not_ `DataSet` nor `dataSet`.
 
---- 
+---
 
 ## 🖽 The Dataset Object
 

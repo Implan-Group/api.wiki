@@ -1,4 +1,6 @@
-# Region Institution Industry Demand
+# Region Data - Institution Industry Demand
+
+Exports a Region's institutional demand for Industries as a CSV file.
 
 ---
 
@@ -19,7 +21,7 @@ This endpoint provides a `csv` of institution industry demand data for a given i
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

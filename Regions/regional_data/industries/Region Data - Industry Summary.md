@@ -1,4 +1,6 @@
-# Study Area Data - Industry Summary
+# Region Data - Industry Summary
+
+Exports a Region's Study Area Data Industry summary as a CSV file.
 
 ---
 
@@ -18,7 +20,7 @@ This endpoint provides a `csv` of data equivalent to the `Region Industries Summ
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

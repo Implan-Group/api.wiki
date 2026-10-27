@@ -1,11 +1,12 @@
 # Get Event Specifications
 
+Returns the specification codes valid for an [[Event Type|Event Types]] in a particular [[Project|Projects]].
+
 ---
 
 # `GET /api/v1/impact/project/{projectId}/eventtype/{eventType}/specification`
 
-Use this endpoint to get [Event-Type](Event Types)-specific codes, such as Industry Codes for industry events (such as [[Events#Industry Output Event]]) or Commodity Codes for commodity events (such as [[Events#Commodity Output]]).
-
+Use this endpoint to get [[Event Type|Event Types]]-specific codes, such as Industry Codes for industry events (such as [[Events#Industry Output Event]]) or Commodity Codes for commodity events (such as [[Events#Commodity Output]]).
 
 | Parameter | Spec  | Type | Details                                      |
 | --------- | ----- | ---- | -------------------------------------------- |
@@ -14,7 +15,7 @@ Use this endpoint to get [Event-Type](Event Types)-specific codes, such as Indus
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -35,12 +36,13 @@ Use this endpoint to get [Event-Type](Event Types)-specific codes, such as Indus
 >     {
 >         "code": "3",
 >         "name": "3 - Vegetable and melon farming"
->     },
+>     }
+> ]
 > ```
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -61,5 +63,6 @@ Use this endpoint to get [Event-Type](Event Types)-specific codes, such as Indus
 >     {
 >         "code": "3003",
 >         "name": "3003 - Vegetables and melons"
->     },
+>     }
+> ]
 > ```

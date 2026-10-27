@@ -1,53 +1,54 @@
-# Title
+# Page Name
 
-Details / Description
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tincidunt, quam sed condimentum 
+What the endpoint does, and when to use it.
 
-#### 🔗Links
-- http://www.implan.com
+#### 🔗 Links
+- https://support.implan.com/hc/en-us/articles/0000000000
 
-> [!WARNING]
-> Notes / Cautions / Warnings
+> [!NOTE]
+> A page-level note, if one is needed.
 
 ---
 
-## 🖽 The XYZ Object
+## 🖽 The X Object
 
 | Property | Type | Details |
 | -------- | ---- | ------- |
-|          |      |         |
+| id       | int  | The X's identifier. |
 
 ---
 
-## 📋XYZ Options
+## 📋 X Options
 
 | Code | Name | Details |
 | ---- | ---- | ------- |
-|      |      |         |
+| 1    | Name | What this option means. |
 
 ---
 
-# `METHOD /api/v1/path-to-endpoint/{param}`
+# `POST /api/v1/path-to-endpoint/{param}`
 
-Further Details
+What this endpoint does, including the behaviors a caller needs: statuses beyond `200 OK`, polling, and limits.
 
-| Parameter | Spec | Type | Details |
-| --------- | ---- | ---- | ------- |
-|           |      |      |         |
+| Parameter | Spec  | Type | Details |
+| --------- | ----- | ---- | ------- |
+| param     | route | int  | The identifier of the thing being changed. |
+| body      | body  | json | An `X Object`. |
 
-> [!CAUTION]
-> Endpoint-specific Note/Caution/Warning
+> [!WARNING]
+> An endpoint-specific warning, if one is needed.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/auth/4`
+> `POST /api/v1/path-to-endpoint/147`
+
 > ```json
 > {
-> 	"id": 147,
+>     "name": "Example"
 > }
 > ```
 
@@ -55,11 +56,7 @@ Further Details
 
 > ```json
 > {
-> 	"id": 147,
-> 	"timestamp": "2024-08-13T11:19:00"
+>     "id": 147,
+>     "name": "Example"
 > }
 > ```
-
-
-
-#### 🏛️ Original

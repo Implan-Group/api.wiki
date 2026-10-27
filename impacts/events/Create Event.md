@@ -1,23 +1,28 @@
 # Create Event
 
+Adds an [[Event|Events]] to a [[Project|Projects]].
+
 ---
 
 # `POST /api/v1/impact/project/{projectId}/event`
 
 This endpoint adds a new Event to an existing Project.
-The response will be the full [Event](events)'s json.
+The response will be the full [[Event|Events]]'s json.
 
 | Parameter | Spec  | Type | Details                               |
 | --------- | ----- | ---- | ------------------------------------- |
-| projectId | route | guid | The [Project](projects)'s identifier. |
+| projectId | route | guid | The [[Project|Projects]]'s identifier. |
 | body      | body  | json | An `Event Object`.                    |
 
 > [!WARNING]
 > Do not specify an `id` in the Event's json, it will be automatically generated and returned.
 
+> [!NOTE]
+> Event titles must be unique and must not contain any of `& | ; % * ? ! = ' " ^ #`. The Event Types a Project accepts depend on its Aggregation Scheme; see [[Get Event Types]].
+
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -26,12 +31,14 @@ The response will be the full [Event](events)'s json.
 > ```json
 > {
 >     "ImpactEventType": "IndustryOutput",
->     "Title" : "Example Industry Output Event",
->     "Output" : 147000.13,
->     "Employment" : 20.25,
->     "EmployeeCompensation" : 50000.23,
->     "ProprietorIncome" : 3400.00,
->     "Tags": ["test"]
+>     "Title": "Example Industry Output Event",
+>     "Output": 147000.13,
+>     "Employment": 20.25,
+>     "EmployeeCompensation": 50000.23,
+>     "ProprietorIncome": 3400.0,
+>     "Tags": [
+>         "test"
+>     ]
 > }
 > ```
 

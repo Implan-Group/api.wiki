@@ -1,6 +1,8 @@
-# Environmental Impact - Global Warming Potential by Scope and Time Horizon
+# Results - Environmental Impact - Global Warming Potential by Scope and Time Horizon
 
-#### 🔗Links
+Exports an impact run's Global Warming Potential by scope and time horizon as a CSV file.
+
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/34326361603867-Environmental-Results
 
 > [!CAUTION]
@@ -17,21 +19,21 @@ This endpoint returns a `csv` report of Global Warming Potential by Scope and Ti
 | runId     | route | int  | The analysis run identifier.     |
 | body      | body  | json | A specification for the filters. |
 
-### 📋Filters
+### 📋 Filters
 
 | Property                     | Type              | Details                                                                                      |
 |------------------------------|-------------------|----------------------------------------------------------------------------------------------|
 | dollarYear                   | int❔             | The `Dollar Year` to filter by.                                                              |
-| environmentReleaseString     | str❔             |                                                                                              |
-| environmentName              | str❔             |                                                                                              |
-| environmentCategories        | array[str]        |                                                                                              |
-| industryCode                 | int❔             |                                                                                              |
-| regions                      | array[str]        |                                                                                              |
-| impacts                      | array[str or int] | An optional list of `Impact Types` to filter by.                                             |
-| groupNames                   | array[str]        |                                                                                              |
-| eventNames                   | array[str]        |                                                                                              |
-| eventTags                    | array[str]        |                                                                                              |
-| naicsAggregationSchemeId     | int❔             |                                                                                              |
+| environmentReleaseString     | str❔             | The environmental data release to report from, such as `2023`. |
+| environmentName              | str❔             | An optional filter on the report's environment name. |
+| environmentCategories        | array[str]        | An optional filter on the report's environmental categories. |
+| industryCode                 | int❔             | An optional Industry code to report on. It must be valid in the report's Aggregation Scheme. |
+| regions                      | array[str]        | An optional list of Regions to include. |
+| impacts                      | array[str or int] | An optional list of impact types to include: `Direct`, `Indirect`, and `Induced`. |
+| groupNames                   | array[str]        | An optional list of Group titles to include. |
+| eventNames                   | array[str]        | An optional list of Event titles to include. |
+| eventTags                    | array[str]        | An optional list of Event Tags to include. |
+| naicsAggregationSchemeId     | int❔             | An optional Aggregation Scheme to report in, in place of the Project's own. Left unset, the Project's scheme is used. |
 | environmentalDataSpecificity | str               | The environmental data specificity (`National` or `Subnational`). `National` is the default. |
 
 See the comment on the Region Data - Environmental page for more regarding Environmental Data Specificity.
@@ -39,7 +41,7 @@ See the comment on the Region Data - Environmental page for more regarding Envir
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -47,9 +49,9 @@ See the comment on the Region Data - Environmental page for more regarding Envir
 
 > ```json
 > {
->   "dollarYear": 2019,
->   "environmentReleaseString": "2023",
->   "environmentalDataSpecificity": "National"
+>     "dollarYear": 2019,
+>     "environmentReleaseString": "2023",
+>     "environmentalDataSpecificity": "National"
 > }
 > ```
 

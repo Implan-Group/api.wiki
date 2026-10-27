@@ -1,6 +1,8 @@
 # Groups
 
-#### 🔗Links
+A Group places [[Events]] in a [[Region|Regions]] and a Dollar Year within a [[Project|Projects]].
+
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/360042981553-Groups
 
 > [!WARNING]
@@ -10,7 +12,7 @@
 
 ---
 
-## The Group Object
+## 🖽 The Group Object
 
 | Property      | Type    | Details                                                      |
 | ------------- | ------- | ------------------------------------------------------------ |
@@ -21,14 +23,14 @@
 | userModelId   | int❔   | The `UserModelId` for the group's Region.                    |
 | modelId       | int❔   | The `ModelId` for the group's Region.                        |
 | title         | str     | A title/description for the group.                           |
-| dollarYear    | int❔   | The `Dollar Year` for the group.                             |
+| dollarYear    | int     | Required. The `Dollar Year` for the group. There is no default: a Group saved without one produces an impact run that never attaches, and its status stays `404`. |
 | scalingFactor | float❔ | The `Scaling Factor` for the group. (defaults to 1.0 = 100%) |
 | datasetId     | int❔   | The `Dataset` for the group.                                 |
-| groupEvents   | array   | A list of `Group Event` objects.                             |
+| groupEvents   | array[Group Event] | A list of `Group Event` objects.                             |
 
 ---
 
-## The Group Event Object
+## 🖽 The Group Event Object
 
 | Property      | Type    | Details                                                      |
 | ------------- | ------- | ------------------------------------------------------------ |

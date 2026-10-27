@@ -3,9 +3,9 @@
 This endpoint returns all Child Regions (sub-regions under the [[Regions - Top Level]]) that are available for a given [[Aggregation Schemes]] and [[Datasets]].
 
 > [!NOTE]
-> There is an optional [[Get Region Types]] filter that can limit the returned Region Types. 
+> There is an optional [[Get Region Types]] filter that can limit the returned Region Types.
 > This applies to the returned child regions, not a specified top-level region.
-> _e.g. If a State's HashId is provided and `regionType=zipcode` is specified, what is returned will be all the zip Regions that belong to that State._
+> _e.g. If a State's HashId is provided and `regionTypeFilter=zipcode` is specified, what is returned will be all the zip Regions that belong to that State._
 
 ---
 
@@ -15,11 +15,11 @@ This endpoint returns all Child Regions (sub-regions under the [[Regions - Top L
 | ------------------- | ----- | ---- | -------------------------------------------------------------- |
 | aggregationSchemeId | route | int  | The [[Aggregation Schemes]] to filter by.                      |
 | datasetId           | route | int  | The [[Datasets]] to filter by.                                 |
-| regionType          | query | str❔ | An optional filter to limit the [[Get Region Types]] returned. |
+| regionTypeFilter    | query | str❔ | An optional filter to limit the [[Get Region Types]] returned. |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 This retrieves a list of all MSAs in the US for Agg Scheme 1, Dataset 119.
 
@@ -52,7 +52,8 @@ This retrieves a list of all MSAs in the US for Agg Scheme 1, Dataset 119.
 >         "regionTypeDescription": "MSA",
 >         "geoId": null,
 >         "isMrioAllowed": true
->     },
+>     }
+> ]
 > ```
 
 ---
@@ -64,11 +65,11 @@ This retrieves a list of all MSAs in the US for Agg Scheme 1, Dataset 119.
 | aggregationSchemeId | route | int  | The [[Aggregation Schemes]] to filter by.                                  |
 | datasetId           | route | int  | The [[Datasets]] to filter by.                                             |
 | regionId            | route | str  | The [[Regions#regional-identifiers]] of the Region to get the children of. |
-| regionType          | query | str❔ | An optional filter to limit the [[Get Region Types]] returned.             |
+| regionTypeFilter    | query | str❔ | An optional filter to limit the [[Get Region Types]] returned.             |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 This retrieves a list of all counties (`regionTypeFilter`) in Oregon (`yDxXX13pxJ` is the HashId for Oregon in Agg Scheme 1, Dataset 119).
 
@@ -101,5 +102,6 @@ This retrieves a list of all counties (`regionTypeFilter`) in Oregon (`yDxXX13px
 >         "regionTypeDescription": "County",
 >         "geoId": "41023",
 >         "isMrioAllowed": true
->     },
+>     }
+> ]
 > ```

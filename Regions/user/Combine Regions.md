@@ -1,6 +1,14 @@
-# Regions - Combine
+# Combine Regions
 
 This endpoint allows for the creation of custom [[Regions]] by combining existing regions.
+
+- Combine at least two Regions, all from the same Dataset. No Region may sit inside another in the same request: a state and one of its counties cannot be combined.
+- The `description` names the combined Region in your account. It must not contain any of `& | ; % * ? ! = ' " ^ #`.
+- Sending a `description` you already have is safe. With the same Regions, in any order, the API returns the Region it already built, at whatever status it has reached, and builds nothing. With different Regions it answers `422` with a detail saying "You already have a model named '...'. Choose another name."
+- The new Region comes back with a `modelBuildStatus` of `New`. Poll [[Get User Region]] until it is `Complete` before using it; `Error` is terminal. A request with the same name and Regions returns a failed Region again, so delete it in IMPLAN Cloud before building it again.
+
+> [!NOTE]
+> Each request here counts against the Region Models limit of 5 model builds a minute; reads do not count. A `429 Too Many Requests` means slow down. See [[Home]].
 
 ---
 
@@ -26,52 +34,50 @@ This endpoint allows for the creation of custom [[Regions]] by combining existin
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `POST /api/v1/region/build/batch/combined/1`
+> `POST /api/v1/region/build/combined/1`
 
 > ```json
-> [
->     {
->         "description": "Batch Example",
->         "urids": [
->             1012134,
->             1012675
->         ]
->     }
-> ]
+> {
+>     "description": "Combined Example",
+>     "urids": [
+>         1012134,
+>         1012675
+>     ]
+> }
 > ```
 
 #### 📥 Response
 
-```json
-[
-    {
-        "hashId": "VBB1oBpjmV",
-        "urid": null,
-        "userModelId": 176907,
-        "description": "Batch Example",
-        "modelId": 297812,
-        "modelBuildStatus": "New",
-        "employment": 3128947.4409169536,
-        "output": 511251288284.0769,
-        "valueAdded": 263919560401.47504,
-        "aggregationSchemeId": 1,
-        "datasetId": 49,
-        "datasetDescription": "2017",
-        "fipsCode": "45",
-        "provinceCode": null,
-        "m49Code": null,
-        "regionType": "State",
-        "hasAccessibleChildren": false,
-        "regionTypeDescription": "State",
-        "geoId": "45",
-        "isMrioAllowed": true
-    }
-]
-```
+> ```json
+> [
+>     {
+>         "hashId": "VBB1oBpjmV",
+>         "urid": null,
+>         "userModelId": 176907,
+>         "description": "Combined Example",
+>         "modelId": 297812,
+>         "modelBuildStatus": "New",
+>         "employment": 3128947.4409169536,
+>         "output": 511251288284.0769,
+>         "valueAdded": 263919560401.47504,
+>         "aggregationSchemeId": 1,
+>         "datasetId": 49,
+>         "datasetDescription": "2017",
+>         "fipsCode": "45",
+>         "provinceCode": null,
+>         "m49Code": null,
+>         "regionType": "State",
+>         "hasAccessibleChildren": false,
+>         "regionTypeDescription": "State",
+>         "geoId": "45",
+>         "isMrioAllowed": true
+>     }
+> ]
+> ```
 
 ---
 
@@ -93,7 +99,7 @@ If you would like to specify the Regions to be combined with a `csv` file, you c
 | Parameter           | Spec  | Type | Details                                                                       |
 | ------------------- | ----- | ---- | ----------------------------------------------------------------------------- |
 | aggregationSchemeId | route | int  | The [[Aggregation Schemes]]\| the new Region will belong to |
-| body                | body  | form | A csv specifying the regions to combine (see below).                          |
+| csvFile             | form  | file | A CSV file of the Regions to combine (see below), sent as `multipart/form-data` in a field named `csvFile`. |
 
 Please do not include a header row, just the data for the Regions to be combined:
 ```csv
@@ -101,19 +107,19 @@ description, hashid_1, hashid_2
 description, urid_1, hashid_1, urid_2
 ```
 
-Each row is the definition for a combined region. The first column is the combined Region's description, the second and subsequent columns (as many as needed) should be filled in with the [[Glossary#HashId|Hash Ids]] and/or [[Glossary#URID|Urids]] that are to be combined in that region.
+Each row is the definition for a combined region. The first column is the combined Region's description, the second and subsequent columns (as many as needed) should be filled in with the [[HashIds|Regions]] and/or [[Urids|Regions]] that are to be combined in that region.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
 > `POST /api/v1/region/build/batch/combined/1/csv`
-> 
+>
 > ```csv
-> combined CSV int3,1685191,5Oad9nJPbZ
-> combined CSV int4,1685676,W1aQJy8pbj
+> Combined CSV Example 1,1685191,5Oad9nJPbZ
+> Combined CSV Example 2,1685676,W1aQJy8pbj
 > ```
 
 #### 📥 Response

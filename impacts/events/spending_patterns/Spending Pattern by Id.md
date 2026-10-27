@@ -1,5 +1,7 @@
 # Spending Pattern by Id
 
+Returns a Spending Pattern's detail and its Commodities.
+
 ---
 
 # `GET /api/v1/impact/spending-patterns/{aggregationSchemeId}/{spendingPatternType}/{specificationCode}`
@@ -19,7 +21,7 @@ This endpoint returns the details and commodities for a Spending Pattern.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -59,6 +61,7 @@ This endpoint returns the details and commodities for a Spending Pattern.
 >             "commodityDescription": "All other crops",
 >             "userSpendingPatternId": null,
 >             "isNew": false
->         },
+>         }
+>     ]
+> }
 > ```
-

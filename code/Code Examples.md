@@ -10,7 +10,7 @@ There are example workflows and code samples available for the Impact API, in th
 
 Each README covers what to install, how to configure your credentials, how to run each workflow, and what you should see.
 
-#### 🔗Links
+#### 🔗 Links
 - https://github.com/Implan-Group/api/tree/main/sampleCode
 
 ---

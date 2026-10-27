@@ -1,23 +1,25 @@
 # Update Group
 
+Updates a [[Group|Groups]] in a [[Project|Projects]].
+
 > [!NOTE]
-> You can change any detail in a [[Groups#The Group Object]].
+> You can change any detail in a [[Groups#🖽 The Group Object]].
 
 ---
 
 # `PUT /api/v1/impact/project/{projectId}/group/{groupId}`
 
-This endpoint modifies an existing [Group](groups).
+This endpoint modifies an existing [[Group|Groups]].
 
 | Parameter | Spec  | Type | Details                     |
 | --------- | ----- | ---- | --------------------------- |
 | projectId | route | guid | The Project's identifier.   |
-| eventId   | route | guid | The Event's identifier.     |
+| groupId   | route | guid | The Group's identifier.     |
 | body      | body  | str  | The updated `Group Object`. |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 🏛️ Original
 
@@ -44,7 +46,7 @@ This endpoint modifies an existing [Group](groups).
 
 #### 📤 Request
 
-> `PUT /api/v1/impact/project/03be9dc4-bad7-4d9c-92f9-184c4388ad56/group/a13f41d7-6d6f-4a99-94e7-aa38dc6d224b`
+> `PUT /api/v1/impact/project/03be9dc4-bad7-4d9c-92f9-184c4388ad56/group/1d81eeec-1ace-4fbc-a90f-1189e32e6061`
 
 > ```json
 > {

@@ -1,4 +1,6 @@
-# Region Occupations - Summary
+# Region Data - Occupation Summary
+
+Exports a Region's Occupation Summary as a CSV file.
 
 ---
 
@@ -28,7 +30,7 @@ This endpoint provides a `csv` of occupation summary as found in IMPLAN Cloud un
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -36,8 +38,8 @@ This endpoint provides a `csv` of occupation summary as found in IMPLAN Cloud un
 
 > ```json
 > {
->   "occupationDataYear": 2023,
->   "occupationAggregationLevel": 3
+>     "occupationDataYear": 2023,
+>     "occupationAggregationLevel": 3
 > }
 > ```
 

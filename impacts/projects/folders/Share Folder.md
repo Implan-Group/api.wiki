@@ -1,5 +1,7 @@
 # Share Folder
 
+Shares a [[Project Folder|Project Folders]] with other users.
+
 ---
 
 # `PUT /api/v1/impact/folder/{folderId}/share`
@@ -10,11 +12,11 @@ The response will simply be a `200 OK` if the share completes.
 | Parameter | Spec  | Type  | Details                                              |
 | --------- | ----- | ----- | ---------------------------------------------------- |
 | folderId  | route | int   | The id of the folder to share.                       |
-| body      | body  | array | An list of email addresses to share the Folder with. |
+| body      | body  | array[str] | A list of email addresses to share the Folder with. |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -22,8 +24,8 @@ The response will simply be a `200 OK` if the share completes.
 
 > ```json
 > [
-> 	"foo@example.com",
-> 	"bar@example.com"
+>     "foo@example.com",
+>     "bar@example.com"
 > ]
 > ```
 

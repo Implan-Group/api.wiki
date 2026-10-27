@@ -1,4 +1,6 @@
-# Region Multipliers - Summary
+# Region Data - Multiplier Summary
+
+Exports a Region's summary multipliers as a CSV file.
 
 ---
 
@@ -16,7 +18,7 @@ This endpoint provides a `csv` of summary multipliers of an effect type and indu
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

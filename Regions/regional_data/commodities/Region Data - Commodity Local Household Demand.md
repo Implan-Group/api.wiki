@@ -1,4 +1,6 @@
-# Region Commodities - Local Household Demand
+# Region Data - Commodity Local Household Demand
+
+Exports a Region's household demand for locally produced Commodities as a CSV file.
 
 ---
 
@@ -15,7 +17,7 @@ This endpoint provides a `csv` of commodity summary data as found in IMPLAN Clou
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

@@ -1,4 +1,6 @@
-# Region Core Competencies - Region Summary
+# Region Data - Core Competencies - Region Summary
+
+Exports a Region's occupation core competencies, summarized for the Region, as a ZIP of CSV files.
 
 ---
 
@@ -36,7 +38,7 @@ The response will be a `zip` file containing 6 `csvs`:
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -44,8 +46,8 @@ The response will be a `zip` file containing 6 `csvs`:
 
 > ```json
 > {
->   "occupationAggregationLevel": 3,
->   "occupationDataYear": 2023
+>     "occupationAggregationLevel": 3,
+>     "occupationDataYear": 2023
 > }
 > ```
 

@@ -1,6 +1,8 @@
 # Deflators
 
-#### 🔗Links
+Returns the deflator factors that convert results between Dollar Years.
+
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/29667978712859-Deflators
 
 ---
@@ -9,23 +11,23 @@
 
 | Property    | Type  | Details |
 | ----------- | ----- | ------- |
-| dollaryYear | int   |         |
-| code        | int   |         |
-| value       | float |         |
-| description | str   |         |
+| dollar_year | int   | The Dollar Year the deflator factor applies to. |
+| code        | int   | The industry or commodity code the factor applies to (its meaning follows the requested deflator type). |
+| value       | float | The deflator factor to multiply values by. |
+| description | str   | The name of the Industry or Commodity that `code` identifies. |
 
 ---
 
-## 📋Deflator Types
+## 📋 Deflator Types
 
 | Code | Name             | Details |
 | ---- | ---------------- | ------- |
-| 1    | Industry         |         |
-| 2    | Commodity        |         |
-| 4    | OtherInstitution |         |
-| 7    | Household        |         |
-| 8    | TradeInstitution |         |
-| 9    | ValueAddedFactor |         |
+| 1    | Industry         | Deflators for Industries, by Industry code. |
+| 2    | Commodity        | Deflators for Commodities, by Commodity code. |
+| 4    | OtherInstitution | Deflators for other institutions. |
+| 7    | Household        | Deflators for households. |
+| 8    | TradeInstitution | Deflators for trade institutions. |
+| 9    | ValueAddedFactor | Deflators for value added factors. |
 
 ---
 
@@ -41,7 +43,7 @@ This endpoint provides a list of possible Dollar Year Deflators that can be appl
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -62,5 +64,6 @@ This endpoint provides a list of possible Dollar Year Deflators that can be appl
 >         "code": 2,
 >         "value": 0.749072436159115,
 >         "description": "Grain farming"
->     },
+>     }
+> ]
 > ```

@@ -1,5 +1,7 @@
 # Share Project
 
+Shares a [[Project|Projects]] with other users.
+
 ---
 
 # `PUT /api/v1/impact/project/{projectId}/share`
@@ -14,7 +16,7 @@ The response will simply be a `200 OK` if the share completes.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -22,8 +24,8 @@ The response will simply be a `200 OK` if the share completes.
 
 > ```json
 > [
-> 	"foo@example.com",
-> 	"bar@example.com"
+>     "foo@example.com",
+>     "bar@example.com"
 > ]
 > ```
 

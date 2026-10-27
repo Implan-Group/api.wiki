@@ -1,4 +1,6 @@
-# Region Occupations - Averages
+# Region Data - Occupation Averages
+
+Exports a Region's Occupation Averages as a CSV file.
 
 ---
 
@@ -28,7 +30,7 @@ This endpoint provides a `csv` of occupation averages as found in IMPLAN Cloud u
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -36,8 +38,8 @@ This endpoint provides a `csv` of occupation averages as found in IMPLAN Cloud u
 
 > ```json
 > {
->   "occupationDataYear": 2023,
->   "occupationAggregationLevel": 3
+>     "occupationDataYear": 2023,
+>     "occupationAggregationLevel": 3
 > }
 > ```
 

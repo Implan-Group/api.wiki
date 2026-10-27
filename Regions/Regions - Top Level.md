@@ -1,5 +1,7 @@
 # Regions - Top Level
 
+Returns the top-level [[Region|Regions]] for an [[Aggregation Scheme|Aggregation Schemes]] and [[Dataset|Datasets]].
+
 ---
 
 # `GET /api/v1/region/{aggregationSchemeId}/{datasetId}`
@@ -13,7 +15,7 @@ This endpoint returns all of the top-level (largest grouping geographically) Reg
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

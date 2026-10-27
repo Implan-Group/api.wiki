@@ -1,21 +1,22 @@
-# 📤 API Requests
+# Requests
+
+What every request to the Impact API must include, and the kinds of parameters endpoints take.
 
 > [!WARNING]
 > **Requirements** -- all requests to `api.implan.com` must meet the following criteria or they will be rejected:
 > - Use the [HTTPS](https://en.wikipedia.org/wiki/HTTPS) endpoint at https://api.implan.com
 > - Have any text encoded in `utf-8`
 > - Headers
-> 	- `Authentication`
-> 		- Must be a valid [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token) token from [[Authentication]] in the form `Bearer {token}`
+> 	- `Authorization`
+> 		- Must be a valid [JWT](https://en.wikipedia.org/wiki/JSON_Web_Token) token from [[Authentication]] in the form `Bearer {token}`. The token the API returns already starts with `Bearer `, so send it as received.
 > 	- `User-Agent`
 > 		- Must be a valid [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent) from a browser _or_ an identifier for your script/application.
 > 	- `Content-Type`
-> 		- Must be `application/json`
-
+> 		- Must be `application/json` for a request with a JSON body. The Event Template upload in [[Import Events]] is `multipart/form-data` instead.
 
 > [!NOTE]
 > All request routes are **case-sensitive**!
-> This means that `/aggregation-schemes/` and `/aggregation-Schemes/` are not the same.
+> This means that `/api/v1/aggregationSchemes` works and `/api/v1/aggregationschemes` answers `404 Not Found`.
 
 ---
 
@@ -32,8 +33,9 @@ Any Request parameters will be specified under the endpoint in a table:
 	- Whether `camelCase` or `PascalCase`, the parameter is expected to be declared exactly.
 - **spec**
 	- Where this parameter is specified:
-		- `route` - The Parameter is part of the route, such as `/api/v1/regions/{aggScheme}`.
-		- `query` - The Parameter is a Query Parameter and is specified that way, such as /api/v1/regions?urid=123123123`.
+		- `route` - The Parameter is part of the route, such as `{aggregationSchemeId}` in `/api/v1/region/{aggregationSchemeId}/{datasetId}/user`.
+		- `query` - The Parameter is a Query Parameter and is specified that way, such as `/api/v1/region/{aggregationSchemeId}/{datasetId}/children?regionTypeFilter=County`.
+		- A query Parameter that takes a list repeats once per value, such as `regions=A&regions=B`, rather than joining the values with commas.
 		- `header` - The Parameter is passed as part of the Request Headers.
 		- `body` - The data should be turned into `json` and passed in the body.
 		- `form` - The data should be passed in as Form Data with a `Content-Type` of `application/x-www-form-urlencoded` or `multipart/form-data`.
@@ -50,14 +52,14 @@ Any Request parameters will be specified under the endpoint in a table:
 			- _e.g.:_ "b91b0025-7bb1-4046-a968-4c73190f23ea", "B980255B-6FA1-48DE-9172-11214EB9FEA7"
 		- `bool`: A boolean value of `true` or `false`
 		- `null`: Indicates the absence of a value
-			- `null` is not zero!  
+			- `null` is not zero!\
 			![0 vs Null](images/0vsNull.png)
 		- `date`: The data is a date and/or time value encoded as a `str`.
 			- _e.g._ `"2025-08-12"` or `"2025-08-12T14:19:51"`
 		- `array`: The data is an array or list of other values.
 			- These might be simple values, like an array of ints: `[1, 4, 7, 13]`
 			- Or they might be more complex structures that have their own definitions.
-	- If a value is optional (not required to be specified), the `type` will also be annotated with a question mark (❔). 
+	- If a value is optional (not required to be specified), the `type` will also be annotated with a question mark (❔).
 		- These values have defaults specified internally.
 		- To specify that the default should be used, pass `null`.
 		- _e.g.:_ A Parameter marked as int❔ could have a value of `147`, `0`, or `null`.

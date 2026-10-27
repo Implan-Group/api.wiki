@@ -1,5 +1,7 @@
 # Delete Project
 
+Deletes a [[Project|Projects]].
+
 ---
 
 # `DELETE /api/v1/impact/project/{projectId}`
@@ -13,7 +15,7 @@ The response will simply be a `200 OK` if the Project is deleted.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

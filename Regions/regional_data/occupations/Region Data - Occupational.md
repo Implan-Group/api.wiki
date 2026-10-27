@@ -1,8 +1,8 @@
-# Regional Data - Occupational
+# Region Data - Occupational
 
 All of these endpoints retrieve Occupational information about a particular IMPLAN Region.
 
-#### 🔗Links
+#### 🔗 Links
 - [support.implan.com](https://support.implan.com/hc/en-us/articles/360052254333-Occupation-Data#h_01H968S3AYPCZRAW3VXAE2D05T)
 - [IMPLAN - Occupation Data](https://support.implan.com/hc/en-us/articles/360052254333-Occupation-Data)
 - [IMPLAN - Occupation and Core Competencies](https://support.implan.com/hc/en-us/articles/360051197853-Occupation-and-Core-Competency-Data)
@@ -12,12 +12,12 @@ All of these endpoints retrieve Occupational information about a particular IMPL
 
 ---
 
-## 📋Occupation Codes (OCC)
+## 📋 Occupation Codes (OCC)
 - [Bureau of Labor Statistics - Occupations and Occupation Codes](https://www.bls.gov/oes/2023/may/oes_stru.htm)
 
 ---
 
-## 📋Occupation Aggregation Type / Level
+## 📋 Occupation Aggregation Type / Level
 
 | Code | Name   | Details         |
 | ---- | ------ | --------------- |

@@ -1,4 +1,6 @@
-# Region by Id
+# Get Region by Id
+
+Returns a single [[Region|Regions]] for an [[Aggregation Scheme|Aggregation Schemes]] and [[Dataset|Datasets]].
 
 ---
 
@@ -14,7 +16,7 @@ This endpoint retrieves a Region by one of its identifiers.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -46,4 +48,3 @@ This endpoint retrieves a Region by one of its identifiers.
 >     "isMrioAllowed": true
 > }
 > ```
-

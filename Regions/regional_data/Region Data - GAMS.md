@@ -1,4 +1,4 @@
-# Regional Data - General Algebraic Modeling System (GAMS)
+# Region Data - GAMS
 
 These endpoints provide the [GAMS](https://www.gams.com/) data for a particular Region.
 
@@ -39,7 +39,7 @@ This endpoint provides a single `.gms` file for use with GAMS systems.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

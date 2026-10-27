@@ -1,5 +1,7 @@
 # Get Project
 
+Returns a [[Project|Projects]] by its identifier.
+
 ---
 
 # `GET /api/v1/impact/project/{projectId}`
@@ -12,7 +14,7 @@ This endpoint retrieves the specification for an existing Project.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

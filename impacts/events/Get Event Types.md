@@ -1,13 +1,14 @@
 # Get Event Types
 
+Returns the [[Event Types]] a particular [[Project|Projects]] accepts.
+
 - [[Event Types]]
 
 ---
 
 # `GET /api/v1/impact/project/{projectId}/eventtype`
 
-This endpoint retrieves all the valid [[Event Types]] that can be used with a specific Project.
-
+This endpoint retrieves all the valid [[Event Types]] that can be used with a specific Project. The answer depends on the Project's Aggregation Scheme, so ask rather than assume.
 
 | Parameter | Spec  | Type | Details           |
 | --------- | ----- | ---- | ----------------- |
@@ -15,7 +16,7 @@ This endpoint retrieves all the valid [[Event Types]] that can be used with a sp
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

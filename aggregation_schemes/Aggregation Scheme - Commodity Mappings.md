@@ -10,10 +10,10 @@ For custom [[Aggregation Schemes]], returns the mappings of customized commoditi
 | :----------------- | :--- | :-------------------------------------- |
 | displayCode        | str  | A display code for the custom Industry. |
 | displayDescription | str  | A description for the custom Industry.  |
-| codeFrom           | int  |                                         |
-| codeTo             | int  |                                         |
-| commodityIdFrom    | int  |                                         |
-| commodityIdTo      | int  |                                         |
+| codeFrom           | int  | The first base IMPLAN commodity code in the mapped range. |
+| codeTo             | int  | The last base IMPLAN commodity code in the mapped range. |
+| commodityIdFrom    | int  | The first base IMPLAN commodity identifier in the mapped range. |
+| commodityIdTo      | int  | The last base IMPLAN commodity identifier in the mapped range. |
 
 ---
 
@@ -25,7 +25,7 @@ For custom [[Aggregation Schemes]], returns the mappings of customized commoditi
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -42,6 +42,6 @@ For custom [[Aggregation Schemes]], returns the mappings of customized commoditi
 >         "codeTo": 3001,
 >         "commodityIdFrom": 1692,
 >         "commodityIdTo": 1692
->     },
+>     }
 > ]
 > ```

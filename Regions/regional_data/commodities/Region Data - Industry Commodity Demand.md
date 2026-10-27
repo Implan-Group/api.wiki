@@ -1,4 +1,6 @@
-# Region Commodities - Industry Demand
+# Region Data - Industry Commodity Demand
+
+Exports the Commodity demand of one Industry in a Region as a CSV file.
 
 ---
 
@@ -16,7 +18,7 @@ This endpoint provides a `csv` of per-industry total commodity demand as found i
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

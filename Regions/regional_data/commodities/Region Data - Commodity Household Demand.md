@@ -1,4 +1,6 @@
-# Region Commodities - Household Demand
+# Region Data - Commodity Household Demand
+
+Exports a Region's household demand for Commodities as a CSV file.
 
 ---
 
@@ -15,7 +17,7 @@ This endpoint provides a `csv` of per-household total commodity demand as found 
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

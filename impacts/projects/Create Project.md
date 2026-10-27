@@ -1,5 +1,7 @@
 # Create Project
 
+Creates a new [[Project|Projects]].
+
 > [!WARNING]
 > Do not specify an `id` in the Project Json, it will be automatically generated and returned.
 
@@ -7,15 +9,15 @@
 
 # `POST /api/v1/impact/project`
 
-This endpoint creates a new Project.
+This endpoint creates a new Project. Project titles must be unique among your Projects and must not contain any of `& | ; % * ? ! = ' " ^ #`. A Project's Aggregation Scheme and Household Set are fixed once it is created.
 
 | Parameter | Spec | Type | Details                                                    |
 | --------- | ---- | ---- | ---------------------------------------------------------- |
-| body      | body | json | The [Project](projects) specification for the new Project. |
+| body      | body | json | The [[Project|Projects]] specification for the new Project. |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -34,7 +36,6 @@ This endpoint creates a new Project.
 
 > ```json
 > {
-> 	// This is only example data
 >     "id": "496256c2-a089-4d42-a1a1-cafe73a43216",
 >     "title": "Example Project API",
 >     "aggregationSchemeId": 14,

@@ -3,7 +3,6 @@
 These endpoints allow for the creation and management of Folders for organizing [[Projects]].
 The `Folder Id` used here can be used with the [[Create Project]] and [[Update Project]] endpoints to assign Projects to Folders.
 
-
 ## Specification
 
 | Property | Type   | Details                                                        |

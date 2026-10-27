@@ -2,7 +2,7 @@
 
 Retrieves the Industry Margins for a specified [[Aggregation Schemes]] and [[Datasets]].
 
-#### 🔗Links
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/115009506007-Margins
 
 ---
@@ -19,7 +19,7 @@ Retrieves the Industry Margins for a specified [[Aggregation Schemes]] and [[Dat
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

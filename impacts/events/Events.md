@@ -1,6 +1,8 @@
 # Events
 
-#### 🔗Links
+Events describe the economic activity a [[Project|Projects]] analyzes. Each Event has a [[Type|Event Types]], and the object it takes depends on that type.
+
+#### 🔗 Links
 - [[Event Types]]
 - https://support.implan.com/hc/en-us/articles/115009668408-Event
 - https://support.implan.com/hc/en-us/articles/360019638713-Explaining-Event-Types
@@ -13,9 +15,9 @@
 | --------------- | ------- | ------------------------------------------ |
 | id              | guid    | The Event's unique Identifier.             |
 | projectId       | guid    | The Event's Project's Identifier.          |
-| impactEventType | str     | The Event's [Type](Event%20Types.md).            |
+| impactEventType | str     | The Event's [[Type|Event Types]].            |
 | title           | str     | The name of the Event.                     |
-| tags            | array❔ | A list of tags associated with this Event. |
+| tags            | array[str]❔ | A list of tags associated with this Event. |
 
 > [!NOTE]
 > All Event Objects have these properties in common.
@@ -28,14 +30,14 @@
 
 | Property             | Type    | Details                                              |
 | -------------------- | ------- | ---------------------------------------------------- |
-| output               | float❔ |                                                      |
-| employment           | float❔ |                                                      |
-| employeeCompensation | float❔ |                                                      |
-| proprietorIncome     | float❔ |                                                      |
+| output               | float❔ | The change in the Industry's Output (the total value of production/sales), in the group's dollar year. |
+| employment           | float❔ | The change in the Industry's Employment (annual-average jobs, including full-time, part-time, and seasonal). |
+| employeeCompensation | float❔ | The change in the Industry's Employee Compensation (wages, salaries, and benefits of wage-and-salary workers). |
+| proprietorIncome     | float❔ | The change in the Industry's Proprietor Income (income of self-employed workers). |
 | industryCode         | int     | The `Industry Code` for the Industry being effected. |
-| marginType           | str❔   | One of `ProducerPrice` or `PurchaserPrice`.          |
-| percentage           | float❔ |                                                      |
-| datasetId            | int❔   |                                                      |
+| marginType           | str❔   | One of `ProducerPrice` or `PurchaserPrice`. Only retail and wholesale industries can be margined; `PurchaserPrice` on any other industry is reverted to `ProducerPrice` before the impact runs. |
+| percentage           | float❔ | The local purchase / margin percentage to apply, from 0 to 1. |
+| datasetId            | int❔   | The Dataset used to resolve margins when a purchaser-price value is supplied. |
 
 ---
 
@@ -45,10 +47,10 @@
 
 | Property             | Type    | Details                                              |
 | -------------------- | ------- | ---------------------------------------------------- |
-| output               | float❔ |                                                      |
-| employment           | float❔ |                                                      |
-| employeeCompensation | float❔ |                                                      |
-| proprietorIncome     | float❔ |                                                      |
+| output               | float❔ | The change in the Industry's Output (the total value of production/sales), in the group's dollar year. |
+| employment           | float❔ | The change in the Industry's Employment (annual-average jobs, including full-time, part-time, and seasonal). |
+| employeeCompensation | float❔ | The change in the Industry's Employee Compensation (wages, salaries, and benefits of wage-and-salary workers). |
+| proprietorIncome     | float❔ | The change in the Industry's Proprietor Income (income of self-employed workers). |
 | industryCode         | int     | The `Industry Code` for the Industry being effected. |
 
 ---
@@ -59,10 +61,10 @@
 
 | Property             | Type    | Details                                              |
 | -------------------- | ------- | ---------------------------------------------------- |
-| output               | float❔ |                                                      |
-| employment           | float❔ |                                                      |
-| employeeCompensation | float❔ |                                                      |
-| proprietorIncome     | float❔ |                                                      |
+| output               | float❔ | The change in the Industry's Output (the total value of production/sales), in the group's dollar year. |
+| employment           | float❔ | The change in the Industry's Employment (annual-average jobs, including full-time, part-time, and seasonal). |
+| employeeCompensation | float❔ | The change in the Industry's Employee Compensation (wages, salaries, and benefits of wage-and-salary workers). |
+| proprietorIncome     | float❔ | The change in the Industry's Proprietor Income (income of self-employed workers). |
 | industryCode         | int     | The `Industry Code` for the Industry being effected. |
 
 ---
@@ -73,10 +75,10 @@
 
 | Property             | Type    | Details                                              |
 | -------------------- | ------- | ---------------------------------------------------- |
-| output               | float❔ |                                                      |
-| employment           | float❔ |                                                      |
-| employeeCompensation | float❔ |                                                      |
-| proprietorIncome     | float❔ |                                                      |
+| output               | float❔ | The change in the Industry's Output (the total value of production/sales), in the group's dollar year. |
+| employment           | float❔ | The change in the Industry's Employment (annual-average jobs, including full-time, part-time, and seasonal). |
+| employeeCompensation | float❔ | The change in the Industry's Employee Compensation (wages, salaries, and benefits of wage-and-salary workers). |
+| proprietorIncome     | float❔ | The change in the Industry's Proprietor Income (income of self-employed workers). |
 | industryCode         | int     | The `Industry Code` for the Industry being effected. |
 
 ---
@@ -88,7 +90,7 @@
 
 | Property        | Type    | Details     |
 | --------------- | ------- | ----------- |
-| value           | float❔ |             |
+| value           | float❔ | The total value of the new labor income to analyze, in the group's dollar year. |
 | laborIncomeCode | int     | (see below) |
 
 #### 📋 Labor Income Codes
@@ -104,11 +106,11 @@
 
 - [Industry Contribution Analysis Event](https://support.implan.com/hc/en-us/articles/360019638713-Explaining-Event-Types#01JGPHV7BGJDZ1HDN8RN13TQGS)
 
-| Property           | Type    | Details                                                                     |     |
-| ------------------ | ------- | --------------------------------------------------------------------------- | --- |
-| output             | float❔ |                                                                             |     |
-| industryCode       | int     | The `Industry Code` for the Industry being effected.                        |     |
-| isOutputPercentage | bool    | Whether or not the `output` is expressed as a percentage (from -1.0 to 1.0) |     |
+| Property           | Type    | Details |
+| ------------------ | ------- | ------- |
+| output             | float❔ | The amount of existing Industry production to analyze: an absolute Output value, in the Group's Dollar Year, when `isOutputPercentage` is `false`, or a fraction of the Industry's existing production when it is `true`. |
+| industryCode       | int     | The Industry code whose contribution is being measured. |
+| isOutputPercentage | bool    | When `true`, `output` is a fraction (0 to 1) of the Industry's existing production; when `false`, it is an absolute dollar value. |
 
 ---
 
@@ -120,7 +122,7 @@
 
 | Property            | Type    | Details                      |
 | ------------------- | ------- | ---------------------------- |
-| value               | float❔ |                              |
+| value               | float❔ | The total new household income for the specified income group to analyze, in the group's dollar year. |
 | householdIncomeCode | int     | The `Household Income Code`. |
 
 ---
@@ -132,12 +134,12 @@
 
 | Property                | Type       | Details                                                                                                                       |
 | ----------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| output                  | float❔    |                                                                                                                               |
+| output                  | float❔    | The commodity output (event value) to apply. |
 | commodityCode           | int        | The `Commodity` being affected.                                                                                               |
 | localPurchasePercentage | float❔    | The percentage of this commodity that is purchased locally (defaults to 1.0 = 100%)                                           |
 | isSam                   | bool       | If a Local Purchase Percentage is specified, this must be `false`. Set to `true` to use the purchase percentage from the SAM. |
-| datasetId               | int❔      |                                                                                                                               |
-| marginType              | str❔      | One of `ProducerPrice` or `PurchaserPrice`.                                                                                   |
+| datasetId               | int❔      | The Dataset used to resolve margins, when a margin array is supplied. |
+| marginType              | str❔      | One of `ProducerPrice` or `PurchaserPrice`. Only commodities sold through retail and wholesale can be margined; `PurchaserPrice` on any other commodity is reverted to `ProducerPrice` before the impact runs. |
 | commodities             | array[str] | A list of commodities (see below) being affected.                                                                             |
 
 #### 🖽 The Commodity Object
@@ -148,7 +150,7 @@
 | description             | str     | A description for the commodity.                                                               |
 | localPurchasePercentage | float❔ | The percentage of this commodity that is purchased locally (defaults to 1.0 = 100%).           |
 | isSam                   | bool    | If an LPP is specified, this must be `false`, set to `true` to use the LPP defined in the SAM. |
-| margin                  | float   |                                                                                                |
+| margin                  | float   | The margin amount applied for this sector. |
 
 ---
 
@@ -159,13 +161,13 @@
 
 | Property                   | Type    | Details                                                                                        |
 | -------------------------- | ------- | ---------------------------------------------------------------------------------------------- |
-| output                     | float❔ |                                                                                                |
+| output                     | float❔ | The event value, interpreted per `spendingPatternValueType` as either Intermediate Inputs (the default) or Total Output, in the group's dollar year. |
 | industryCode               | int     | The `Industry Code` for the affected Industry.                                                 |
 | localPurchasePercentage    | float❔ | The percentage of this Industry that is purchased locally (defaults to 1.0 = 100%).            |
 | isSam                      | bool    | If an LPP is specified, this must be `false`, set to `true` to use the LPP defined in the SAM. |
-| spendingPatternDatasetId   | int❔   |                                                                                                |
+| spendingPatternDatasetId   | int❔   | The Dataset that provides the spending pattern. Defaults to the user's dataset when omitted. |
 | spendingPatternValueType   | str     | One of `IntermediateExpenditure` or `Output`.                                                  |
-| spendingPatternCommodities | array   | A list of `Spending Pattern Commodity` objects.                                                |
+| spendingPatternCommodities | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects.                                                |
 
 ---
 
@@ -176,14 +178,14 @@
 
 | Property                   | Type    | Details                                                                                        |
 | -------------------------- | ------- | ---------------------------------------------------------------------------------------------- |
-| value                      | float❔ |                                                                                                |
+| value                      | float❔ | The total institutional spending on goods, services, and labor to analyze, in the group's dollar year. |
 | institutionCode            | int     | The `Institution Code` for the Institution being affected.                                     |
 | localPurchasePercentage    | float❔ | The percentage of this Institution that is purchased locally (defaults to 1.0 = 100%).         |
 | isSam                      | bool    | If an LPP is specified, this must be `false`, set to `true` to use the LPP defined in the SAM. |
-| spendingPatternDatasetId   | int❔   |                                                                                                |
+| spendingPatternDatasetId   | int❔   | The Dataset that provides the spending pattern. Defaults to the user's dataset when omitted. |
 | isSpendingPatternEdited    | bool    | Indicates whether this is a custom (edited) Spending Pattern or a default one.                 |
-| spendingPatternRegionUrid  | int❔   |                                                                                                |
-| spendingPatternCommodities | array   | A list of `Spending Pattern Commodity` objects.                                                |
+| spendingPatternRegionUrid  | int❔   | The URID of the Region whose spending pattern to use. Required when `institutionCode` is a household code. |
+| spendingPatternCommodities | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects.                                                |
 
 ---
 
@@ -195,24 +197,24 @@
 | Property                    | Type    | Details                                             |
 | --------------------------- | ------- | --------------------------------------------------- |
 | industryCode                | int     | The `Industry Code` of the Industry being affected. |
-| intermediateInputs          | float❔ |                                                     |
-| totalEmployment             | float❔ |                                                     |
-| employeeCompensation        | float❔ |                                                     |
-| proprietorIncome            | float❔ |                                                     |
-| wageAndSalaryEmployment     | float❔ |                                                     |
-| proprietorEmployment        | float❔ |                                                     |
-| totalLaborIncome            | float❔ |                                                     |
-| otherPropertyIncome         | float❔ |                                                     |
-| taxOnProductionAndImports   | float❔ |                                                     |
-| localPurchasePercentage     | float❔ |                                                     |
-| totalOutput                 | float❔ |                                                     |
-| isSam                       | bool    |                                                     |
-| spendingPatternDatasetId    | int❔   |                                                     |
+| intermediateInputs          | float❔ | Intermediate Inputs - the Industry's purchases of goods and services from other industries (the spending-pattern total). |
+| totalEmployment             | float❔ | Total Employment (annual-average jobs, including full-time, part-time, and seasonal). |
+| employeeCompensation        | float❔ | Employee Compensation (wages, salaries, and benefits of wage-and-salary workers). |
+| proprietorIncome            | float❔ | Proprietor Income (income of self-employed workers). |
+| wageAndSalaryEmployment     | float❔ | Wage-and-salary Employment (the portion of employment that is not proprietors). |
+| proprietorEmployment        | float❔ | Proprietor (self-employed) Employment. |
+| totalLaborIncome            | float❔ | Total Labor Income (Employee Compensation + Proprietor Income). |
+| otherPropertyIncome         | float❔ | Other Property Income - gross operating surplus less proprietor income (profits, rents, interest, etc.). |
+| taxOnProductionAndImports   | float❔ | Taxes on Production and Imports, net of subsidies (sales, excise, and property taxes). |
+| localPurchasePercentage     | float❔ | The share of intermediate inputs purchased locally, from 0 to 1 (defaults to 1 = 100%). |
+| totalOutput                 | float❔ | Total Output (Intermediate Inputs + Total Value Added). |
+| isSam                       | bool    | Whether the local purchase percentage is a SAM (Social Accounting Matrix) value. |
+| spendingPatternDatasetId    | int❔   | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
 | spendingPatternValueType    | str     | One of `IntermediateExpenditure` or `Output`.       |
-| isLocalEmployeeCompensation | bool    |                                                     |
-| isFteEmployment             | bool    |                                                     |
-| isWageAndSalary             | bool    |                                                     |
-| spendingPatternCommodities  | array   | A list of `Spending Pattern Commodity` objects.     |
+| isLocalEmployeeCompensation | bool    | Whether the supplied Employee Compensation is a local value. |
+| isFteEmployment             | bool    | Whether `totalEmployment` is expressed as full-time equivalents (FTE). Setting this (or `isWageAndSalary`) requires FTE/Wage-and-Salary conversion data to exist for the Industry Set, otherwise the request fails validation. |
+| isWageAndSalary             | bool    | Whether the employment figure counts wage-and-salary jobs only. See `isFteEmployment` for the conversion-data requirement. |
+| spendingPatternCommodities  | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects.     |
 
 ---
 
@@ -223,25 +225,25 @@
 
 | Property                    | Type    | Details                                         |
 | --------------------------- | ------- | ----------------------------------------------- |
-| specificationCode           | int     |                                                 |
-| intermediateInputs          | float❔ |                                                 |
-| totalEmployment             | float❔ |                                                 |
-| employeeCompensation        | float❔ |                                                 |
-| proprietorIncome            | float❔ |                                                 |
-| wageAndSalaryEmployment     | float❔ |                                                 |
-| proprietorEmployment        | float❔ |                                                 |
-| totalLaborIncome            | float❔ |                                                 |
-| otherPropertyIncome         | float❔ |                                                 |
-| taxOnProductionAndImports   | float❔ |                                                 |
-| localPurchasePercentage     | float❔ |                                                 |
-| totalOutput                 | float❔ |                                                 |
-| isSam                       | bool    |                                                 |
-| spendingPatternDatasetId    | int❔   |                                                 |
+| specificationCode           | int     | The custom industry specification code the event applies to. |
+| intermediateInputs          | float❔ | Intermediate Inputs - purchases of goods and services from other industries (the spending-pattern total). |
+| totalEmployment             | float❔ | Total Employment (annual-average jobs, including full-time, part-time, and seasonal). |
+| employeeCompensation        | float❔ | Employee Compensation (wages, salaries, and benefits of wage-and-salary workers). |
+| proprietorIncome            | float❔ | Proprietor Income (income of self-employed workers). |
+| wageAndSalaryEmployment     | float❔ | Wage-and-salary Employment (the portion of employment that is not proprietors). |
+| proprietorEmployment        | float❔ | Proprietor (self-employed) Employment. |
+| totalLaborIncome            | float❔ | Total Labor Income (Employee Compensation + Proprietor Income). |
+| otherPropertyIncome         | float❔ | Other Property Income - gross operating surplus less proprietor income (profits, rents, interest, etc.). |
+| taxOnProductionAndImports   | float❔ | Taxes on Production and Imports, net of subsidies (sales, excise, and property taxes). |
+| localPurchasePercentage     | float❔ | The share of intermediate inputs purchased locally, from 0 to 1 (defaults to 1 = 100%). |
+| totalOutput                 | float❔ | Total Output (Intermediate Inputs + Total Value Added). |
+| isSam                       | bool    | Whether the local purchase percentage is a SAM (Social Accounting Matrix) value. |
+| spendingPatternDatasetId    | int❔   | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
 | spendingPatternValueType    | str     | One of `IntermediateExpenditure` or `Output`.   |
-| isLocalEmployeeCompensation | bool    |                                                 |
-| isFteEmployment             | bool    |                                                 |
-| isWageAndSalary             | bool    |                                                 |
-| spendingPatternCommodities  | array   | A list of `Spending Pattern Commodity` objects. |
+| isLocalEmployeeCompensation | bool    | Whether the supplied Employee Compensation is a local value. |
+| isFteEmployment             | bool    | Whether `totalEmployment` is expressed as full-time equivalents (FTE). Setting this (or `isWageAndSalary`) requires FTE/Wage-and-Salary conversion data to exist for the Industry Set, otherwise the request fails validation. |
+| isWageAndSalary             | bool    | Whether the employment figure counts wage-and-salary jobs only. See `isFteEmployment` for the conversion-data requirement. |
+| spendingPatternCommodities  | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects. |
 
 ---
 
@@ -252,13 +254,13 @@
 
 | Property                   | Type    | Details                                         |
 | -------------------------- | ------- | ----------------------------------------------- |
-| value                      | float❔ |                                                 |
-| specificationCode          | int     |                                                 |
-| isSpendingPatternEdited    | bool    |                                                 |
-| spendingPatternRegionUrid  | int❔   |                                                 |
-| spendingPatternDatasetId   | int❔   |                                                 |
+| value                      | float❔ | The event value, interpreted per `spendingPatternValueType` as Intermediate Inputs (default) or Total Output, in the group's dollar year. |
+| specificationCode          | int     | The custom spending-pattern specification code. |
+| isSpendingPatternEdited    | bool    | Whether the spending pattern has been edited from its default. |
+| spendingPatternRegionUrid  | int❔   | The URID of the Region whose spending pattern to use, when sourcing the pattern from another Region. |
+| spendingPatternDatasetId   | int❔   | The Dataset that provides the spending pattern. Defaults to the user's dataset when omitted. |
 | spendingPatternValueType   | str     | One of `IntermediateExpenditure` or `Output`.   |
-| spendingPatternCommodities | array   | A list of `Spending Pattern Commodity` objects. |
+| spendingPatternCommodities | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects. |
 
 ---
 
@@ -269,19 +271,19 @@
 | Property                       | Type    | Details                                             |
 | ------------------------------ | ------- | --------------------------------------------------- |
 | industryCode                   | int     | The `Industry Code` of the Industry being affected. |
-| wageAndSalaryEmployment        | float❔ |                                                     |
-| employeeCompensation           | float❔ |                                                     |
-| totalOutput                    | float❔ |                                                     |
-| intermediateInputs             | float❔ |                                                     |
-| grossOperatingSurplus          | float❔ |                                                     |
-| otherTaxOnProductionAndImports | float❔ |                                                     |
-| isSpendingPatternEdited        | bool    |                                                     |
-| spendingPatternRegionUrid      | int❔   |                                                     |
-| isSam                          | bool    |                                                     |
-| spendingPatternDatasetId       | float❔ |                                                     |
+| wageAndSalaryEmployment        | float❔ | Wage-and-salary Employment (the portion of employment that is not proprietors). |
+| employeeCompensation           | float❔ | Employee Compensation (wages, salaries, and benefits of wage-and-salary workers). |
+| totalOutput                    | float❔ | Total Output (Intermediate Inputs + Total Value Added). |
+| intermediateInputs             | float❔ | Intermediate Inputs - purchases of goods and services from other industries (the spending-pattern total). |
+| grossOperatingSurplus          | float❔ | The Industry's gross operating surplus. |
+| otherTaxOnProductionAndImports | float❔ | Other Taxes on Production and Imports, net of subsidies. |
+| isSpendingPatternEdited        | bool    | Whether the spending pattern has been edited from its default. |
+| spendingPatternRegionUrid      | int❔   | The URID of the Region whose spending pattern to use, when sourcing the pattern from another Region. |
+| isSam                          | bool    | Accepted but ignored for international analyses - the local purchase percentage is never treated as a SAM value here. |
+| spendingPatternDatasetId       | float❔ | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
 | spendingPatternValueType       | str     | One of `IntermediateExpenditure` or `Output`.       |
-| isLocalEmployeeCompensation    | bool    |                                                     |
-| spendingPatternCommodities     | array   | A list of `Spending Pattern Commodity` objects.     |
+| isLocalEmployeeCompensation    | bool    | Whether the supplied Employee Compensation is a local value. |
+| spendingPatternCommodities     | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects.     |
 
 ---
 
@@ -291,20 +293,20 @@
 
 | Property                       | Type    | Details                                         |
 | ------------------------------ | ------- | ----------------------------------------------- |
-| specificationCode              | int     |                                                 |
-| wageAndSalaryEmployment        | float❔ |                                                 |
-| employeeCompensation           | float❔ |                                                 |
-| totalOutput                    | float❔ |                                                 |
-| intermediateInputs             | float❔ |                                                 |
-| grossOperatingSurplus          | float❔ |                                                 |
-| otherTaxOnProductionAndImports | float❔ |                                                 |
-| isSpendingPatternEdited        | bool    |                                                 |
-| spendingPatternRegionUrid      | int❔   |                                                 |
-| isSam                          | bool    |                                                 |
-| spendingPatternDatasetId       | float❔ |                                                 |
+| specificationCode              | int     | The custom industry specification code the event applies to. |
+| wageAndSalaryEmployment        | float❔ | Wage-and-salary Employment (the portion of employment that is not proprietors). |
+| employeeCompensation           | float❔ | Employee Compensation (wages, salaries, and benefits of wage-and-salary workers). |
+| totalOutput                    | float❔ | Total Output (Intermediate Inputs + Total Value Added). |
+| intermediateInputs             | float❔ | Intermediate Inputs - purchases of goods and services from other industries (the spending-pattern total). |
+| grossOperatingSurplus          | float❔ | The Industry's gross operating surplus. |
+| otherTaxOnProductionAndImports | float❔ | Other Taxes on Production and Imports, net of subsidies. |
+| isSpendingPatternEdited        | bool    | Whether the spending pattern has been edited from its default. |
+| spendingPatternRegionUrid      | int❔   | The URID of the Region whose spending pattern to use, when sourcing the pattern from another Region. |
+| isSam                          | bool    | Accepted but ignored for international analyses - the local purchase percentage is never treated as a SAM value here. |
+| spendingPatternDatasetId       | float❔ | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
 | spendingPatternValueType       | str     | One of `IntermediateExpenditure` or `Output`.   |
-| isLocalEmployeeCompensation    | bool    |                                                 |
-| spendingPatternCommodities     | array   | A list of `Spending Pattern Commodity` objects. |
+| isLocalEmployeeCompensation    | bool    | Whether the supplied Employee Compensation is a local value. |
+| spendingPatternCommodities     | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects. |
 
 ---
 
