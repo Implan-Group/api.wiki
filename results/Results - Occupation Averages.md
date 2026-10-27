@@ -20,17 +20,17 @@ This endpoint returns a `csv` report of the Occupation Averages for a Impact Ana
 | Parameter                  | Spec  | Type              | Details                                                  |
 | -------------------------- | ----- | ----------------- | -------------------------------------------------------- |
 | runId                      | route | int               | The impact analysis run identifier.                      |
-| occupationAggregationLevel | query | int               | The Occupation Aggregation Level (Code-Only) to show.    |
-| occupationDataYear         | query | int               | The Occupation Data Year.                                |
-| dollarYear                 | query | int               | An optional override for the Dollar Year.                |
-| industryCode               | query | int❔ | An optional Industry Code.                               |
-| regions                    | query | array[str]        | An optional list of Regions to include. |
-| impacts                    | query | array[str or int] | An optional list of impact types to include: `Direct`, `Indirect`, and `Induced`. |
-| groupNames                 | query | array[str]        | An optional list of Group titles to include. |
-| eventNames                 | query | array[str]        | An optional list of Event titles to include. |
-| eventTags                  | query | array[str]        | An optional list of Event Tags to limit the results.     |
+| occupationAggregationLevel | body  | int               | The Occupation Aggregation Level, by code. United States: 1 Total, 2 Major, 3 Minor, 4 Broad, 5 Detail. Canada: 1 Broad, 2 Major, 3 SubMajor, 4 Minor, 5 UnitGroup. |
+| occupationDataYear         | body  | int               | The Occupation Data Year.                                |
+| dollarYear                 | body  | int               | An optional override for the Dollar Year.                |
+| industryCode               | body  | int❔             | An optional Industry Code.                               |
+| regions                    | body  | array[str]        | The Regions to include, such as `Oregon (2024)`. Send `[]` for all. |
+| impacts                    | body  | array[str or int] | The impact types to include: `Direct`, `Indirect`, and `Induced`. Send `[]` for all. |
+| groupNames                 | body  | array[str]        | The Group titles to include. Send `[]` for all. |
+| eventNames                 | body  | array[str]        | The Event titles to include. Send `[]` for all. |
+| eventTags                  | body  | array[str]        | The Event Tags to include. Send `[]` for all. |
 
-> [!NOTE]<br>
+> [!NOTE]
 > **CANADA**: Use `/api/v1/impact/results/ImpactOccupationAveragesCanada/{runId}`.
 
 ---

@@ -98,7 +98,6 @@ A Model Identifier `(ModelId)` is an old way to refer to a regional model. It is
 
 - [[Build and Return Regions]]
 - [[Build Batch Regions]]
-- [[Get Built Regions]]
 - [[Get Region by Id]]
 - [[Get Region Types]]
 - [[Regional Children]]

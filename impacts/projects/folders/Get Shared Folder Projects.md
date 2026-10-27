@@ -4,13 +4,13 @@ Returns the [[Projects]] in a [[Project Folder|Project Folders]] shared with the
 
 ---
 
-# `GET /api/v1/impact/shared-folders/{folderId}/projects`
+# `GET /api/v1/impact/shared-folders/{id}/projects`
 
 This endpoint returns a list of all [[Projects]] assigned to a particular Folder that has been shared with the current user.
 
 | Parameter | Spec  | Type | Details                  |
 | --------- | ----- | ---- | ------------------------ |
-| folderId  | route | int  | The Folder's Identifier. |
+| id        | route | str  | The shared Folder's identifier. |
 
 ---
 

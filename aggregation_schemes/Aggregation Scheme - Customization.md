@@ -41,6 +41,10 @@ Use these endpoints to define your own customized [[Aggregation Schemes]]
 Returns the `int` identifier of the newly created custom aggregation scheme.
 Use [[Aggregation Scheme by Id]] to retrieve all the details of the new scheme.
 
+| Parameter | Spec | Type | Details |
+| --------- | ---- | ---- | ------- |
+| body      | body | json | A [[Custom Aggregation Scheme|Aggregation Scheme - Customization#-the-custom-aggregation-scheme-object]] object. |
+
 > [!WARNING]
 > Custom aggregation schemes take time to build and process.
 > Until the scheme's `status` is `Complete` it cannot be used.

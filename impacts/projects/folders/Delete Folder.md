@@ -13,14 +13,14 @@ Deletes a [[Project Folder|Project Folders]].
 
 ---
 
-# `DELETE /api/v1/impact/folder/{folderId}`
+# `DELETE /api/v1/impact/folder/{id}`
 
 This endpoints deletes an existing Project Folder.
 The response will be `200 OK` when the folder has been deleted.
 
 | Parameter           | Spec  | Type  | Details                                                                                              |
 | ------------------- | ----- | ----- | ---------------------------------------------------------------------------------------------------- |
-| folderId            | route | int   | The Folder's Identifier.                                                                             |
+| id        | route | str  | The identifier of the Folder to delete. |
 | projectHandlingType | query | str❔ | An option to control what happens to any projects that are in the folder. (Defaults to `MoveToRoot`) |
 
 ---

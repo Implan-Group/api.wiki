@@ -25,7 +25,7 @@ This endpoint provides a `csv` of occupation summary as found in IMPLAN Cloud un
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by. |
 | body                | body  | str   | An `Export Request` object.                   |
 
-> [!NOTE]<br>
+> [!NOTE]
 > **CANADA**: Use `api/v1/regions/export/{aggregationSchemeId}/RegionOccupationSummaryCanada`.
 
 ---

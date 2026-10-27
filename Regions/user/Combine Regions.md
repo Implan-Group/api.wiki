@@ -88,6 +88,7 @@ If you would to create more than one Combined Region at a time, use this batch v
 | Parameter           | Spec  | Type | Details                                                                     |
 | ------------------- | ----- | ---- | --------------------------------------------------------------------------- |
 | aggregationSchemeId | route | int  | The [[Aggregation Schemes]] the new Region will belong to |
+| asBatch             | query | bool❔ | Whether to process the builds as a batch. Defaults to `true`. |
 | body                | body  | json | A list of `Combine Region` objects.                                         |
 
 ---

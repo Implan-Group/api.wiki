@@ -19,6 +19,7 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 | aggregationSchemeId | route | int   | The `Aggregation Scheme` to filter by.                  |
 | hashId              | route | str   | The `HashId` of the Region.                             |
 | industryCode        | query | int❔ | An optional `Industry Code` to filter the data further. |
+| environmentalDataSpecificity | query | str❔  | The environmental data specificity (`National` or `Subnational`). `National` is the default. |
 
 ---
 

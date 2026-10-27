@@ -28,6 +28,7 @@ This endpoint returns a `csv` report of Species Years Damaged by Land Use by Ind
 | environmentName          | str❔             | An optional filter on the report's environment name. |
 | environmentCategories    | array[str]        | An optional filter on the report's environmental categories. |
 | industryCode             | int❔             | An optional Industry code to report on. It must be valid in the report's Aggregation Scheme. |
+| environmentalDataSpecificity | str❔             | The environmental data specificity (`National` or `Subnational`). `National` is the default. |
 | regions                  | array[str]        | An optional list of Regions to include. |
 | impacts                  | array[str or int] | An optional list of impact types to include: `Direct`, `Indirect`, and `Induced`. |
 | groupNames               | array[str]        | An optional list of Group titles to include. |

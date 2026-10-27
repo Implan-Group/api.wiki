@@ -9,7 +9,7 @@ Returns a list of all the [[Aggregation Schemes]] that belong to a specified [[I
 
 # `GET /api/v1/aggregationSchemes`
 
-This is the same as calling the below endpoint with `industrySetId` equal to the current default United States' `Industry Set`.
+Returns every Aggregation Scheme you can use, standard and custom, across all Industry Sets. It does not filter to the default Industry Set; pass `industrySetId`, below, for that.
 
 ---
 

@@ -3,7 +3,7 @@
 Updates a [[Group|Groups]] in a [[Project|Projects]].
 
 > [!NOTE]
-> You can change any detail in a [[Groups#🖽 The Group Object]].
+> You can change any detail in a [[Group|Groups#-the-group-object]].
 
 ---
 

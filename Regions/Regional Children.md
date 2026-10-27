@@ -58,13 +58,13 @@ This retrieves a list of all MSAs in the US for Agg Scheme 1, Dataset 119.
 
 ---
 
-# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/{regionId}/children`
+# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/{urid}/children`
 
 | Parameter           | Spec  | Type | Details                                                                    |
 | ------------------- | ----- | ---- | -------------------------------------------------------------------------- |
 | aggregationSchemeId | route | int  | The [[Aggregation Schemes]] to filter by.                                  |
 | datasetId           | route | int  | The [[Datasets]] to filter by.                                             |
-| regionId            | route | str  | The [[Regions#regional-identifiers]] of the Region to get the children of. |
+| urid                | route | str  | The [[HashId|Regions#hashid]] or [[URID|Regions#urid]] of the Region to get the children of. |
 | regionTypeFilter    | query | str❔ | An optional filter to limit the [[Get Region Types]] returned.             |
 
 ---

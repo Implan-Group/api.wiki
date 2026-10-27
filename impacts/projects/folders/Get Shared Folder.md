@@ -4,13 +4,13 @@ Returns a single [[Project Folder|Project Folders]] shared with the authenticate
 
 ---
 
-# `GET /api/v1/impact/shared-folders/{folderId}`
+# `GET /api/v1/impact/shared-folders/{id}`
 
 This endpoint returns the details about a specific Project Folder that has been shared with the current user.
 
 | Parameter | Spec  | Type | Details                  |
 | --------- | ----- | ---- | ------------------------ |
-| folderId  | route | int  | The Folder's Identifier. |
+| id        | route | str  | The shared Folder's identifier. |
 
 ---
 

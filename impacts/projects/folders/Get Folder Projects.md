@@ -4,13 +4,13 @@ Returns the [[Projects]] in a [[Project Folder|Project Folders]].
 
 ---
 
-# `GET /api/v1/impact/folder/{folderId}/projects`
+# `GET /api/v1/impact/folder/{id}/projects`
 
 This endpoint returns a list of all [[Projects]] assigned to a particular Folder.
 
 | Parameter | Spec  | Type | Details                  |
 | --------- | ----- | ---- | ------------------------ |
-| folderId  | route | int  | The Folder's Identifier. |
+| id        | route | str  | The Folder's identifier. |
 
 ---
 

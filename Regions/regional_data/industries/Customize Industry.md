@@ -11,6 +11,7 @@ This endpoint initiates a new model build that incorporates user provided indust
 | Parameter           | Spec  | Type | Details                                                        |
 | ------------------- | ----- | ---- | -------------------------------------------------------------- |
 | aggregationSchemeId | route | int  | The [[Aggregation Scheme Id|Aggregation Schemes]] to filter by. |
+| body                | body  | json | The customization, described in the table below. |
 
 | Property               | Type                          | Details |
 | ---------------------- | ----------------------------- | ------- |

@@ -18,7 +18,7 @@ This endpoint provides a `csv` of data equivalent to the `Region Industries Deta
 > [!CAUTION]
 > Exactly _one_ of `hashId`, `urid`, or `userModelId` _must_ be specified.
 
-> [!NOTE]<br>
+> [!NOTE]
 > **CANADA**: Use `api/v1/regions/export/can/{aggregationSchemeId}}/StudyAreaDataIndustryDetail`.<br>
 > **INTL**: Use `api/v1/regions/export/intl/{aggregationSchemeId}}/StudyAreaDataIndustryDetail`.
 

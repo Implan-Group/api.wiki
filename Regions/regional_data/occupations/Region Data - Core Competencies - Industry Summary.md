@@ -34,7 +34,7 @@ The response will be a `zip` file containing 6 `csvs`:
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by. |
 | body                | body  | str   | An `Export Request` object.                   |
 
-> [!NOTE]<br>
+> [!NOTE]
 > **CANADA**: Use `api/v1/regions/export/{aggregationSchemeId}/RegionCoreCompetenciesIndustrySummaryCanada`.
 
 ---

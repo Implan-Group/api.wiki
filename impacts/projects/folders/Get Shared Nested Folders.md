@@ -4,13 +4,13 @@ Returns the folders nested under a [[Project Folder|Project Folders]] shared wit
 
 ---
 
-# `GET /api/v1/impact/shared-folders/{folderId}/folders`
+# `GET /api/v1/impact/shared-folders/{id}/folders`
 
 This endpoint returns all the Folders nested under a Folder that has been shared with the current user.
 
 | Parameter | Spec  | Type | Details                         |
 | --------- | ----- | ---- | ------------------------------- |
-| folderId  | route | int  | The parent folder's identifier. |
+| id        | route | str  | The shared parent Folder's identifier. |
 
 ---
 

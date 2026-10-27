@@ -1,6 +1,6 @@
 # Household Income Codes
 
-These are used with [[Events]], often for [[Events#🖽 The Household Income Event Object]].
+These are used with [[Events]], often for [[Household Income Events|Events#-the-household-income-event-object]].
 
 ---
 

@@ -90,6 +90,7 @@ Every page is one of three types, each with a fixed skeleton.
 ## 7. Links
 
 - **Link other wiki pages with `[[Page Name]]`**, or `[[Link text|Page Name]]` with the link text first and the page name second. No relative Markdown links such as `[Project](projects)`. No absolute wiki URLs.
+- **Link a section with `[[Link text|Page Name#heading-id]]`**, where the id is the one GitHub gives the heading: lowercase, punctuation and emoji removed, and each space a hyphen. The space after a heading emoji stays, so `## 🖽 The Region Object` is `#-the-region-object` and `### HashId` is `#hashid`. Always give link text, because a bare `[[Page#heading-id]]` shows the raw anchor.
 - External links are full `https://` URLs. IMPLAN Support articles go under `#### 🔗 Links` and may also appear inline.
 - Code and files in the Impact API repository link to the `main` branch, such as `https://github.com/Implan-Group/api/blob/main/openapi/impact-api-v1.json`.
 

@@ -17,7 +17,7 @@ All response Objects will have definitions in this document, look for the🖽 em
 	-  Whether `camelCase` or `PascalCase`, the parameter is expected to be declared exactly.
 - **type**
 	- The type of data stored in this Property.
-	- These are the same types as in [[Requests#Parameters]] except that all will be returned -- none are optional.
+	- These are the same types as in [[Parameters|Requests#parameters]] except that all will be returned -- none are optional.
 - **details**
 	- Additional details about the value, such as links to other Wiki documents or examples.
 

@@ -4,13 +4,13 @@ Returns a single [[Project Folder|Project Folders]] by its identifier.
 
 ---
 
-# `GET /api/v1/impact/folder/{folderId}`
+# `GET /api/v1/impact/folder/{id}`
 
 This endpoint returns the details about a specific Project Folder.
 
 | Parameter | Spec  | Type | Details                  |
 | --------- | ----- | ---- | ------------------------ |
-| folderId  | route | int  | The Folder's Identifier. |
+| id        | route | str  | The Folder's identifier, or `root` for the top level. |
 
 ---
 

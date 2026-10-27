@@ -6,7 +6,7 @@ Returns the specification codes valid for an [[Event Type|Event Types]] in a par
 
 # `GET /api/v1/impact/project/{projectId}/eventtype/{eventType}/specification`
 
-Use this endpoint to get [[Event Type|Event Types]]-specific codes, such as Industry Codes for industry events (such as [[Events#Industry Output Event]]) or Commodity Codes for commodity events (such as [[Events#Commodity Output]]).
+Use this endpoint to get [[Event Type|Event Types]]-specific codes, such as Industry Codes for industry events (such as [[Industry Output Event|Events#-the-industry-output-event-object]]) or Commodity Codes for commodity events (such as [[Commodity Output Event|Events#-the-commodity-output-event-object]]).
 
 | Parameter | Spec  | Type | Details                                      |
 | --------- | ----- | ---- | -------------------------------------------- |

@@ -4,7 +4,7 @@ Returns a single [[Region|Regions]] for an [[Aggregation Scheme|Aggregation Sche
 
 ---
 
-# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/{regionId}`
+# `GET /api/v1/region/{aggregationSchemeId}/{datasetId}/{urid}`
 
 This endpoint retrieves a Region by one of its identifiers.
 
@@ -12,7 +12,7 @@ This endpoint retrieves a Region by one of its identifiers.
 | ------------------- | ----- | ---- | ---------------------------------------- |
 | aggregationSchemeId | route | int  | The `Aggregation Scheme` to filter by.   |
 | datasetId           | route | int  | The `Dataset` to filter by.              |
-| regionId            | route | str  | The `Regional Identifier` of the region. |
+| urid                | route | str  | The Region's [[HashId|Regions#hashid]] or [[URID|Regions#urid]]. |
 
 ---
 

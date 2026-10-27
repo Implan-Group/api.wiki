@@ -29,7 +29,7 @@ A Spending Pattern is the set of Commodities, and their proportions, that an [[E
 | ----------------------- | ----- | ------------------------------ |
 | coefficient             | float | The commodity's share (coefficient) of the spending, between 0 and 1. |
 | commodityCode           | int   | The Commodity's Code.          |
-| effect                  | str   | The [[Impacts#📋Impact Types]] |
+| effect                  | str   | The [[Impact Type|Impacts#-impact-types]] |
 | id                      | int❔  | The detail row's identifier; `null` for an unsaved template Spending Pattern. |
 | isSamValue              | bool  | Whether the coefficient is sourced from the Social Accounting Matrix (SAM). |
 | localPurchasePercentage | float | The local purchase percentage applied to this commodity, between 0 and 1. |

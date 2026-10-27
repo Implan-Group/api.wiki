@@ -4,17 +4,17 @@ Updates a [[Project Folder|Project Folders]].
 
 ---
 
-# `PUT /api/v1/impact/folder/{folderId}`
+# `PUT /api/v1/impact/folder/{id}`
 
 The endpoint updates an existing Project Folder.
 
 | Parameter | Spec  | Type | Details                  |
 | --------- | ----- | ---- | ------------------------ |
-| folderId  | route | int  | The folder's identifier. |
+| id        | route | str  | The identifier of the Folder to update. |
 | body      | body  | json | A `Folder Object`.       |
 
 > [!WARNING]
-> You must include both the `folderId` in the route as well as the `id` property in the body.
+> Send the Folder's identifier both as `id` in the route and as the `id` property in the body.
 
 ---
 

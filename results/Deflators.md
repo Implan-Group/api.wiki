@@ -31,15 +31,15 @@ Returns the deflator factors that convert results between Dollar Years.
 
 ---
 
-# `GET /api/v1/deflators/{aggregationSchemeId}/{datasetId}/{deflatorTypeCode}`
+# `GET /api/v1/deflators/{aggregationSchemeId}/{dataSetId}/{deflatorType}`
 
 This endpoint provides a list of possible Dollar Year Deflators that can be applied to other results.
 
 | Parameter           | Spec  | Type | Details                                |
 | ------------------- | ----- | ---- | -------------------------------------- |
 | aggregationSchemeId | route | int  | The `Aggregation Scheme` to filter by. |
-| datasetId           | route | int  | The `Dataset` to filter by.            |
-| deflatorTypeCode    | route | int  | The Code for the `Deflator Type`.      |
+| dataSetId           | route | int  | The `Dataset` to filter by.            |
+| deflatorType        | route | int  | The Code for the `Deflator Type`.      |
 
 ---
 
