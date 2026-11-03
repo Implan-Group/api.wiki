@@ -211,7 +211,7 @@ Events describe the economic activity a [[Project|Projects]] analyzes. Each Even
 | totalOutput                 | float❔ | Total Output (Intermediate Inputs + Total Value Added). |
 | isSam                       | bool    | Whether the local purchase percentage is a SAM (Social Accounting Matrix) value. |
 | spendingPatternDatasetId    | int❔   | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
-| spendingPatternRegionUrid   | int❔   | The URID of the Region whose spending pattern to use. Leave it out in a United States project. A Canadian or International project refuses to run until it is set. |
+| spendingPatternRegionUrid   | int❔   | The URID of the Region whose spending pattern to use. Leave it out in a United States project. A Canadian project refuses to run until it is set. |
 | spendingPatternValueType    | str     | One of `IntermediateExpenditure` or `Output`.       |
 | isLocalEmployeeCompensation | bool    | Whether the supplied Employee Compensation is a local value. |
 | isFteEmployment             | bool    | Whether `totalEmployment` is expressed as full-time equivalents (FTE). Setting this (or `isWageAndSalary`) requires FTE/Wage-and-Salary conversion data to exist for the Industry Set, otherwise the request fails validation. |
