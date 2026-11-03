@@ -5,6 +5,7 @@ This endpoint allows for the creation of custom [[Regions]] by combining existin
 - Combine at least two Regions, all from the same Dataset. No Region may sit inside another in the same request: a state and one of its counties cannot be combined.
 - The `description` names the combined Region in your account. It must not contain any of `& | ; % * ? ! = ' " ^ #`.
 - Sending a `description` you already have is safe. With the same Regions, in any order, the API returns the Region it already built, at whatever status it has reached, and builds nothing. With different Regions it answers `422` with a detail saying "You already have a model named '...'. Choose another name."
+- A new `description` with Regions you have already combined under another name gets a Region of its own, which shares the earlier build and comes back `Complete` without waiting for one.
 - The new Region comes back with a `modelBuildStatus` of `New`. Poll [[Get User Region]] until it is `Complete` before using it; `Error` is terminal. A request with the same name and Regions returns a failed Region again, so delete it in IMPLAN Cloud before building it again.
 
 > [!NOTE]
