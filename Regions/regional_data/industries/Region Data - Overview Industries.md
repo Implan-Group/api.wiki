@@ -28,7 +28,7 @@ This endpoint provides a `csv` of data equivalent to the `Industries` table foun
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/RegionOverviewIndustries?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/RegionOverviewIndustries?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

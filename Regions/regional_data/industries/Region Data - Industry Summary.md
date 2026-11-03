@@ -24,7 +24,7 @@ This endpoint provides a `csv` of data equivalent to the `Region Industries Summ
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/StudyAreaDataIndustrySummary?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/StudyAreaDataIndustrySummary?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

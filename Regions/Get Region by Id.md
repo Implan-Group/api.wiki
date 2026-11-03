@@ -20,24 +20,24 @@ This endpoint retrieves a Region by one of its identifiers.
 
 #### 📤 Request
 
-> `GET /api/v1/region/1/119/yDxXX13pxJ`
+> `GET /api/v1/region/14/124/Rgxp47ZPxK`
 
 #### 📥 Response
 
 > ```json
 > {
->     "hashId": "yDxXX13pxJ",
->     "urid": 1012102,
+>     "hashId": "Rgxp47ZPxK",
+>     "urid": 1860086,
 >     "userModelId": null,
 >     "description": "Oregon",
->     "modelId": 4877,
+>     "modelId": 306900,
 >     "modelBuildStatus": "Complete",
->     "employment": 2482433.4324796004,
->     "output": 403857143816.1361,
->     "valueAdded": 232201737262.67773,
->     "aggregationSchemeId": 1,
->     "datasetId": 49,
->     "datasetDescription": "2017",
+>     "employment": 2744673.054,
+>     "output": 585965363088.528,
+>     "valueAdded": 332944813453.39,
+>     "aggregationSchemeId": 14,
+>     "datasetId": 124,
+>     "datasetDescription": "2024",
 >     "fipsCode": "41",
 >     "provinceCode": null,
 >     "m49Code": null,

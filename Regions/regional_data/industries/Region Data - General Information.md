@@ -26,7 +26,7 @@ The columns are `Region Name`, `Fips`, `Population`, `Land Area`, `Region Type`,
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/StudyAreaDataGeneralInformation?hashId=RgxpAElJaK`
+> `GET /api/v1/regions/export/14/StudyAreaDataGeneralInformation?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

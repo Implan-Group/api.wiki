@@ -36,7 +36,7 @@ This endpoint provides a `csv` of industry occupation averages as found in IMPLA
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/RegionIndustryOccupationAverages?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/RegionIndustryOccupationAverages?hashId=Rgxp47ZPxK`
 
 > ```json
 > {

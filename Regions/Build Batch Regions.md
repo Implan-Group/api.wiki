@@ -23,12 +23,12 @@ This endpoint provides a way to build multiple [[Regions]] at once.
 
 #### 📤 Request
 
-> `POST /api/v1/region/build/batch/1`
+> `POST /api/v1/region/build/batch/14`
 
 > ```json
 > [
->     "yDxXX13pxJ",
->     "A2xqMqdLxq"
+>     "Rgxp47ZPxK",
+>     "4Yx925GQao"
 > ]
 > ```
 

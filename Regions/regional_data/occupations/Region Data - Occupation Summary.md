@@ -34,7 +34,7 @@ This endpoint provides a `csv` of occupation summary as found in IMPLAN Cloud un
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/RegionOccupationSummary?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/RegionOccupationSummary?hashId=Rgxp47ZPxK`
 
 > ```json
 > {

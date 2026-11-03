@@ -23,7 +23,7 @@ This endpoint provides a `csv` of detailed multipliers of an effect type and ind
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/RegionMultipliersDetailed?hashId=9EbJv6yJb0&effectType=Output&industryCode=1`
+> `GET /api/v1/regions/export/14/RegionMultipliersDetailed?hashId=Rgxp47ZPxK&effectType=Output&industryCode=1`
 
 #### 📥 Response
 

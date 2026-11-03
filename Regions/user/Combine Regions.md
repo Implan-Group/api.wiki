@@ -38,14 +38,14 @@ This endpoint allows for the creation of custom [[Regions]] by combining existin
 
 #### 📤 Request
 
-> `POST /api/v1/region/build/combined/1`
+> `POST /api/v1/region/build/combined/14`
 
 > ```json
 > {
 >     "description": "Combined Example",
 >     "urids": [
->         1012134,
->         1012675
+>         1860086,
+>         1862917
 >     ]
 > }
 > ```
@@ -61,19 +61,19 @@ This endpoint allows for the creation of custom [[Regions]] by combining existin
 >         "description": "Combined Example",
 >         "modelId": 297812,
 >         "modelBuildStatus": "New",
->         "employment": 3128947.4409169536,
->         "output": 511251288284.0769,
->         "valueAdded": 263919560401.47504,
->         "aggregationSchemeId": 1,
->         "datasetId": 49,
->         "datasetDescription": "2017",
->         "fipsCode": "45",
+>         "employment": 7659992.305,
+>         "output": 1920961640885.675,
+>         "valueAdded": 1192730579591.894,
+>         "aggregationSchemeId": 14,
+>         "datasetId": 124,
+>         "datasetDescription": "2024",
+>         "fipsCode": "41",
 >         "provinceCode": null,
 >         "m49Code": null,
 >         "regionType": "State",
 >         "hasAccessibleChildren": false,
 >         "regionTypeDescription": "State",
->         "geoId": "45",
+>         "geoId": "41",
 >         "isMrioAllowed": true
 >     }
 > ]
@@ -116,11 +116,11 @@ Each row is the definition for a combined region. The first column is the combin
 
 #### 📤 Request
 
-> `POST /api/v1/region/build/batch/combined/1/csv`
+> `POST /api/v1/region/build/batch/combined/14/csv`
 >
 > ```csv
-> Combined CSV Example 1,1685191,5Oad9nJPbZ
-> Combined CSV Example 2,1685676,W1aQJy8pbj
+> Combined CSV Example 1,1900806,8qaGd873bX
+> Combined CSV Example 2,1909643,W1aQdZjzxj
 > ```
 
 #### 📥 Response

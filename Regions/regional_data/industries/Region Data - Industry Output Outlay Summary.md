@@ -24,7 +24,7 @@ This endpoint provides a `csv` of industry output/outlay data as found in IMPLAN
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-industry-output-outlay-summary?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-industry-output-outlay-summary?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

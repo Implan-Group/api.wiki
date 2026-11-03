@@ -18,20 +18,20 @@ Gets a list of all the Datasets that can be used with a particular [[Aggregation
 
 #### 📤 Request
 
-> `GET /api/v1/datasets/1`
+> `GET /api/v1/datasets/14`
 
 #### 📥 Response
 
 > ```json
 > [
 >     {
->         "id": 60,
+>         "id": 101,
 >         "description": "2001",
 >         "isDefault": false
 >     },
 >     {
->         "id": 96,
->         "description": "2022",
+>         "id": 124,
+>         "description": "2024",
 >         "isDefault": true
 >     }
 > ]

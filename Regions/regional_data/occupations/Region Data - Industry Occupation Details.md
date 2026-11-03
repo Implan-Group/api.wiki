@@ -36,7 +36,7 @@ This endpoint provides a `csv` of industry occupation details as found in IMPLAN
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/RegionIndustryOccupationDetail?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/RegionIndustryOccupationDetail?hashId=Rgxp47ZPxK`
 
 > ```json
 > {

@@ -21,7 +21,7 @@ This endpoint provides a `csv` of commodity summary data as found in IMPLAN Clou
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-commodity-imports?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-commodity-imports?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

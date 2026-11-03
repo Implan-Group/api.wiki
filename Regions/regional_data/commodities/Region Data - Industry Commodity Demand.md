@@ -22,7 +22,7 @@ This endpoint provides a `csv` of per-industry total commodity demand as found i
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-industry-commodity-demand/2?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-industry-commodity-demand/2?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

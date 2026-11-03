@@ -22,7 +22,7 @@ This endpoint provides a `csv` of commodity production data for a given commodit
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-industry-institutional-production/3019?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-industry-institutional-production/3019?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

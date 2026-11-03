@@ -24,7 +24,7 @@ This endpoint returns region specific industry data to use as a starting place f
 
 #### 📤 Request
 
-> `GET /api/v1/region/EconomicIndustryData/1?hashId=yDxXX13pxJ`
+> `GET /api/v1/region/EconomicIndustryData/14?hashId=Rgxp47ZPxK`
 
 #### 📤 Request
 

@@ -24,7 +24,7 @@ The columns are `Code`, `Description`, `Commodity Production`, `Byproduct Coeffi
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/region-industry-commodity-production/1?hashId=RgxpAElJaK`
+> `GET /api/v1/regions/export/14/region-industry-commodity-production/1?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

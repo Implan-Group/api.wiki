@@ -69,7 +69,7 @@ There are several different identifiers used to refer to a particular Region.
 ### HashId
 
 A Hash Identifier (`hashid`) is associated with a specific [[Regions]], which may be a country, state, metropolitan statistical area (MSA), county, congressional district (CD), zip code, combined, or customized region. This is a way to identify a geography before economic modeling data (such as multipliers) has been created.
-A HashId is a sequence of letters and numbers, such as `Bzxjpp2YbN` or `rDalqKB8bq`
+A HashId is a sequence of letters and numbers, such as `Rgxp47ZPxK` or `W1aQdZjzxj`
 
 > [!NOTE]
 > `HashId` may be referred to as `HashId`, `hashId`, or `hashid` interchangeably.

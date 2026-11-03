@@ -19,7 +19,7 @@ This endpoint provides a `zip` file containing one `csv` per table on the `Area 
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/study-area-data-area-demographics?hashId=RgxpAElJaK`
+> `GET /api/v1/regions/export/14/study-area-data-area-demographics?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

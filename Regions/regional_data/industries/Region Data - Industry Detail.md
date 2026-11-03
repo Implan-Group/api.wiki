@@ -30,7 +30,7 @@ This endpoint provides a `csv` of data equivalent to the `Region Industries Deta
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/StudyAreaDataIndustryDetail?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/StudyAreaDataIndustryDetail?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

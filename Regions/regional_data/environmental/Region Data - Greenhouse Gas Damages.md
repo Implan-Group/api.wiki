@@ -30,7 +30,7 @@ See the comment on the Region Data - Environmental page for more regarding Envir
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/greenhouse-gas-damages/9pbP1nM0VN?environmentalDataSpecificity=National`
+> `GET /api/v1/regions/export/14/greenhouse-gas-damages/Rgxp47ZPxK?environmentalDataSpecificity=National`
 
 #### 📥 Response
 

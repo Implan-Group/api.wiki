@@ -43,7 +43,7 @@ This endpoint provides a single `.gms` file for use with GAMS systems.
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/region-general-algebraic-modeling-single-file?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/region-general-algebraic-modeling-single-file?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

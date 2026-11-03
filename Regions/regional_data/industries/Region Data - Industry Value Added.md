@@ -22,7 +22,7 @@ This endpoint provides a `csv` of industry value added data for a given industry
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-industry-value-added/2?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-industry-value-added/2?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

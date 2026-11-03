@@ -22,12 +22,11 @@ A list of fully hydrated Region Objects will be returned.
 
 #### 📤 Request
 
-> `POST /api/v1/region/build-and-return/1`
+> `POST /api/v1/region/build-and-return/14`
 
 > ```json
 > [
->     "p0aRdZl0VJ",
->     1905981
+>     "8qaGd873bX"
 > ]
 > ```
 
@@ -36,30 +35,30 @@ A list of fully hydrated Region Objects will be returned.
 > ```json
 > [
 >     {
->         "hashId": "wlx6e9WwVk",
->         "urid": 1905008,
+>         "hashId": "8qaGd873bX",
+>         "urid": 1910232,
 >         "userModelId": null,
->         "modelId": 17026,
+>         "modelId": 309774,
 >         "description": "Marion County, OR",
 >         "modelBuildStatus": "Complete",
->         "employment": 0.0,
->         "output": 0.0,
->         "valueAdded": 0.0,
+>         "employment": 222849.049,
+>         "output": 41583785154.987,
+>         "valueAdded": 24739800675.774,
 >         "isCustomized": false,
 >         "isCombined": false,
 >         "regionType": "County",
->         "datasetId": 98,
->         "datasetDescription": "2023",
+>         "datasetId": 124,
+>         "datasetDescription": "2024",
 >         "parentRegionIds": [
 >             {
 >                 "regionType": "Msa",
->                 "hashId": "W1aQlLzoxj",
->                 "urid": 1862706
+>                 "hashId": "EgxYRY43av",
+>                 "urid": 1862993
 >             },
 >             {
 >                 "regionType": "State",
->                 "hashId": "9pbP1nM0VN",
->                 "urid": 1863644
+>                 "hashId": "Rgxp47ZPxK",
+>                 "urid": 1860086
 >             }
 >         ],
 >         "isMrioAllowed": true,

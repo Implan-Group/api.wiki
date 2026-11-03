@@ -27,12 +27,12 @@ This endpoint initiates a new model build that incorporates user provided indust
 
 #### 📤 Request
 
-> `POST /api/v1/region/build/CustomizeIndustry/1`
+> `POST /api/v1/region/build/CustomizeIndustry/14`
 >
 > ```json
 > {
 >     "modelName": "Customized Model Name",
->     "urid": 2177236,
+>     "urid": 1860086,
 >     "userModelId": null,
 >     "hashId": null,
 >     "customizedIndustryData": [

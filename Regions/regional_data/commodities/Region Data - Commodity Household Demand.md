@@ -21,7 +21,7 @@ This endpoint provides a `csv` of per-household total commodity demand as found 
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/RegionHouseholdCommodityDemand?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/RegionHouseholdCommodityDemand?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

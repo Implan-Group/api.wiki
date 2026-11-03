@@ -27,7 +27,7 @@ The current United States Industry Set is the one with `isDefault` true, and its
 > [
 >     {
 >         "id": 12,
->         "description": "528 Industries",
+>         "description": "528 Industries (latest US)",
 >         "defaultAggregationSchemeId": 14,
 >         "activeStatus": true,
 >         "isDefault": true,

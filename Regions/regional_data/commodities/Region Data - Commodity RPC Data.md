@@ -59,7 +59,7 @@ This endpoint returns region specific average commodity RPC data to use as a sta
 
 #### 📤 Request
 
-> `GET /api/v1/region/EconomicCommodityRPCData/1?hashId=yDxXX13pxJ`
+> `GET /api/v1/region/EconomicCommodityRPCData/14?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 
@@ -100,12 +100,12 @@ This endpoint initiates a new model build that incorporates user provided averag
 
 #### 📤 Request
 
-> `POST /api/v1/region/build/CustomizeAverageRPC/1`
+> `POST /api/v1/region/build/CustomizeAverageRPC/14`
 
 > ```json
 > {
 >     "modelName": "Customized RPC Model Name",
->     "urid": 2177236,
+>     "urid": 1860086,
 >     "userModelId": null,
 >     "hashId": null,
 >     "customizedAverageCommodityRpcData": [

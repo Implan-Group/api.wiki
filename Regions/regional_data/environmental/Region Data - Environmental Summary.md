@@ -38,7 +38,7 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/EnvironmentSummary?hashId=Bzxjpp2YbN`
+> `GET /api/v1/regions/export/14/EnvironmentSummary?hashId=Rgxp47ZPxK`
 
 > ```json
 > {

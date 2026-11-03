@@ -42,7 +42,7 @@ The response will be a `zip` file containing 6 `csvs`:
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/RegionCoreCompetenciesRegionSummary?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/RegionCoreCompetenciesRegionSummary?hashId=Rgxp47ZPxK`
 
 > ```json
 > {

@@ -24,7 +24,7 @@ This endpoint provides a zipped CSV file containing a Region's IxC SAM Output da
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/StudyAreaDataDetailIxCSam?hashId=Bzxjpp2YbN`
+> `GET /api/v1/regions/export/14/StudyAreaDataDetailIxCSam?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

@@ -34,7 +34,7 @@ This endpoint provides a `csv` of occupation averages as found in IMPLAN Cloud u
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/RegionOccupationAverages?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/RegionOccupationAverages?hashId=Rgxp47ZPxK`
 
 > ```json
 > {

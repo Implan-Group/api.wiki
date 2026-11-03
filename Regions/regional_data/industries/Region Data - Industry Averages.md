@@ -47,7 +47,7 @@ The columns are `Display Code`, `Description`, `Industry Code`, `Output per Work
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/industry-averages?hashId=RgxpAElJaK`
+> `GET /api/v1/regions/export/14/industry-averages?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

@@ -27,7 +27,7 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/land-use-damages/9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/land-use-damages/Rgxp47ZPxK`
 
 #### 📥 Response
 
