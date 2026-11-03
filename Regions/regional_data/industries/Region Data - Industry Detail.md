@@ -37,4 +37,4 @@ This endpoint provides a `csv` of data equivalent to the `Region Industries Deta
 > ```csv
 > Industry Code,Description,Total Output,Wage and Salary Employment,Employee Compensation,Proprietor Employment,Proprietor Income,Other Property Income,Taxes on Production and Imports Net of Subsidies
 > 1,Oilseed farming,11246990.0,2.0,67672.0,16.0,2303791.0,3148290.0,-269410.0
-> `> ``
+> ```

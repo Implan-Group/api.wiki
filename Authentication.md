@@ -13,6 +13,7 @@ Continued authentication attempts can result in temporary API bans and/or additi
 - Check a cached token with one cheap call, such as `GET /api/v1/region/RegionTypes`, and request a new token only when that call answers `401`. A `429` or a `503` means slow down, not sign in again.
 - A `503` from `POST /api/auth` can also mean the authentication service is briefly unavailable (wait a minute and try again), or that API access has not been enabled on your account (contact your Customer Success Manager).
 - Keep the cached token out of source control, logs, and screenshots: for 24 hours it is as good as the password that produced it.
+- An access change, such as more Regions, reaches the API without a new token. If it hasn't appeared, Region access refreshes within 30 minutes and other account details within 10 hours.
 
 ---
 

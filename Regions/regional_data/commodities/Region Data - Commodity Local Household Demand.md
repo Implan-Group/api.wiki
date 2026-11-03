@@ -23,7 +23,7 @@ This endpoint provides a `csv` of commodity summary data as found in IMPLAN Clou
 
 > `GET /api/v1/regions/export/14/RegionHouseholdLocalCommodityDemand?hashId=Rgxp47ZPxK`
 
-#### 📤 Request
+#### 📥 Response
 
 > ```csv
 > Commodity Code,Description,10001 Households LT15k,10002 Households 15-30k,10003 Households 30-40k,10004 Households 40-50k,10005 Households 50-70k,10006 Households 70-100k,10007 Households 100-150k,10008 Households 150-200k,10009 Households GT200k,Total

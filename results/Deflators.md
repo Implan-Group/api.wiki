@@ -47,7 +47,7 @@ This endpoint provides a list of possible Dollar Year Deflators that can be appl
 
 #### 📤 Request
 
-> `GET /api/v1/deflators/14/119/1`
+> `GET /api/v1/deflators/14/124/1`
 
 #### 📥 Response
 
@@ -56,13 +56,13 @@ This endpoint provides a list of possible Dollar Year Deflators that can be appl
 >     {
 >         "dollar_year": 1997,
 >         "code": 1,
->         "value": 0.910752133185447,
+>         "value": 0.530023236850435,
 >         "description": "Oilseed farming"
 >     },
 >     {
 >         "dollar_year": 1997,
 >         "code": 2,
->         "value": 0.749072436159115,
+>         "value": 0.45498608221315,
 >         "description": "Grain farming"
 >     }
 > ]

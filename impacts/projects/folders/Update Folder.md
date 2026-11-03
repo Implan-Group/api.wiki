@@ -38,7 +38,7 @@ The endpoint updates an existing Project Folder.
 
 > ```json
 > {
->     "id": 591,
+>     "id": "591",
 >     "Title": "Updated Folder Title",
 >     "ParentId": 590
 > }

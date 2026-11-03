@@ -56,6 +56,5 @@ The response will be a `zip` file containing 6 `csvs`:
 #### 📥 Response
 
 > ```
-
-# The response is a zip file with the default name `RegionCoreCompetenciesIndustrySummary-IndustryCode-#.zip` that contains 6 files.
-```
+> # The response is a zip file with the default name `RegionCoreCompetenciesIndustrySummary-IndustryCode-#.zip` that contains 6 files.
+> ```

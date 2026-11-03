@@ -166,6 +166,7 @@ Events describe the economic activity a [[Project|Projects]] analyzes. Each Even
 | localPurchasePercentage    | float❔ | The percentage of this Industry that is purchased locally (defaults to 1.0 = 100%).            |
 | isSam                      | bool    | If an LPP is specified, this must be `false`, set to `true` to use the LPP defined in the SAM. |
 | spendingPatternDatasetId   | int❔   | The Dataset that provides the spending pattern. Defaults to the user's dataset when omitted. |
+| spendingPatternRegionUrid  | int❔   | The URID of the Region whose spending pattern to use. Required in a Canadian or International project, and refused in a United States one. |
 | spendingPatternValueType   | str     | One of `IntermediateExpenditure` or `Output`.                                                  |
 | spendingPatternCommodities | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects.                                                |
 
@@ -210,6 +211,7 @@ Events describe the economic activity a [[Project|Projects]] analyzes. Each Even
 | totalOutput                 | float❔ | Total Output (Intermediate Inputs + Total Value Added). |
 | isSam                       | bool    | Whether the local purchase percentage is a SAM (Social Accounting Matrix) value. |
 | spendingPatternDatasetId    | int❔   | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
+| spendingPatternRegionUrid   | int❔   | The URID of the Region whose spending pattern to use. Leave it out in a United States project. A Canadian or International project refuses to run until it is set. |
 | spendingPatternValueType    | str     | One of `IntermediateExpenditure` or `Output`.       |
 | isLocalEmployeeCompensation | bool    | Whether the supplied Employee Compensation is a local value. |
 | isFteEmployment             | bool    | Whether `totalEmployment` is expressed as full-time equivalents (FTE). Setting this (or `isWageAndSalary`) requires FTE/Wage-and-Salary conversion data to exist for the Industry Set, otherwise the request fails validation. |
@@ -278,9 +280,9 @@ Events describe the economic activity a [[Project|Projects]] analyzes. Each Even
 | grossOperatingSurplus          | float❔ | The Industry's gross operating surplus. |
 | otherTaxOnProductionAndImports | float❔ | Other Taxes on Production and Imports, net of subsidies. |
 | isSpendingPatternEdited        | bool    | Whether the spending pattern has been edited from its default. |
-| spendingPatternRegionUrid      | int❔   | The URID of the Region whose spending pattern to use, when sourcing the pattern from another Region. |
+| spendingPatternRegionUrid      | int❔   | The URID of the Region whose spending pattern to use. The project refuses to run until it is set. |
 | isSam                          | bool    | Accepted but ignored for international analyses - the local purchase percentage is never treated as a SAM value here. |
-| spendingPatternDatasetId       | float❔ | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
+| spendingPatternDatasetId       | int❔   | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
 | spendingPatternValueType       | str     | One of `IntermediateExpenditure` or `Output`.       |
 | isLocalEmployeeCompensation    | bool    | Whether the supplied Employee Compensation is a local value. |
 | spendingPatternCommodities     | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects.     |
@@ -303,7 +305,7 @@ Events describe the economic activity a [[Project|Projects]] analyzes. Each Even
 | isSpendingPatternEdited        | bool    | Whether the spending pattern has been edited from its default. |
 | spendingPatternRegionUrid      | int❔   | The URID of the Region whose spending pattern to use, when sourcing the pattern from another Region. |
 | isSam                          | bool    | Accepted but ignored for international analyses - the local purchase percentage is never treated as a SAM value here. |
-| spendingPatternDatasetId       | float❔ | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
+| spendingPatternDatasetId       | int❔   | The Dataset that provides the intermediate-input spending pattern. Defaults to the user's dataset when omitted. |
 | spendingPatternValueType       | str     | One of `IntermediateExpenditure` or `Output`.   |
 | isLocalEmployeeCompensation    | bool    | Whether the supplied Employee Compensation is a local value. |
 | spendingPatternCommodities     | array[Spending Pattern Commodity] | A list of `Spending Pattern Commodity` objects. |

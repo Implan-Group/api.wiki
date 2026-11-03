@@ -44,7 +44,7 @@ A walkthrough that uploads a template from C#, Python, or R is in [ImportEvents.
 
 > `POST /api/v1/impact/project/import/03be9dc4-bad7-4d9c-92f9-184c4388ad56`
 
-> !![A filled Event Template](images/EventTemplate_Sample.png)
+> ![A filled Event Template](images/EventTemplate_Sample.png)
 
 #### 📥 Response
 

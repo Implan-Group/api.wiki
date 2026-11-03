@@ -25,7 +25,7 @@ The API is available at https://api.implan.com, all endpoints are listed in thes
 
 - [[Requests]]
 - [[Responses]]
-- [OpenAPI specification](https://github.com/Implan-Group/api/blob/main/openapi/impact-api-v1.json): an OpenAPI 3.1 document for every endpoint in these pages, generated from the API and checked against the production gateway. Import it into Postman, Swagger UI, or a client generator.
+- [OpenAPI specification](https://github.com/Implan-Group/api/blob/main/openapi/impact-api-v1.json): an OpenAPI 3.1 document for the endpoints in these pages, generated from the API and checked against the production gateway. Two routes are documented here but not yet in it: [[Results - Totals]] and the CSV upload on [[Combine Regions]]. Import it into Postman, Swagger UI, or a client generator.
 
 ---
 

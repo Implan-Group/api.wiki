@@ -23,7 +23,7 @@ using var response = await client.PostAsJsonAsync("https://api.implan.com/api/au
 response.EnsureSuccessStatusCode();
 
 // the response is the bearer token, in the form "Bearer {token}"
-string token = await response.Content.ReadAsStringAsync();
+string token = (await response.Content.ReadAsStringAsync()).Trim();
 
 // a record to hold the credentials; it is sent as {"username": ..., "password": ...}
 public record Credentials(string Username, string Password);
@@ -79,15 +79,22 @@ token <- trimws(resp_body_string(response))
 
 ```java
 // Unirest 4 (com.konghq:unirest-java-core) and Jackson 2 (com.fasterxml.jackson.core:jackson-databind)
+import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import java.util.Map;
 import kong.unirest.core.HttpResponse;
 import kong.unirest.core.Unirest;
 
 // Jackson writes the JSON body, so a password containing " or \ is escaped correctly
-String body = new ObjectMapper().writeValueAsString(Map.of(
-  "username", "{username}",
-  "password", "{password}"));
+String body;
+try {
+  body = new ObjectMapper().writeValueAsString(Map.of(
+    "username", "{username}",
+    "password", "{password}"));
+} catch (JsonProcessingException e) {
+  // Jackson declares this checked exception; a map of two strings does not raise it
+  throw new IllegalStateException(e);
+}
 
 HttpResponse<String> response = Unirest.post("https://api.implan.com/api/auth")
   .header("Content-Type", "application/json")

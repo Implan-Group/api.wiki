@@ -17,11 +17,8 @@ This endpoint allows for the creation of custom [[Regions]] by combining existin
 | Property    | Type       | Details                                                   |
 | ----------- | ---------- | --------------------------------------------------------- |
 | description | str        | A description for the newly combined region.              |
-| hashids     | array[str] | A list of all the HashIds for all the Regions to combine. |
+| hashIds     | array[str] | A list of all the HashIds for all the Regions to combine. |
 | urids       | array[int] | A list of all the Urids for all the Regions to combine.   |
-
-> [!WARNING]
-> You may only specify `hashids` or `urids` _not_ both.
 
 ---
 

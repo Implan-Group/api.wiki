@@ -22,7 +22,7 @@ This endpoint provides a list of possible Dollar Year Deflators that can be appl
 
 #### 📤 Request
 
-> `GET /api/v1/dollarYears/14/119`
+> `GET /api/v1/dollarYears/14/124`
 
 #### 📥 Response
 
