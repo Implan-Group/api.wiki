@@ -1,4 +1,6 @@
-# Get All User Regions
+# Get User Regions
+
+Returns every combined and customized [[User Region|User Regions]] the authenticated user owns.
 
 ---
 
@@ -6,14 +8,17 @@
 
 Returns a list of all of the current user's combined and customized Regions.
 
+> [!WARNING]
+> On an account with many custom Aggregation Schemes this call can answer `503 Service Unavailable` while IMPLAN rebuilds its region cache, and the first request can take longer than the gateway's 30-second limit. Wait a few minutes and try again, or use [[Get User Regions by Aggregation Scheme]], which is narrower and more reliable.
+
 | Parameter           | Spec  | Type | Details                                                        |
 | ------------------- | ----- | ---- | -------------------------------------------------------------- |
-| aggregationSchemeId | query | int❔ | The [Aggregation Scheme Id](aggregation_schemes) to filter by. |
-| datasetId           | query | int❔ | The [Data Set Id](datasets) to filter by.                      |
+| aggregationSchemeId | query | int❔ | The [[Aggregation Scheme Id|Aggregation Schemes]] to filter by. |
+| datasetId           | query | int❔ | The [[Dataset Id|Datasets]] to filter by.                      |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -44,6 +49,6 @@ Returns a list of all of the current user's combined and customized Regions.
 >         "regionTypeDescription": "County",
 >         "geoId": "41019",
 >         "isMrioAllowed": true
->     },
+>     }
 > ]
 > ```

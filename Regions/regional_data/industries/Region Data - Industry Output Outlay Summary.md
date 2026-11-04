@@ -1,4 +1,6 @@
-# Region Industry Output - Outlay Summary
+# Region Data - Industry Output Outlay Summary
+
+Exports a Region's Industry output and outlay summary as a CSV file.
 
 ---
 
@@ -18,11 +20,11 @@ This endpoint provides a `csv` of industry output/outlay data as found in IMPLAN
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-industry-output-outlay-summary?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-industry-output-outlay-summary?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

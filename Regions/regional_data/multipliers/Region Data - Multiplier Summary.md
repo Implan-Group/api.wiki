@@ -1,4 +1,6 @@
-# Region Multipliers - Summary
+# Region Data - Multiplier Summary
+
+Exports a Region's summary multipliers as a CSV file.
 
 ---
 
@@ -12,15 +14,15 @@ This endpoint provides a `csv` of summary multipliers of an effect type and indu
 | hashId              | query | str❔ | The `HashId` of the Region to filter by.                                       |
 | urid                | query | int❔ | The `Urid` of the Region to filter by.                                         |
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by.                                  |
-| effectType          | query | str   | The [[Region Data - Multipliers#effect-type]] of the multipliers. |
+| effectType          | query | str   | The [[Effect Type|Region Data - Multipliers#-effect-type]] of the multipliers. |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-multipliers-summary?hashId=9EbJv6yJb0&effectType=Output`
+> `GET /api/v1/regions/export/14/region-multipliers-summary?hashId=Rgxp47ZPxK&effectType=Output`
 
 #### 📥 Response
 

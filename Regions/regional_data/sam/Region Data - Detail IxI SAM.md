@@ -1,4 +1,6 @@
-# Region - Study Area Detail - IxI SAM
+# Region Data - Detail IxI SAM
+
+Exports a Region's detailed Industry-by-Industry SAM as a ZIP file.
 
 ---
 
@@ -18,11 +20,11 @@ This endpoint provides a zipped CSV file containing a Region's IxI SAM Output da
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/StudyAreaDataDetailIxISam?hashId=Bzxjpp2YbN`
+> `GET /api/v1/regions/export/14/StudyAreaDataDetailIxISam?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

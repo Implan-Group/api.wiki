@@ -1,4 +1,6 @@
-# Region Institution Industry Demand
+# Region Data - Institution Industry Demand
+
+Exports a Region's institutional demand for Industries as a CSV file.
 
 ---
 
@@ -13,17 +15,19 @@ This endpoint provides a `csv` of institution industry demand data for a given i
 | urid                | query | int❔ | The `Urid` of the Region to filter by.        |
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by. |
 
-> [!NOTE]<br>
-> **CANADA**: Use `api/v1/regions/export/can/{aggregationSchemeId}}/region-institution-industry-demand`.<br>
-> **INTL**: Use `api/v1/regions/export/intl/{aggregationSchemeId}}/region-institution-industry-demand`.
+> [!NOTE]
+> **CANADA**: Use `/api/v1/regions/export/can/{aggregationSchemeId}/region-institution-industry-demand`.<br>
+> **INTL**: Use `/api/v1/regions/export/intl/{aggregationSchemeId}/region-institution-industry-demand`.
+>
+> This route refuses a Canadian or International Aggregation Scheme with `422 Unprocessable Content`.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-institution-industry-demand?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-institution-industry-demand?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

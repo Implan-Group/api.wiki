@@ -10,10 +10,10 @@ For custom [[Aggregation Schemes]], returns the mappings of customized industrie
 | :----------------- | :--- | :-------------------------------------- |
 | displayCode        | str  | A display code for the custom Industry. |
 | displayDescription | str  | A description for the custom Industry.  |
-| codeFrom           | int  |                                         |
-| codeTo             | int  |                                         |
-| industryIdFrom     | int  |                                         |
-| industryIdTo       | int  |                                         |
+| codeFrom           | int  | The first base IMPLAN industry code in the mapped range. |
+| codeTo             | int  | The last base IMPLAN industry code in the mapped range. |
+| industryIdFrom     | int  | The first base IMPLAN industry identifier in the mapped range. |
+| industryIdTo       | int  | The last base IMPLAN industry identifier in the mapped range. |
 
 ---
 
@@ -25,7 +25,7 @@ For custom [[Aggregation Schemes]], returns the mappings of customized industrie
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -42,6 +42,6 @@ For custom [[Aggregation Schemes]], returns the mappings of customized industrie
 >         "codeTo": 3,
 >         "industryIdFrom": 4640,
 >         "industryIdTo": 4640
->     },
+>     }
 > ]
 > ```

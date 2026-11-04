@@ -1,4 +1,6 @@
-# Region Occupations - Summary
+# Region Data - Occupation Summary
+
+Exports a Region's Occupation Summary as a CSV file.
 
 ---
 
@@ -23,21 +25,21 @@ This endpoint provides a `csv` of occupation summary as found in IMPLAN Cloud un
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by. |
 | body                | body  | str   | An `Export Request` object.                   |
 
-> [!NOTE]<br>
+> [!NOTE]
 > **CANADA**: Use `api/v1/regions/export/{aggregationSchemeId}/RegionOccupationSummaryCanada`.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/RegionOccupationSummary?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/RegionOccupationSummary?hashId=Rgxp47ZPxK`
 
 > ```json
 > {
->   "occupationDataYear": 2023,
->   "occupationAggregationLevel": 3
+>     "occupationDataYear": 2023,
+>     "occupationAggregationLevel": 3
 > }
 > ```
 

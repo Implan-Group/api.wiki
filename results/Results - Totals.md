@@ -1,4 +1,4 @@
-# Result Totals
+# Results - Totals
 
 This endpoint provides final result totals for an Impact, as Direct, Indirect, and Induced estimates for several outputs.
 
@@ -8,26 +8,26 @@ This endpoint provides final result totals for an Impact, as Direct, Indirect, a
 
 | Property                       | Type  | Details |
 | ------------------------------ | ----- | ------- |
-| runId                          | int   |         |
-| regionName                     | str   |         |
-| dataYear                       | int   |         |
-| impactType                     | str   |         |
-| impactTypeId                   | int   |         |
-| output                         | float |         |
-| employment                     | float |         |
-| wagesalaryemployment           | float |         |
-| proprietoremployment           | float |         |
-| laborIncome                    | float |         |
-| employeeCompensation           | float |         |
-| proprietorIncome               | float |         |
-| otherPropertyTypeIncome        | float |         |
-| taxOnProductionAndImports      | float |         |
-| subCountyGeneralTaxes          | float |         |
-| subCountySpecialDistrictsTaxes | float |         |
-| countyTaxes                    | float |         |
-| stateTaxes                     | float |         |
-| federalTaxes                   | float |         |
-| totalTaxes                     | float |         |
+| runId                          | int   | The identifier of the impact run these results belong to. |
+| regionName                     | str   | The name of the Region the results are reported for. |
+| dataYear                       | int   | The Data Year of the IMPLAN Dataset used for the run. |
+| impactType                     | str   | The impact type the row represents: `Direct`, `Indirect`, or `Induced`. |
+| impactTypeId                   | int   | The numeric identifier of the impact type. |
+| output                         | float | Total Output: the value of production. |
+| employment                     | float | Total employment, in jobs: an annual average of full-time and part-time jobs. |
+| wagesalaryemployment           | float | Wage and salary employment, in jobs. |
+| proprietoremployment           | float | Proprietor (self-employed) Employment. |
+| laborIncome                    | float | Total labor income: employee compensation plus proprietor income. |
+| employeeCompensation           | float | Employee compensation: wages, salaries, and benefits. |
+| proprietorIncome               | float | Proprietor income: the income of self-employed workers. |
+| otherPropertyTypeIncome        | float | Other property type income: corporate profits, rents, dividends, and interest. |
+| taxOnProductionAndImports      | float | Taxes on production and imports, less subsidies. |
+| subCountyGeneralTaxes          | float | Sub-county general government tax revenue. |
+| subCountySpecialDistrictsTaxes | float | Sub-county special district tax revenue. |
+| countyTaxes                    | float | County tax revenue. |
+| stateTaxes                     | float | State tax revenue. |
+| federalTaxes                   | float | Federal tax revenue. |
+| totalTaxes                     | float | Total tax revenue across all levels of government. |
 
 ---
 
@@ -40,7 +40,7 @@ This endpoint provides final result totals for an Impact, as Direct, Indirect, a
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -71,5 +71,6 @@ This endpoint provides final result totals for an Impact, as Direct, Indirect, a
 >         "stateTaxes": 305684.8348221214,
 >         "federalTaxes": 3577768.462463037,
 >         "totalTaxes": 4148734.0824179705
->     },
+>     }
+> ]
 > ```

@@ -1,5 +1,7 @@
 # Delete Group
 
+Deletes a [[Group|Groups]] from a [[Project|Projects]].
+
 ---
 
 # `DELETE /api/v1/impact/project/{projectId}/group/{groupId}`
@@ -14,7 +16,7 @@ The response will simply be a `200 OK` if the Group has been deleted.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

@@ -1,10 +1,10 @@
 # Event Types
 
-Depending on the country being used for the Project, different Event Types are available.
+The Event Types available depend on the Project's Aggregation Scheme, and [[Get Event Types]] lists the ones a particular Project accepts. The lists below are by country.
 
 ---
 
-## 📋United States Options
+## 📋 United States Options
 
 - `IndustryOutput`
 - `IndustryEmployment`

@@ -1,5 +1,7 @@
 # Get Event
 
+Returns a single [[Event|Events]] from a [[Project|Projects]].
+
 ---
 
 # `GET /api/v1/impact/project/{projectId}/event/{eventId}`
@@ -13,7 +15,7 @@ This endpoint retrieves an existing Event Object.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

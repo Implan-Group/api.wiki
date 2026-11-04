@@ -1,4 +1,6 @@
-# Region Environmental - Details
+# Region Data - Environmental Details
+
+Exports a Region's environmental detail as a CSV file.
 
 > [!NOTE]
 > Unlike many other endpoints, one of `hashId`, `urid`, or `userModelId` _must_ be specified for any of these endpoints. Failure to specify exactly one of those values will result in an error.
@@ -18,9 +20,9 @@ See the comment on the Region Data - Environmental page for more regarding Envir
 - [[Region Data - Environmental]]
 ---
 
-## 📋Environment Categories
+## 📋 Environment Categories
 
-#### 🔗Links:
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/20259830843163-Using-Environmental-Data
 - https://support.implan.com/hc/en-us/articles/20259678008347-2023-Environmental-Release-Notes
 
@@ -60,18 +62,22 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/EnvironmentDetail?hashId=Bzxjpp2YbN`
+> `GET /api/v1/regions/export/14/EnvironmentDetail?hashId=Rgxp47ZPxK`
 
 > ```json
 > {
->   "environmentReleaseString": "2024",
->   "industryCodes": [1,2,3],
->   "environmentCategory": "Greenhouse Gases",
->   "environmentalDataSpecificity": "National"
+>     "environmentReleaseString": "2024",
+>     "industryCodes": [
+>         1,
+>         2,
+>         3
+>     ],
+>     "environmentCategory": "Greenhouse Gases",
+>     "environmentalDataSpecificity": "National"
 > }
 > ```
 

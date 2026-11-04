@@ -1,5 +1,7 @@
 # Get Folders
 
+Returns every [[Project Folder|Project Folders]] the authenticated user owns.
+
 ---
 
 # `GET /api/v1/impact/folder`
@@ -8,7 +10,7 @@ This endpoint returns all Project Folders that the current user Owns.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -31,6 +33,6 @@ This endpoint returns all Project Folders that the current user Owns.
 >         "created": "2025-08-12T14:19:51",
 >         "ownerId": 1000,
 >         "parentId": null
->     },
+>     }
+> ]
 > ```
-

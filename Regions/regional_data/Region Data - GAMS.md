@@ -1,4 +1,4 @@
-# Regional Data - General Algebraic Modeling System (GAMS)
+# Region Data - GAMS
 
 These endpoints provide the [GAMS](https://www.gams.com/) data for a particular Region.
 
@@ -14,9 +14,9 @@ This endpoint provides a zip file containing several GAMS `.dat` files for use w
 | Parameter           | Spec  | Type | Details                                                 |
 | ------------------- | ----- | ---- | ------------------------------------------------------- |
 | aggregationSchemeId | route | int  | The [[Aggregation Schemes]] to filter by.               |
-| hashId              | query | str❔ | The [[Regions#HashId]] of the Region to filter by.      |
-| urid                | query | int❔ | The [[Regions#URID]] of the Region to filter by.        |
-| userModelId         | query | int❔ | The [[Regions#UserModelId]] of the Region to filter by. |
+| hashId              | query | str❔ | The [[HashId|Regions#hashid]] of the Region to filter by.      |
+| urid                | query | int❔ | The [[URID|Regions#urid]] of the Region to filter by.        |
+| userModelId         | query | int❔ | The [[UserModelId|Regions#usermodelid]] of the Region to filter by. |
 
 > [!CAUTION]
 > Exactly _one_ of `hashId`, `urid`, or `userModelId` _must_ be specified.
@@ -30,20 +30,20 @@ This endpoint provides a single `.gms` file for use with GAMS systems.
 | Parameter           | Spec  | Type  | Details                                                               |
 | ------------------- | ----- | ----- | --------------------------------------------------------------------- |
 | aggregationSchemeId | route | int   | The [[Aggregation Schemes]] to filter by.               |
-| hashId              | query | str❔ | The [[Regions#HashId]] of the Region to filter by.      |
-| urid                | query | int❔ | The [[Regions#URID]] of the Region to filter by.        |
-| userModelId         | query | int❔ | The [[Regions#UserModelId]] of the Region to filter by. |
+| hashId              | query | str❔ | The [[HashId|Regions#hashid]] of the Region to filter by.      |
+| urid                | query | int❔ | The [[URID|Regions#urid]] of the Region to filter by.        |
+| userModelId         | query | int❔ | The [[UserModelId|Regions#usermodelid]] of the Region to filter by. |
 
 > [!CAUTION]
 > Exactly _one_ of `hashId`, `urid`, or `userModelId` _must_ be specified.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/region-general-algebraic-modeling-single-file?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/region-general-algebraic-modeling-single-file?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

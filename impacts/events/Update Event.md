@@ -1,5 +1,7 @@
 # Update Event
 
+Updates an [[Event|Events]] in a [[Project|Projects]].
+
 ---
 
 # `PUT /api/v1/impact/project/{projectId}/event/{eventId}`
@@ -17,7 +19,7 @@ This endpoint modifies an existing Event.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 🏛️ Original Event
 
@@ -48,10 +50,12 @@ This endpoint modifies an existing Event.
 > ```json
 > {
 >     "ImpactEventType": "HouseholdIncome",
->     "Title" : "Example Household Income Event",
+>     "Title": "Example Household Income Event",
 >     "HouseholdIncomeCode": 10001,
->     "Value" : 14700.5,
->     "Tags": ["changed"]
+>     "Value": 14700.5,
+>     "Tags": [
+>         "changed"
+>     ]
 > }
 > ```
 

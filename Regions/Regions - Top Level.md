@@ -1,5 +1,7 @@
 # Regions - Top Level
 
+Returns the top-level [[Region|Regions]] for an [[Aggregation Scheme|Aggregation Schemes]] and [[Dataset|Datasets]].
+
 ---
 
 # `GET /api/v1/region/{aggregationSchemeId}/{datasetId}`
@@ -13,29 +15,29 @@ This endpoint returns all of the top-level (largest grouping geographically) Reg
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/region/1/119`
+> `GET /api/v1/region/14/124`
 
 #### 📥 Response
 
 > ```json
 > {
->     "hashId": "WNaovyKGxO",
->     "urid": 1797380,
+>     "hashId": "ANb3mLyAxe",
+>     "urid": 1861921,
 >     "userModelId": null,
 >     "description": "United States (US Totals)",
->     "modelId": null,
->     "modelBuildStatus": "NotBuilt",
->     "employment": 201969200.00000012,
->     "output": 37279974775902.9,
->     "valueAdded": 21539982000000.0,
->     "aggregationSchemeId": 1,
->     "datasetId": 119,
->     "datasetDescription": "2019",
->     "fipsCode": "00000",
+>     "modelId": 306791,
+>     "modelBuildStatus": "Complete",
+>     "employment": 218818956.72,
+>     "output": 50474268245671.195,
+>     "valueAdded": 29298013999999.99,
+>     "aggregationSchemeId": 14,
+>     "datasetId": 124,
+>     "datasetDescription": "2024",
+>     "fipsCode": null,
 >     "provinceCode": null,
 >     "m49Code": "840",
 >     "regionType": "Country",

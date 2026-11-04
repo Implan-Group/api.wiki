@@ -1,4 +1,6 @@
-# Run Impact
+# Run Impact Analysis
+
+Starts an impact analysis run for a [[Project|Projects]] and returns the run's identifier.
 
 ---
 
@@ -16,11 +18,11 @@ When the analysis is successfully started, the response will be an `int` `Impact
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `POST /api/v1/impact/project/8e20454a-d7c1-4521-ad53-1624dcef974a`
+> `POST /api/v1/impact/8e20454a-d7c1-4521-ad53-1624dcef974a`
 
 #### 📥 Response
 

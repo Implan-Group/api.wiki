@@ -1,4 +1,6 @@
-# Region Commodities - Industry Institutional Production
+# Region Data - Commodity Production
+
+Exports the Industry and institutional production of one Commodity in a Region as a CSV file.
 
 ---
 
@@ -16,11 +18,11 @@ This endpoint provides a `csv` of commodity production data for a given commodit
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-industry-institutional-production/3019?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-industry-institutional-production/3019?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

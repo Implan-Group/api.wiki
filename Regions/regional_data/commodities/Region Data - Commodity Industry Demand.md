@@ -1,4 +1,6 @@
-# Region Commodities - Industry Demand
+# Region Data - Commodity Industry Demand
+
+Exports the Industry demand for one Commodity in a Region as a CSV file.
 
 ---
 
@@ -16,11 +18,11 @@ This endpoint provides a `csv` of industry demand data for a given commodity as 
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-commodity-industry-demand/3019?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-commodity-industry-demand/3019?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

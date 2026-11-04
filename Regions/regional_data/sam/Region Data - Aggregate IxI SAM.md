@@ -1,10 +1,12 @@
-# Region - Study Area Detail - Aggregate IxI SAM
+# Region Data - Aggregate IxI SAM
+
+Exports a Region's aggregate Industry-by-Industry SAM as a CSV file.
 
 ---
 
 # `GET /api/v1/regions/export/{aggregationSchemeId}/study-area-data-aggregate-ixi-sam`
 
-This endpoint provides a zipped CSV file containing a Region's Aggregate IxI SAM Output data as found in IMPLAN Cloud under `Regions -> Industry Accounts -> IxI Social Accounting Matrix -> Aggregate IxI SAM`.
+This endpoint provides a CSV file of a Region's Aggregate IxI SAM Output data as found in IMPLAN Cloud under `Regions -> Industry Accounts -> IxI Social Accounting Matrix -> Aggregate IxI SAM`.
 
 | Parameter           | Spec  | Type  | Details                                       |
 | ------------------- | ----- | ----- | --------------------------------------------- |
@@ -18,11 +20,11 @@ This endpoint provides a zipped CSV file containing a Region's Aggregate IxI SAM
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/study-area-data-aggregate-ixi-sam?hashId=Bzxjpp2YbN`
+> `GET /api/v1/regions/export/14/study-area-data-aggregate-ixi-sam?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

@@ -1,5 +1,7 @@
 # Get Shared Projects
 
+Returns the [[Projects]] other users have shared with the authenticated user.
+
 ---
 
 # `GET /api/v1/impact/project/shared`
@@ -8,7 +10,7 @@ This endpoint retrieves the specifications for all Projects shared with the curr
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -26,5 +28,6 @@ This endpoint retrieves the specifications for all Projects shared with the curr
 >         "isMrio": false,
 >         "folderId": null,
 >         "lastImpactRunId": 420980
->     },
+>     }
+> ]
 > ```

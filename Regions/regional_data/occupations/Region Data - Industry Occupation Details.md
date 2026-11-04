@@ -1,4 +1,6 @@
-# Region Industry Occupations - Details
+# Region Data - Industry Occupation Details
+
+Exports the occupation details of one Industry in a Region as a CSV file.
 
 ---
 
@@ -9,7 +11,7 @@
 | occupationAggregationLevel | str or int | The code or name of the `Aggregation Level`.     |
 | occupationDataYear         | int        | The `Data Year` to be used.                      |
 | industryCode               | int        | The `Industry Code` for the Industry.            |
-| occupationCodeFilter       | array      | A list of `Occupation Codes` used for filtering. |
+| occupationCodeFilter       | array[str]❔ | A list of `Occupation Codes` used for filtering. |
 
 ---
 
@@ -25,23 +27,27 @@ This endpoint provides a `csv` of industry occupation details as found in IMPLAN
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by. |
 | body                | body  | str   | An `Export Request` object.                   |
 
-> [!NOTE]<br>
+> [!NOTE]
 > **CANADA**: Use `api/v1/regions/export/{aggregationSchemeId}/RegionIndustryOccupationDetailCanada`.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/RegionIndustryOccupationDetail?hashId=9pbP1nM0VN`
+> `GET /api/v1/regions/export/14/RegionIndustryOccupationDetail?hashId=Rgxp47ZPxK`
 
 > ```json
 > {
->   "occupationDataYear": 2023,
->   "occupationAggregationLevel": 3,
->   "industryCode": 1,
->   "occupationCodeFilter": ["11-1000", "37-2000", "51-1000"]
+>     "occupationDataYear": 2023,
+>     "occupationAggregationLevel": 3,
+>     "industryCode": 1,
+>     "occupationCodeFilter": [
+>         "11-1000",
+>         "37-2000",
+>         "51-1000"
+>     ]
 > }
 > ```
 

@@ -1,4 +1,6 @@
-# Region Environmental - Summary
+# Region Data - Environmental Summary
+
+Exports a Region's environmental summary as a CSV file.
 
 > [!NOTE]
 > Unlike many other endpoints, one of `hashId`, `urid`, or `userModelId` _must_ be specified for any of these endpoints. Failure to specify exactly one of those values will result in an error.
@@ -32,16 +34,20 @@ This endpoint provides a CSV file containing environmental data as found in IMPL
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/EnvironmentSummary?hashId=Bzxjpp2YbN`
+> `GET /api/v1/regions/export/14/EnvironmentSummary?hashId=Rgxp47ZPxK`
 
 > ```json
 > {
 >     "environmentReleaseString": "2024",
->     "industryCodes": [1,2,3],
+>     "industryCodes": [
+>         1,
+>         2,
+>         3
+>     ],
 >     "environmentalDataSpecificity": "National"
 > }
 > ```

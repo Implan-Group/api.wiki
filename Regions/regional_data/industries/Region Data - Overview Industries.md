@@ -1,4 +1,6 @@
-# Region Overview - Industries
+# Region Data - Overview Industries
+
+Exports an overview of a Region's Industries as a CSV file.
 
 ---
 
@@ -18,15 +20,15 @@ This endpoint provides a `csv` of data equivalent to the `Industries` table foun
 
 > [!NOTE]
 > This endpoint can also be used for Canadian Regions.
-> **INTL**: Use `api/v1/regions/export/intl/{aggregationSchemeId}}/RegionOverviewIndustries`.
+> **INTL**: Use `/api/v1/regions/export/intl/{aggregationSchemeId}/RegionOverviewIndustries`. For an International Region this route returns `Average Proprietor Income per Proprietor` as zero or empty for most Industries.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/RegionOverviewIndustries?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/RegionOverviewIndustries?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

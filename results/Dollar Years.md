@@ -1,6 +1,8 @@
 # Dollar Years
 
-#### 🔗Links
+Returns the Dollar Years available for an [[Aggregation Scheme|Aggregation Schemes]] and [[Dataset|Datasets]].
+
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/360038800833-Dollar-Year
 
 ---
@@ -16,11 +18,11 @@ This endpoint provides a list of possible Dollar Year Deflators that can be appl
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/dollarYears/14/119`
+> `GET /api/v1/dollarYears/14/124`
 
 #### 📥 Response
 
@@ -31,7 +33,6 @@ This endpoint provides a list of possible Dollar Year Deflators that can be appl
 >     1999,
 >     2000,
 >     2001,
-> 	...
 >     2056,
 >     2057,
 >     2058,

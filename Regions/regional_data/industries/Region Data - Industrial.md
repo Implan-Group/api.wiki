@@ -1,4 +1,6 @@
-# Regional Data - Industrial
+# Region Data - Industrial
+
+These endpoints export a built Region's Industry data, and read and customize it.
 
 ---
 
@@ -10,6 +12,8 @@
 - [[Region Data - Overview Industries]]
 - [[Region Data - Industry Detail]]
 - [[Region Data - Industry Summary]]
+- [[Region Data - Industry Averages]]
+- [[Region Data - General Information]]
 
 - [[Industry Data]]
 - [[Customize Industry]]

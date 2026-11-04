@@ -1,23 +1,25 @@
 # Update Group
 
+Updates a [[Group|Groups]] in a [[Project|Projects]].
+
 > [!NOTE]
-> You can change any detail in a [[Groups#The Group Object]].
+> You can change any detail in a [[Group|Groups#-the-group-object]].
 
 ---
 
 # `PUT /api/v1/impact/project/{projectId}/group/{groupId}`
 
-This endpoint modifies an existing [Group](groups).
+This endpoint modifies an existing [[Group|Groups]].
 
 | Parameter | Spec  | Type | Details                     |
 | --------- | ----- | ---- | --------------------------- |
 | projectId | route | guid | The Project's identifier.   |
-| eventId   | route | guid | The Event's identifier.     |
+| groupId   | route | guid | The Group's identifier.     |
 | body      | body  | str  | The updated `Group Object`. |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 🏛️ Original
 
@@ -25,14 +27,14 @@ This endpoint modifies an existing [Group](groups).
 > {
 >     "id": "1d81eeec-1ace-4fbc-a90f-1189e32e6061",
 >     "projectId": "03be9dc4-bad7-4d9c-92f9-184c4388ad56",
->     "hashId": "9EbJv6yJb0",
->     "urid": 1324982,
+>     "hashId": "Rgxp47ZPxK",
+>     "urid": 1860086,
 >     "userModelId": null,
->     "modelId": 3879,
+>     "modelId": 306900,
 >     "title": "Example Group",
 >     "dollarYear": 2021,
 >     "scalingFactor": 1.0,
->     "datasetId": 83,
+>     "datasetId": 124,
 >     "groupEvents": [
 >         {
 >             "eventId": "840f5441-c747-4875-ad82-ca2977ae57c7",
@@ -44,13 +46,13 @@ This endpoint modifies an existing [Group](groups).
 
 #### 📤 Request
 
-> `PUT /api/v1/impact/project/03be9dc4-bad7-4d9c-92f9-184c4388ad56/group/a13f41d7-6d6f-4a99-94e7-aa38dc6d224b`
+> `PUT /api/v1/impact/project/03be9dc4-bad7-4d9c-92f9-184c4388ad56/group/1d81eeec-1ace-4fbc-a90f-1189e32e6061`
 
 > ```json
 > {
 >     "title": "Example - Changed Title",
 >     "dollarYear": 2023,
->     "datasetId": 87
+>     "datasetId": 124
 > }
 > ```
 
@@ -67,7 +69,7 @@ This endpoint modifies an existing [Group](groups).
 >     "title": "Example - Changed Title",
 >     "dollarYear": 2023,
 >     "scalingFactor": 1.0,
->     "datasetId": 87,
+>     "datasetId": 124,
 >     "groupEvents": []
 > }
 > ```

@@ -1,5 +1,7 @@
 # Industry Codes by Industry Set
 
+Returns the [[Industry Codes|Industries]] in an Industry Set.
+
 ---
 
 # `GET /api/v1/IndustryCodes`
@@ -10,15 +12,15 @@
 
 # `GET /api/v1/IndustryCodes?industrySetId={industrySetId}`
 
-Returns a list of all the `Industry Codes` in a particular `Industry Set`.
+Returns a list of all the `Industry Codes` in a particular `Industry Set`. This is the only Industry Codes endpoint that reads `industrySetId`. Codes differ between Industry Sets, so a code from one set is a different industry in another.
 
-| Parameter     | Type | Details                        |
-| ------------- | ---- | ------------------------------ |
-| industrySetId | int  | The Industry Set's identifier. |
+| Parameter     | Spec  | Type | Details |
+| ------------- | ----- | ---- | ------- |
+| industrySetId | query | int❔ | The Industry Set's identifier. Omit it for the current default United States set. |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -37,6 +39,6 @@ Returns a list of all the `Industry Codes` in a particular `Industry Set`.
 >         "id": 5595,
 >         "code": 2,
 >         "description": "Grain farming"
->     },
+>     }
 > ]
 > ```

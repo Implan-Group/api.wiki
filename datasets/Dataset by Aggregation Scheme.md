@@ -1,10 +1,12 @@
-# Datasets by Aggregation Scheme
+# Dataset by Aggregation Scheme
+
+Returns the [[Datasets]] available for a specified [[Aggregation Scheme|Aggregation Schemes]].
 
 ---
 
 # `GET /api/v1/datasets/{aggregationSchemeId}`
 
-Gets a list of all the Datasets that can be used with a particular [Aggregation Scheme](aggregation_schemes/).
+Gets a list of all the Datasets that can be used with a particular [[Aggregation Scheme|Aggregation Schemes]]. This is the call to use: Dataset ids belong to one Aggregation Scheme, are meaningless in another, and are not ordered by year, so take the Dataset with `isDefault` true from this list for the scheme you are using.
 
 | Parameter           | Spec  | Type | Details                                               |
 |:------------------- |:----- |:---- | ----------------------------------------------------- |
@@ -12,24 +14,24 @@ Gets a list of all the Datasets that can be used with a particular [Aggregation 
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/datasets/1`
+> `GET /api/v1/datasets/14`
 
 #### 📥 Response
 
 > ```json
 > [
 >     {
->         "id": 60,
+>         "id": 101,
 >         "description": "2001",
 >         "isDefault": false
 >     },
 >     {
->         "id": 96,
->         "description": "2022",
+>         "id": 124,
+>         "description": "2024",
 >         "isDefault": true
 >     }
 > ]

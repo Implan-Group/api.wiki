@@ -1,5 +1,7 @@
 # Transfer Project
 
+Transfers ownership of a [[Project|Projects]] to another user.
+
 ---
 
 # `PATCH /api/v1/impact/project/{projectId}/transfer`
@@ -14,7 +16,7 @@ The response will simply be a `200 OK` if the transfer completes.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

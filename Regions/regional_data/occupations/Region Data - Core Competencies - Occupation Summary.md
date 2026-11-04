@@ -1,4 +1,6 @@
-# Region Core Competencies - Occupation Summary
+# Region Data - Core Competencies - Occupation Summary
+
+Exports a Region's core competencies for one occupation as a ZIP of CSV files.
 
 ---
 
@@ -11,7 +13,6 @@
 | occupationCode             | int        | The `code` for the occupation. |
 
 ---
-
 
 # `GET /api/v1/regions/export/{aggregationSchemeId}/RegionCoreCompetenciesOccupationSummary`
 
@@ -33,22 +34,22 @@ The response will be a `zip` file containing 6 `csvs`:
 | userModelId         | query | int❔ | The `UserModelId` of the Region to filter by. |
 | body                | body  | str   | An `Export Request` object.                   |
 
-> [!NOTE]<br>
+> [!NOTE]
 > **CANADA**: Use `api/v1/regions/export/{aggregationSchemeId}/RegionCoreCompetenciesOccupationSummaryCanada`.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
->  `GET /api/v1/regions/export/14/RegionCoreCompetenciesOccupationSummary?hashId=9pbP1nM0VN`
+>  `GET /api/v1/regions/export/14/RegionCoreCompetenciesOccupationSummary?hashId=Rgxp47ZPxK`
 
 > ```json
 > {
->   "occupationAggregationLevel": 3,
->   "occupationDataYear": 2023,
->   "occupationCode": "11-1000"
+>     "occupationAggregationLevel": 3,
+>     "occupationDataYear": 2023,
+>     "occupationCode": "11-1000"
 > }
 > ```
 

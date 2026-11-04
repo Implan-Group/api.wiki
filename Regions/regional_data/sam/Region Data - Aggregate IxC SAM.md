@@ -1,10 +1,12 @@
-# Region - Study Area Detail - Aggregate IxC SAM
+# Region Data - Aggregate IxC SAM
+
+Exports a Region's aggregate Industry-by-Commodity SAM as a CSV file.
 
 ---
 
 # `GET /api/v1/regions/export/{aggregationSchemeId}/study-area-data-aggregate-ixc-sam`
 
-This endpoint provides a zipped CSV file containing a Region's Aggregate IxC SAM Output data as found in IMPLAN Cloud under `Regions -> Social Accounts -> IxC Social Accounting Matrix -> Aggregate IxC SAM`.
+This endpoint provides a CSV file of a Region's Aggregate IxC SAM Output data as found in IMPLAN Cloud under `Regions -> Social Accounts -> IxC Social Accounting Matrix -> Aggregate IxC SAM`.
 
 | Parameter           | Spec  | Type  | Details                                       |
 | ------------------- | ----- | ----- | --------------------------------------------- |
@@ -18,11 +20,11 @@ This endpoint provides a zipped CSV file containing a Region's Aggregate IxC SAM
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/14/study-area-data-aggregate-ixc-sam?hashId=Bzxjpp2YbN`
+> `GET /api/v1/regions/export/14/study-area-data-aggregate-ixc-sam?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

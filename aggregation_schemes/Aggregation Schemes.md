@@ -4,7 +4,7 @@ These are all the endpoints that interact with Aggregation Schemes.
 
 The `Aggregation Scheme Id` is an `int` value.
 
-#### 🔗Links
+#### 🔗 Links
 - https://support.implan.com/hc/en-us/articles/115009666348-Aggregation
 - https://support.implan.com/hc/en-us/articles/360043232993-Industry-Aggregation
 
@@ -18,7 +18,7 @@ The `Aggregation Scheme Id` is an `int` value.
 | description     | str        | A description of the Aggregation Scheme.                                                                                            |
 | industrySetId   | int        | The `Industry Set` that the Aggregation Scheme uses.                                                                                |
 | householdSetIds | array[int] | All the valid `Household Set` identifiers for the Aggregation Scheme.                                                               |
-| mapCode         | str        |                                                                                                                                     |
+| mapCode         | str        | Which country's data the Aggregation Scheme covers: `US`, `CAN`, or `INTL`.                                                         |
 | status          | str        | The current status of the Aggregation Scheme's build progress. If this is `"Complete"`, the Scheme is ready to be used for impacts. |
 
 ---
@@ -33,5 +33,3 @@ The `Aggregation Scheme Id` is an `int` value.
 - [[Aggregation Scheme - Customization]]
 - [[Aggregation Scheme - Commodity Margins]]
 - [[Aggregation Scheme - Industry Margins]]
-- 
-

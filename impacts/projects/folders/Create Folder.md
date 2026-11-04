@@ -1,10 +1,12 @@
 # Create Folder
 
+Creates a [[Project Folder|Project Folders]].
+
 ---
 
 # `POST /api/v1/impact/folder`
 
-The endpoint creates a new Project Folder.
+The endpoint creates a new Project Folder. Folder titles must not contain any of `& | ; % * ? ! = ' " ^ #`.
 Include a `parentId` in the Request Body's Folder Specification in order to nest folders.
 
 | Parameter | Spec | Type | Details            |
@@ -13,7 +15,7 @@ Include a `parentId` in the Request Body's Folder Specification in order to nest
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -36,4 +38,3 @@ Include a `parentId` in the Request Body's Folder Specification in order to nest
 >     "parentId": null
 > }
 > ```
-

@@ -1,5 +1,7 @@
 # Cancel Impact
 
+Cancels an impact analysis run that has not finished.
+
 ---
 
 # `PUT /api/v1/impact/cancel/{runId}`
@@ -13,7 +15,7 @@ When the impact is cancelled, the response will be `Analysis run cancelled.`
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -21,6 +23,6 @@ When the impact is cancelled, the response will be `Analysis run cancelled.`
 
 #### 📥 Response
 
-> ```json
+> ```
 > Analysis run cancelled.
 > ```

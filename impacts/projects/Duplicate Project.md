@@ -1,5 +1,7 @@
 # Duplicate Project
 
+Creates a copy of a [[Project|Projects]].
+
 ---
 
 ## 🖽 The Duplicated Project Object
@@ -21,7 +23,7 @@ This endpoint duplicates an existing Project.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -32,6 +34,6 @@ This endpoint duplicates an existing Project.
 > ```json
 > {
 >     "guid": "deadbeef-cafe-0000-0000-000000000000",
->     "projectName": "New Title",
+>     "projectName": "New Title"
 > }
 > ```

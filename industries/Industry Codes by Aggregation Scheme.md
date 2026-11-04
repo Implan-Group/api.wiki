@@ -1,18 +1,20 @@
 # Industry Codes by Aggregation Scheme
 
+Returns the [[Industry Codes|Industries]] in an [[Aggregation Scheme|Aggregation Schemes]].
+
 ---
 
 # `GET /api/v1/IndustryCodes/{aggregationSchemeId}`
 
-Returns a list of all the Industry Codes that belong to an [[Aggregation Schemes]].
+Returns a list of all the Industry Codes that belong to an [[Aggregation Schemes]]. This route takes no query string: the scheme already implies its Industry Set, so an `industrySetId` parameter here is ignored. Use [[Industry Codes by Industry Set]] to choose a set.
 
-| Parameter           | Type | Details                                                                       |
-| ------------------- | ---- | ----------------------------------------------------------------------------- |
-| aggregationSchemeId | int  | The [[Aggregation Schemes]] that the resulting `IndustryCode` will belong to. |
+| Parameter           | Spec  | Type | Details |
+| ------------------- | ----- | ---- | ------- |
+| aggregationSchemeId | route | int  | The [[Aggregation Scheme|Aggregation Schemes]] whose Industry Codes are returned. |
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -31,6 +33,6 @@ Returns a list of all the Industry Codes that belong to an [[Aggregation Schemes
 >         "id": 5595,
 >         "code": 2,
 >         "description": "Grain farming"
->     },
+>     }
 > ]
 > ```

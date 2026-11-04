@@ -14,16 +14,16 @@ Use these endpoints to define your own customized [[Aggregation Schemes]]
 |:------------- |:----- |:------------------------------------------------ |
 | description   | str   | A description for the custom Aggregation Scheme. |
 | industrySetId | int   | The `Industry Set` for the Aggregation Scheme.   |
-| groups        | array | A list of `Custom Aggregation Grouping` objects. |
+| groups        | array[Custom Aggregation Grouping] | A list of `Custom Aggregation Grouping` objects. |
 
 ---
 
-## 🖽  The Custom Aggregation Grouping Object
+## 🖽 The Custom Aggregation Grouping Object
 
 | Property    | Type  | Details                                            |
 |:----------- |:----- |:-------------------------------------------------- |
 | description | str   | A description for the custom Aggregation Grouping. |
-| sectors     | array | A list of `Custom Aggregation Sectoring` objects.  |
+| sectors     | array[Custom Aggregation Sectoring] | A list of `Custom Aggregation Sectoring` objects.  |
 
 ---
 
@@ -41,13 +41,17 @@ Use these endpoints to define your own customized [[Aggregation Schemes]]
 Returns the `int` identifier of the newly created custom aggregation scheme.
 Use [[Aggregation Scheme by Id]] to retrieve all the details of the new scheme.
 
+| Parameter | Spec | Type | Details |
+| --------- | ---- | ---- | ------- |
+| body      | body | json | A [[Custom Aggregation Scheme|Aggregation Scheme - Customization#-the-custom-aggregation-scheme-object]] object. |
+
 > [!WARNING]
 > Custom aggregation schemes take time to build and process.
-> Until the scheme's `status` is `Completed` it cannot be used.
+> Until the scheme's `status` is `Complete` it cannot be used.
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 

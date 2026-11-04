@@ -1,4 +1,6 @@
-# Region Commodities - Institutional Demand
+# Region Data - Commodity Institutional Demand
+
+Exports the institutional demand for one Commodity in a Region as a CSV file.
 
 ---
 
@@ -16,11 +18,11 @@ This endpoint provides a `csv` of institutional demand data for a given commodit
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-commodity-institutional-demand/3019?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-commodity-institutional-demand/3019?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

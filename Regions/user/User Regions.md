@@ -1,6 +1,6 @@
 # User Regions
 
-Any [Region](Regions) that have been customized or combined become `User Regions` (as opposed to `Implan Regions`).
+Any [[Region|Regions]] that have been customized or combined become `User Regions` (as opposed to `IMPLAN Regions`).
 
 ---
 

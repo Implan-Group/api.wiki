@@ -1,4 +1,6 @@
-# Region Commodities - Imports
+# Region Data - Commodity Imports
+
+Exports a Region's Commodity imports as a CSV file.
 
 ---
 
@@ -15,11 +17,11 @@ This endpoint provides a `csv` of commodity summary data as found in IMPLAN Clou
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
-> `GET /api/v1/regions/export/1/region-commodity-imports?hashId=9EbJv6yJb0`
+> `GET /api/v1/regions/export/14/region-commodity-imports?hashId=Rgxp47ZPxK`
 
 #### 📥 Response
 

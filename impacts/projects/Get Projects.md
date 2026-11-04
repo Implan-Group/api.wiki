@@ -1,5 +1,7 @@
 # Get Projects
 
+Returns every [[Project|Projects]] the authenticated user created.
+
 ---
 
 # `GET /api/v1/impact/project`
@@ -12,7 +14,7 @@ This endpoint retrieves the specifications for all Projects created by the curre
 
 ---
 
-## 🧾Example
+## 🧾 Example
 
 #### 📤 Request
 
@@ -30,5 +32,6 @@ This endpoint retrieves the specifications for all Projects created by the curre
 >         "isMrio": false,
 >         "folderId": null,
 >         "lastImpactRunId": 367922
->     },
+>     }
+> ]
 > ```
