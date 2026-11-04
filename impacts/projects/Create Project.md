@@ -13,7 +13,7 @@ This endpoint creates a new Project. Project titles must be unique among your Pr
 
 | Parameter | Spec | Type | Details                                                    |
 | --------- | ---- | ---- | ---------------------------------------------------------- |
-| body      | body | json | The [[Project|Projects]] specification for the new Project. |
+| body      | body | json | The [[Project\|Projects]] specification for the new Project. |
 
 ---
 

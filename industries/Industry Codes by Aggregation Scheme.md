@@ -10,7 +10,7 @@ Returns a list of all the Industry Codes that belong to an [[Aggregation Schemes
 
 | Parameter           | Spec  | Type | Details |
 | ------------------- | ----- | ---- | ------- |
-| aggregationSchemeId | route | int  | The [[Aggregation Scheme|Aggregation Schemes]] whose Industry Codes are returned. |
+| aggregationSchemeId | route | int  | The [[Aggregation Scheme\|Aggregation Schemes]] whose Industry Codes are returned. |
 
 ---
 

@@ -15,7 +15,7 @@ Events describe the economic activity a [[Project|Projects]] analyzes. Each Even
 | --------------- | ------- | ------------------------------------------ |
 | id              | guid    | The Event's unique Identifier.             |
 | projectId       | guid    | The Event's Project's Identifier.          |
-| impactEventType | str     | The Event's [[Type|Event Types]].            |
+| impactEventType | str     | The Event's [[Type\|Event Types]].            |
 | title           | str     | The name of the Event.                     |
 | tags            | array[str]❔ | A list of tags associated with this Event. |
 

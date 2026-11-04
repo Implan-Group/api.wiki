@@ -13,8 +13,8 @@ Returns a list of all of the current user's combined and customized Regions.
 
 | Parameter           | Spec  | Type | Details                                                        |
 | ------------------- | ----- | ---- | -------------------------------------------------------------- |
-| aggregationSchemeId | query | int❔ | The [[Aggregation Scheme Id|Aggregation Schemes]] to filter by. |
-| datasetId           | query | int❔ | The [[Dataset Id|Datasets]] to filter by.                      |
+| aggregationSchemeId | query | int❔ | The [[Aggregation Scheme Id\|Aggregation Schemes]] to filter by. |
+| datasetId           | query | int❔ | The [[Dataset Id\|Datasets]] to filter by.                      |
 
 ---
 

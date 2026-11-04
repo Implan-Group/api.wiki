@@ -12,7 +12,7 @@ This endpoint retrieves a Region by one of its identifiers.
 | ------------------- | ----- | ---- | ---------------------------------------- |
 | aggregationSchemeId | route | int  | The `Aggregation Scheme` to filter by.   |
 | datasetId           | route | int  | The `Dataset` to filter by.              |
-| urid                | route | str  | The Region's [[HashId|Regions#hashid]] or [[URID|Regions#urid]]. |
+| urid                | route | str  | The Region's [[HashId\|Regions#hashid]] or [[URID\|Regions#urid]]. |
 
 ---
 

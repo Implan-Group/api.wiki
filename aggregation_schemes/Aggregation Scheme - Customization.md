@@ -43,7 +43,7 @@ Use [[Aggregation Scheme by Id]] to retrieve all the details of the new scheme.
 
 | Parameter | Spec | Type | Details |
 | --------- | ---- | ---- | ------- |
-| body      | body | json | A [[Custom Aggregation Scheme|Aggregation Scheme - Customization#-the-custom-aggregation-scheme-object]] object. |
+| body      | body | json | A [[Custom Aggregation Scheme\|Aggregation Scheme - Customization#-the-custom-aggregation-scheme-object]] object. |
 
 > [!WARNING]
 > Custom aggregation schemes take time to build and process.
