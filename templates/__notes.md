@@ -6,7 +6,7 @@ https://docs.github.com/en/get-started/writing-on-github/getting-started-with-wr
 
 ## Wiki
 
-- Adding `__` before a filename in the repo will prevent it from being visible to the end user
+- Adding `__` before a filename keeps the page out of the wiki's page list. It is still public at its URL, so keep anything internal out of it
 
 ---
 

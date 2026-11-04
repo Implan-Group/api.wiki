@@ -106,7 +106,7 @@ You must include a `json` body that includes your username and password:
     "password": "{ImplanPassword}" 
 }
 ```
-- There are code examples in the [Appendix](#Appendix) for several languages on how to accomplish this.
+- There are code examples in the [Appendix](#appendix) for several languages on how to accomplish this.
 
 ### Single Sign On (SSO) & Machine to Machine (M2M)
 - SSO and M2M customers _must_ use the following endpoint to retrieve their Bearer Token, substituting your `CLIENT_ID` and `CLIENT_SECRET` into the below:

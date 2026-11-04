@@ -25,9 +25,9 @@ Most Regional endpoints return a single Region or list of Regions in `json` form
 | fipsCode              | str❔ | The [FIPS](https://en.wikipedia.org/wiki/Federal_Information_Processing_Standards) code for this Region, if it has one: two digits for a state (`41` for Oregon), five for a county (`41019`). |
 | provinceCode          | str❔ | The [Canadian Province](https://en.wikipedia.org/wiki/Provinces_and_territories_of_Canada) code for this Region, if it has one. |
 | m49Code               | str❔ | The [M49](https://unstats.un.org/unsd/methodology/m49/)code for this Region, if it has one.                                     |
-| regionType            | str   | This Region's [[Region Type|Get Region Types]]                                                                             |
+| regionType            | str   | This Region's [[Region Type\|Get Region Types]]                                                                             |
 | hasAccessibleChildren | bool  | Whether or not there are any child Regions under this Region.                                                                   |
-| regionTypeDescription | str   | A description of the [[Region Type|Get Region Types]] this Region belongs to.                                              |
+| regionTypeDescription | str   | A description of the [[Region Type\|Get Region Types]] this Region belongs to.                                              |
 | geoId                 | str❔ | The [GeoId](https://www.census.gov/programs-surveys/geography/guidance/geo-identifiers.html)for this Region, if it has one.     |
 | isMrioAllowed         | bool  | Is this Region allowed to be included in `MRIO` impacts?                                                                        |
 
@@ -39,7 +39,7 @@ A Region Type defines a particular geographic area, from small local regions to 
 
 - **Country**
 	- A country, such as `The United States`, `Canada`, or `Japan`
--  **State **
+- **State**
 	- A US State such as `Oregon` or `Wisconsin`
 	- A US Territory such as `Guam` or `Puerto Rico`
 	- A Canadian Province such as `Alberta` or `British Columbia`

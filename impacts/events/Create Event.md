@@ -11,7 +11,7 @@ The response will be the full [[Event|Events]]'s json.
 
 | Parameter | Spec  | Type | Details                               |
 | --------- | ----- | ---- | ------------------------------------- |
-| projectId | route | guid | The [[Project|Projects]]'s identifier. |
+| projectId | route | guid | The [[Project\|Projects]]'s identifier. |
 | body      | body  | json | An `Event Object`.                    |
 
 > [!WARNING]

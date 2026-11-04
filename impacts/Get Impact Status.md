@@ -13,7 +13,7 @@ Returns the current status of an impact analysis run.
 | ReadyForWarehouse | This impact run is still running.                           |
 | Complete          | This impact run has completed with no issues.               |
 | Error             | This impact run has failed with warnings and/or errors.     |
-| UserCancelled     | This impact run was [[cancelled|Cancel Impact]] by the user. |
+| UserCancelled     | This impact run was [[cancelled\|Cancel Impact]] by the user. |
 
 ---
 

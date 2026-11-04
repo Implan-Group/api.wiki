@@ -64,7 +64,7 @@ This retrieves a list of all MSAs in the US for Aggregation Scheme 14, Dataset 1
 | ------------------- | ----- | ---- | -------------------------------------------------------------------------- |
 | aggregationSchemeId | route | int  | The [[Aggregation Schemes]] to filter by.                                  |
 | datasetId           | route | int  | The [[Datasets]] to filter by.                                             |
-| urid                | route | str  | The [[HashId|Regions#hashid]] or [[URID|Regions#urid]] of the Region to get the children of. |
+| urid                | route | str  | The [[HashId\|Regions#hashid]] or [[URID\|Regions#urid]] of the Region to get the children of. |
 | regionTypeFilter    | query | str❔ | An optional filter to limit the [[Get Region Types]] returned.             |
 
 ---
